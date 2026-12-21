@@ -63,9 +63,11 @@ const values = [
       <div class="founder__grid reveal">
         <div class="founder__image-wrap">
           <img
-            src="/images/johnmark-headshot.jpg"
-            alt="John Mark Rankins - Founder, Ammunition Media"
+            src="/images/johnmark-headshot.webp"
+            alt="John Mark Rankins, Founder of Ammunition Media"
             class="founder__image"
+            width="400"
+            height="400"
             loading="lazy"
           />
           <div class="founder__image-glow" aria-hidden="true"></div>
@@ -173,11 +175,13 @@ const values = [
 
   .founder__image {
     width: 100%;
+    aspect-ratio: 1 / 1;
     border-radius: 20px;
     border: 1px solid var(--glass-border);
     position: relative;
     z-index: 1;
     object-fit: cover;
+    object-position: center top;
   }
 
   .founder__image-glow {
