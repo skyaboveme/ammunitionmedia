@@ -34,17 +34,18 @@ const { industry } = Astro.props;
     backgroundImage="/images/hero-industries.jpg"
   />
 
-  <!-- Stats -->
-  <section class="industry-stats reveal">
-    <div class="container industry-stats__inner">
-      {industry.stats.map((stat, i) => (
-        <div class={`industry-stats__item reveal reveal-delay-${i + 1}`}>
-          <span class="industry-stats__value">{stat.value}</span>
-          <span class="industry-stats__label">{stat.label}</span>
-        </div>
-      ))}
-    </div>
-  </section>
+  {industry.stats && industry.stats.length > 0 && (
+    <section class="industry-stats reveal">
+      <div class="container industry-stats__inner">
+        {industry.stats.map((stat, i) => (
+          <div class={`industry-stats__item reveal reveal-delay-${i + 1}`}>
+            <span class="industry-stats__value">{stat.value}</span>
+            <span class="industry-stats__label">{stat.label}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
 
   <!-- Pain Points -->
   <section class="pain-points section">

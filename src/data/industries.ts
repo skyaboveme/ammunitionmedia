@@ -5,7 +5,7 @@ export interface IndustryData {
   heroDescription: string;
   painPoints: { title: string; description: string }[];
   channels: { name: string; description: string; icon: string }[];
-  stats: { value: string; label: string }[];
+  stats?: { value: string; label: string }[];
 }
 
 export const industries: Record<string, IndustryData> = {
@@ -30,13 +30,13 @@ export const industries: Record<string, IndustryData> = {
       { value: '34%', label: 'Lower Wasted Spend' },
     ],
   },
-  'healthcare-pharma': {
-    slug: 'healthcare-pharma',
-    title: 'Healthcare & Pharma',
+  'healthcare': {
+    slug: 'healthcare',
+    title: 'Healthcare',
     heroSubtitle: 'Compliant, Targeted Reach for Health Brands',
     heroDescription: 'Connect with patients and providers using privacy-compliant advertising across audio, digital, and out-of-home channels.',
     painPoints: [
-      { title: 'Strict Regulatory Compliance', description: 'HIPAA, FDA, and state regulations create complexity around targeting and messaging.' },
+      { title: 'Strict Regulatory Compliance', description: 'HIPAA and state regulations create complexity around targeting and messaging for healthcare organizations.' },
       { title: 'Reaching the Right Patients', description: 'Generic demographic targeting wastes budget. Precision at the condition and behavior level is critical.' },
       { title: 'Multi-Location Attribution', description: 'Tying ad exposure to appointment bookings across dozens of clinic locations is a core challenge.' },
     ],
@@ -133,6 +133,38 @@ export const industries: Record<string, IndustryData> = {
       { value: '12M', label: 'Impressions Delivered' },
       { value: '340%', label: 'Tune-In Lift' },
       { value: '5.6x', label: 'Social Amplification' },
+    ],
+  },
+  'travel-tourism': {
+    slug: 'travel-tourism',
+    title: 'Travel & Tourism',
+    heroSubtitle: 'Turn Inspiration Into Booked Trips',
+    heroDescription: 'Reach travelers while they research destinations, compare stays, and plan itineraries across streaming, audio, and digital channels.',
+    painPoints: [
+      { title: 'Seasonal Demand Windows', description: 'Travel interest rises and falls with seasons, holidays, and events. Media plans need to move with those booking windows.' },
+      { title: 'Long Inspiration Cycles', description: 'Travelers often research for weeks across search, video, and social before they book. Campaigns must stay present through that journey.' },
+      { title: 'Destination Competition', description: 'Hotels, attractions, and destinations compete for the same high-intent audiences. Clear positioning and precise targeting decide who gets the booking.' },
+    ],
+    channels: [
+      { name: 'Connected TV', description: 'Destination and property video that reaches travelers on streaming platforms while they plan.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>` },
+      { name: 'Digital Audio', description: 'Podcast and streaming ads that meet travelers during commutes, workouts, and trip planning.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>` },
+      { name: 'Programmatic Display', description: 'Contextual ads on travel, lifestyle, and local discovery sites as people compare options.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/></svg>` },
+    ],
+  },
+  'attorneys-legal': {
+    slug: 'attorneys-legal',
+    title: 'Attorneys & Legal Services',
+    heroSubtitle: 'Reach Clients When Legal Help Matters Most',
+    heroDescription: 'Connect law firms and legal practices with people searching for counsel, using brand-safe campaigns across streaming, audio, and digital channels.',
+    painPoints: [
+      { title: 'Trust Before the First Call', description: 'Legal clients choose firms they believe are credible. Advertising has to appear in professional, brand-safe environments.' },
+      { title: 'High-Intent Local Demand', description: 'People looking for an attorney often need help quickly and locally. Campaigns must reach the right practice area in the right geography.' },
+      { title: 'Practice-Area Competition', description: 'Personal injury, family law, estate planning, and business counsel each attract different audiences. Generic legal ads waste budget.' },
+    ],
+    channels: [
+      { name: 'Connected TV', description: 'Premium video that builds firm recognition with households in your service area.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>` },
+      { name: 'Digital Audio', description: 'Podcast and streaming ads that reach professionals and local listeners during daily routines.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>` },
+      { name: 'Programmatic Display', description: 'Contextual placements on news, finance, and local information sites where legal questions arise.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/></svg>` },
     ],
   },
 };

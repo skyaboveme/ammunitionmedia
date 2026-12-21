@@ -12,8 +12,8 @@ const industries = [
     icon: `<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>`,
   },
   {
-    slug: 'healthcare-pharma',
-    title: 'Healthcare & Pharma',
+    slug: 'healthcare',
+    title: 'Healthcare',
     tagline: 'Reach patients and providers with compliant, targeted advertising.',
     icon: `<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>`,
   },
@@ -41,12 +41,24 @@ const industries = [
     tagline: 'Amplify launches, grow audiences, and drive ticket sales at scale.',
     icon: `<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>`,
   },
+  {
+    slug: 'travel-tourism',
+    title: 'Travel & Tourism',
+    tagline: 'Reach travelers while they research destinations, stays, and experiences.',
+    icon: `<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>`,
+  },
+  {
+    slug: 'attorneys-legal',
+    title: 'Attorneys & Legal Services',
+    tagline: 'Connect law firms with clients who need trusted counsel.',
+    icon: `<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7 2 13h6L5 7z"/><path d="M19 7l-3 6h6l-3-6z"/><path d="M8 21h8"/></svg>`,
+  },
 ];
 ---
 
 <BaseLayout
   title="Industries We Serve | Ammunition Media"
-  description="Ammunition Media delivers modern AdTech solutions across Retail, Healthcare, Automotive, Real Estate, Financial Services, and Entertainment. See how we serve your industry."
+  description="Ammunition Media delivers modern AdTech solutions across Retail, Healthcare, Automotive, Real Estate, Financial Services, Entertainment, Travel and Tourism, and Attorneys and Legal Services. See how we serve your industry."
 >
   <Header slot="header" currentPath="/industries/" />
 
@@ -102,7 +114,7 @@ const industries = [
 <style>
   .industries__grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: var(--space-md);
   }
 
@@ -160,7 +172,7 @@ const industries = [
   .final-cta__body { font-size: 1.05rem; color: var(--color-text-secondary); margin-bottom: var(--space-xl); max-width: 550px; margin-left: auto; margin-right: auto; }
   .final-cta__button { padding: 1.1rem 3rem; font-size: 1rem; }
 
-  @media (max-width: 968px) {
+  @media (max-width: 1200px) {
     .industries__grid {
       grid-template-columns: repeat(2, 1fr);
     }
