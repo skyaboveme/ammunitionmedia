@@ -1,7 +1,7 @@
 /* ============================================================
-   AMMUNITION MEDIA — Design System v2
+   AMMUNITION MEDIA Design System v3
    Typography: Space Grotesk (headings) + Inter (body)
-   Palette: Deep dark canvas, electric gradients, cyan glow
+   Palette: Deep navy, royal blue, crimson red, crisp white
    ============================================================ */
 
 /* ---------- Google Fonts ---------- */
@@ -9,22 +9,34 @@
 
 /* ---------- CSS Custom Properties ---------- */
 :root {
-  /* Colors — Dark Canvas */
-  --color-bg: #050510;
-  --color-bg-alt: #0a0a1a;
-  --color-surface: #0d0d1a;
-  --color-surface-elevated: #12122a;
-  --color-text: #f0f0f5;
-  --color-text-secondary: #8888a0;
-  --color-text-muted: #555570;
-  --color-border: rgba(255, 255, 255, 0.06);
-  --color-border-glow: rgba(99, 102, 241, 0.3);
+  /* Brand */
+  --color-navy: #0b2a4a;
+  --color-navy-elevated: #123a66;
+  --color-blue: #1f5fbf;
+  --color-crimson: #c8102e;
+  --color-crimson-hover: #a50d26;
 
-  /* Accent — Electric Gradient */
-  --color-accent-start: #6366f1;
-  --color-accent-end: #ec4899;
-  --color-cyan: #06b6d4;
-  --color-accent-solid: #818cf8;
+  /* Readable surfaces */
+  --color-bg: #ffffff;
+  --color-bg-alt: #f6f9fd;
+  --color-surface: #eef4fc;
+  --color-surface-elevated: #ffffff;
+  --color-text: #1d2a3a;
+  --color-text-secondary: #4b5a70;
+  --color-text-muted: #5a6b80;
+  --color-border: #cfd8e6;
+  --color-border-glow: rgba(31, 95, 191, 0.35);
+
+  /* Text on navy */
+  --color-on-dark: #ffffff;
+  --color-on-dark-secondary: #d5deea;
+  --color-on-dark-muted: #a8b6c9;
+
+  /* Accent aliases used across components */
+  --color-accent-start: #1f5fbf;
+  --color-accent-end: #c8102e;
+  --color-cyan: #1f5fbf;
+  --color-accent-solid: #1f5fbf;
 
   /* Typography */
   --font-heading: 'Space Grotesk', system-ui, sans-serif;
@@ -48,15 +60,15 @@
   --transition-base: 0.3s ease;
   --transition-slow: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 
-  /* Glass */
-  --glass-bg: rgba(13, 13, 26, 0.6);
-  --glass-border: rgba(255, 255, 255, 0.08);
-  --glass-blur: 20px;
+  /* Cards */
+  --glass-bg: #ffffff;
+  --glass-border: #cfd8e6;
+  --glass-blur: 0px;
 
-  /* Glow */
-  --glow-sm: 0 0 15px rgba(99, 102, 241, 0.15);
-  --glow-md: 0 0 30px rgba(99, 102, 241, 0.2);
-  --glow-lg: 0 0 60px rgba(99, 102, 241, 0.15), 0 0 120px rgba(236, 72, 153, 0.08);
+  /* Elevation */
+  --glow-sm: 0 8px 24px rgba(11, 42, 74, 0.08);
+  --glow-md: 0 12px 28px rgba(200, 16, 46, 0.22);
+  --glow-lg: 0 16px 40px rgba(11, 42, 74, 0.12);
 }
 
 /* ---------- Reset ---------- */
@@ -97,7 +109,16 @@ a {
 }
 
 a:hover {
-  color: var(--color-cyan);
+  color: var(--color-navy);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 2px;
 }
 
 ul, ol {
@@ -146,19 +167,17 @@ p:last-child {
   margin-bottom: 0;
 }
 
-/* ---------- Gradient Text ---------- */
+/* ---------- Accent Text ---------- */
 .gradient-text {
-  background: linear-gradient(135deg, var(--color-accent-start), var(--color-accent-end));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--color-navy);
+  background: none;
+  -webkit-text-fill-color: currentColor;
 }
 
 .gradient-text-cyan {
-  background: linear-gradient(135deg, var(--color-cyan), var(--color-accent-start));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--color-blue);
+  background: none;
+  -webkit-text-fill-color: currentColor;
 }
 
 /* ---------- Utilities ---------- */
@@ -181,6 +200,11 @@ p:last-child {
   border: 0;
 }
 
+.brand-logo {
+  width: auto;
+  height: 44px;
+}
+
 /* ---------- CTA Button ---------- */
 .cta-button {
   display: inline-flex;
@@ -188,7 +212,7 @@ p:last-child {
   justify-content: center;
   gap: 0.5rem;
   padding: 1rem 2.5rem;
-  background: linear-gradient(135deg, var(--color-accent-start), var(--color-accent-end));
+  background: var(--color-crimson);
   color: #ffffff;
   font-family: var(--font-body);
   font-size: 0.95rem;
@@ -197,7 +221,7 @@ p:last-child {
   text-align: center;
   border: none;
   border-radius: 12px;
-  transition: transform var(--transition-fast), box-shadow var(--transition-base);
+  transition: transform var(--transition-fast), box-shadow var(--transition-base), background var(--transition-fast);
   position: relative;
   overflow: hidden;
 }
@@ -206,7 +230,7 @@ p:last-child {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, var(--color-accent-end), var(--color-accent-start));
+  background: var(--color-crimson-hover);
   opacity: 0;
   transition: opacity var(--transition-base);
   border-radius: inherit;
@@ -222,18 +246,18 @@ p:last-child {
   opacity: 1;
 }
 
-.cta-button span {
+.cta-button span,
+.cta-button svg {
   position: relative;
   z-index: 1;
 }
 
-/* ---------- Glass Card ---------- */
+/* ---------- Card ---------- */
 .glass-card {
   background: var(--glass-bg);
-  backdrop-filter: blur(var(--glass-blur));
-  -webkit-backdrop-filter: blur(var(--glass-blur));
   border: 1px solid var(--glass-border);
   border-radius: 20px;
+  box-shadow: 0 1px 2px rgba(11, 42, 74, 0.04);
   transition: border-color var(--transition-base), box-shadow var(--transition-base), transform var(--transition-base);
 }
 
@@ -247,6 +271,52 @@ p:last-child {
 .section {
   padding: var(--space-2xl) 0;
   position: relative;
+  background: var(--color-bg);
+}
+
+.section:nth-of-type(even):not(.final-cta):not(.media-cta):not(.services-cta) {
+  background: var(--color-bg-alt);
+}
+
+/* ---------- Navy statement bands ---------- */
+.hero,
+.hero3d,
+.final-cta,
+.media-cta,
+.services-cta {
+  background: var(--color-navy);
+  color: var(--color-on-dark);
+}
+
+.hero h1,
+.hero h2,
+.hero3d h1,
+.final-cta h2,
+.media-cta h2,
+.services-cta h2,
+.hero .gradient-text,
+.hero3d .gradient-text,
+.final-cta .gradient-text,
+.media-cta .gradient-text,
+.media-cta .gradient-text-cyan,
+.services-cta .gradient-text {
+  color: var(--color-on-dark);
+  -webkit-text-fill-color: currentColor;
+}
+
+.hero__subtitle,
+.hero__description,
+.hero3d__description,
+.final-cta__body,
+.media-cta__body,
+.services-cta p {
+  color: var(--color-on-dark-secondary);
+}
+
+.final-cta,
+.media-cta,
+.services-cta {
+  background: linear-gradient(180deg, var(--color-navy) 0%, var(--color-navy-elevated) 100%);
 }
 
 /* ---------- Scroll Reveal ---------- */
@@ -267,7 +337,7 @@ p:last-child {
 .reveal-delay-4 { transition-delay: 0.4s; }
 .reveal-delay-5 { transition-delay: 0.5s; }
 
-/* ---------- Animated Gradient BG ---------- */
+/* ---------- Motion ---------- */
 @keyframes gradientShift {
   0%, 100% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
@@ -288,27 +358,30 @@ p:last-child {
   100% { background-position: 200% 0; }
 }
 
-/* ---------- Gradient Mesh Orbs ---------- */
+/* ---------- Soft background orbs ---------- */
 .mesh-orb {
   position: absolute;
   border-radius: 50%;
   filter: blur(80px);
-  opacity: 0.4;
+  opacity: 0.28;
   pointer-events: none;
   animation: float 8s ease-in-out infinite;
 }
 
-.mesh-orb--indigo {
-  background: var(--color-accent-start);
+.mesh-orb--indigo,
+.mesh-orb--blue {
+  background: var(--color-blue);
 }
 
-.mesh-orb--pink {
-  background: var(--color-accent-end);
+.mesh-orb--pink,
+.mesh-orb--crimson {
+  background: var(--color-navy-elevated);
   animation-delay: -4s;
 }
 
-.mesh-orb--cyan {
-  background: var(--color-cyan);
+.mesh-orb--cyan,
+.mesh-orb--navy {
+  background: var(--color-navy-elevated);
   animation-delay: -2s;
 }
 
@@ -320,5 +393,9 @@ p:last-child {
 
   .section {
     padding: var(--space-xl) 0;
+  }
+
+  .brand-logo {
+    height: 38px;
   }
 }

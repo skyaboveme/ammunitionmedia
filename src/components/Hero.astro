@@ -70,7 +70,7 @@ const {
     justify-content: center;
     text-align: center;
     overflow: hidden;
-    background: var(--color-bg);
+    background: var(--color-navy);
   }
 
   /* Mesh Background */
@@ -112,8 +112,8 @@ const {
     inset: 0;
     z-index: 1;
     background-image:
-      linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
     background-size: 60px 60px;
     mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 30%, transparent 80%);
     -webkit-mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 30%, transparent 80%);
@@ -126,11 +126,18 @@ const {
     z-index: 0;
   }
 
+  .hero__bg-image::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(11, 42, 74, 0.42), rgba(11, 42, 74, 0.78));
+  }
+
   .hero__bg-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    opacity: 0.15;
+    opacity: 0.28;
   }
 
   /* Content */
@@ -147,7 +154,7 @@ const {
     letter-spacing: -0.04em;
     line-height: 1.05;
     margin-bottom: var(--space-md);
-    color: var(--color-text);
+    color: var(--color-on-dark);
   }
 
   .hero__title .gradient-text {
@@ -158,13 +165,13 @@ const {
     font-family: var(--font-heading);
     font-size: clamp(1.1rem, 2vw, 1.5rem);
     font-weight: 500;
-    color: var(--color-text-secondary);
+    color: var(--color-on-dark-secondary);
     margin-bottom: var(--space-md);
     letter-spacing: -0.01em;
   }
 
   .hero__description {
-    color: var(--color-text-secondary);
+    color: var(--color-on-dark-secondary);
     font-size: 1.05rem;
     max-width: 600px;
     margin: 0 auto var(--space-lg);
@@ -190,7 +197,7 @@ const {
   .hero__scroll-line {
     width: 1px;
     height: 40px;
-    background: linear-gradient(to bottom, var(--color-accent-start), transparent);
+    background: linear-gradient(to bottom, var(--color-crimson), transparent);
     animation: scrollPulse 2s ease-in-out infinite;
   }
 

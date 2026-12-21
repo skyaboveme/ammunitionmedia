@@ -1,5 +1,5 @@
 ---
-
+import Logo from './Logo.astro';
 ---
 
 <footer class="site-footer">
@@ -9,8 +9,7 @@
     <div class="footer__inner container">
       <div class="footer__brand">
         <div class="footer__logo">
-          <span class="footer-logo-text">AMMUNITI<span class="footer-logo-o">◎</span>N</span>
-          <span class="footer-logo-sub">M E D I A</span>
+          <Logo variant="on-dark" />
         </div>
         <p class="footer__tagline">Modern AdTech for Ambitious Brands</p>
         <p class="footer__address">P.O. Box 1271, Bowling Green, Ohio 43402</p>
@@ -86,11 +85,11 @@
 
   .footer__gradient-line {
     height: 2px;
-    background: linear-gradient(90deg, transparent, var(--color-accent-start), var(--color-accent-end), var(--color-cyan), transparent);
+    background: linear-gradient(90deg, var(--color-navy), var(--color-crimson), var(--color-navy));
   }
 
   .footer__main {
-    background: var(--color-surface);
+    background: var(--color-navy);
     padding: var(--space-2xl) 0;
   }
 
@@ -104,47 +103,24 @@
   /* Brand */
   .footer__logo {
     display: flex;
-    flex-direction: column;
+    align-items: center;
     line-height: 1;
     margin-bottom: var(--space-md);
   }
 
-  .footer-logo-text {
-    font-family: var(--font-heading);
-    font-size: 1.75rem;
-    font-weight: 600;
-    color: var(--color-text);
-    letter-spacing: 0.12em;
-  }
-
-  .footer-logo-o {
-    background: linear-gradient(135deg, var(--color-accent-start), var(--color-accent-end));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-
-  .footer-logo-sub {
-    font-family: var(--font-body);
-    font-size: 0.55rem;
-    font-weight: 500;
-    background: linear-gradient(135deg, var(--color-accent-start), var(--color-accent-end));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    letter-spacing: 0.5em;
-    text-align: right;
-    margin-top: 2px;
+  .footer__logo :global(.brand-logo) {
+    height: 52px;
+    width: auto;
   }
 
   .footer__tagline {
-    color: var(--color-text-secondary);
+    color: var(--color-on-dark-secondary);
     font-size: 0.9rem;
     margin-bottom: 0.5rem;
   }
 
   .footer__address {
-    color: var(--color-text-muted);
+    color: var(--color-on-dark-muted);
     font-size: 0.85rem;
     margin-bottom: var(--space-md);
     line-height: 1.5;
@@ -162,16 +138,16 @@
     width: 40px;
     height: 40px;
     border-radius: 10px;
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid var(--glass-border);
-    color: var(--color-text-secondary);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: var(--color-on-dark-secondary);
     transition: color var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
   }
 
   .footer__social-link:hover {
-    color: var(--color-text);
-    border-color: var(--color-border-glow);
-    background: rgba(99, 102, 241, 0.1);
+    color: var(--color-on-dark);
+    border-color: rgba(31, 95, 191, 0.55);
+    background: rgba(31, 95, 191, 0.22);
   }
 
   /* Nav */
@@ -184,7 +160,7 @@
     font-family: var(--font-heading);
     font-size: 0.85rem;
     font-weight: 600;
-    color: var(--color-text);
+    color: var(--color-on-dark);
     letter-spacing: 0.05em;
     text-transform: uppercase;
     margin-bottom: var(--space-md);
@@ -197,13 +173,14 @@
   }
 
   .footer__nav-group a {
-    color: var(--color-text-secondary);
+    color: var(--color-on-dark-secondary);
     font-size: 0.9rem;
+    white-space: nowrap;
     transition: color var(--transition-fast);
   }
 
   .footer__nav-group a:hover {
-    color: var(--color-text);
+    color: var(--color-on-dark);
   }
 
   /* CTA */
@@ -217,20 +194,20 @@
   .footer__cta-text {
     font-size: 1rem;
     font-weight: 500;
-    color: var(--color-text);
+    color: var(--color-on-dark);
     text-align: right;
   }
 
   /* Bottom */
   .footer__bottom {
-    background: var(--color-bg);
+    background: #081f38;
     padding: var(--space-md) 0;
-    border-top: 1px solid var(--color-border);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
   }
 
   .footer__bottom p {
     font-size: 0.8rem;
-    color: var(--color-text-muted);
+    color: var(--color-on-dark-muted);
     text-align: center;
     margin: 0;
   }

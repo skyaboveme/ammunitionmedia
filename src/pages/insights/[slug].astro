@@ -135,9 +135,9 @@ function formatDateLong(date: Date): string {
     letter-spacing: 0.08em;
     padding: 0.2rem 0.6rem;
     border-radius: 6px;
-    background: rgba(99, 102, 241, 0.12);
+    background: rgba(31, 95, 191, 0.10);
     color: var(--color-accent-solid);
-    border: 1px solid rgba(99, 102, 241, 0.2);
+    border: 1px solid rgba(31, 95, 191, 0.22);
   }
 
   .post__title {
@@ -157,10 +157,9 @@ function formatDateLong(date: Date): string {
     font-size: clamp(1.5rem, 3vw, 2rem);
     margin: var(--space-xl) 0 var(--space-md);
     color: var(--color-text);
-    background: linear-gradient(135deg, var(--color-text), var(--color-accent-solid));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: var(--color-navy);
+    background: none;
+    -webkit-text-fill-color: currentColor;
   }
 
   .post__content :global(h3) {

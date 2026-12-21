@@ -386,7 +386,7 @@ const serviceSchema = {
   }
 
   .compare-table__table thead {
-    background: rgba(0, 0, 0, 0.3);
+    background: var(--color-navy);
   }
 
   .compare-table__table th {
@@ -396,17 +396,17 @@ const serviceSchema = {
     text-transform: uppercase;
     letter-spacing: 0.1em;
     text-align: left;
-    color: var(--color-text-muted);
+    color: var(--color-on-dark);
   }
 
   .compare-table__geo-col {
-    color: var(--color-accent-solid) !important;
+    color: #9bb8e8 !important;
   }
 
   .compare-table__table td {
     padding: 0.95rem 1.25rem;
     font-size: 0.9rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    border-top: 1px solid var(--color-border);
     color: var(--color-text-secondary);
     vertical-align: top;
     line-height: 1.6;
@@ -450,7 +450,7 @@ const serviceSchema = {
   }
 
   .compare-table__table tr:hover td {
-    background: rgba(255, 255, 255, 0.02);
+    background: var(--color-bg-alt);
   }
 
   .pillars__header {
@@ -595,10 +595,9 @@ const serviceSchema = {
     font-family: var(--font-heading);
     font-size: 3.5rem;
     font-weight: 700;
-    background: linear-gradient(135deg, var(--color-accent-start), var(--color-accent-end));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: var(--color-navy);
+    background: none;
+    -webkit-text-fill-color: currentColor;
     line-height: 1;
   }
 
@@ -726,7 +725,7 @@ const serviceSchema = {
 
   .final-cta__body {
     font-size: 1.15rem;
-    color: var(--color-text-secondary);
+    color: var(--color-on-dark-secondary);
     margin-bottom: var(--space-xl);
     max-width: 550px;
     margin-left: auto;

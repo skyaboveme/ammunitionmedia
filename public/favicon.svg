@@ -1,5 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="#0a0a0a" rx="4"/>
-  <text x="16" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#ffffff">A</text>
-  <circle cx="16" cy="18" r="2" fill="none" stroke="#cc9966" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="798.5 362.0 92.0 92.0" width="32" height="32" role="img" aria-label="Ammunition Media">
+  <rect x="798.5" y="362.0" width="92.0" height="92.0" rx="16" fill="#0b2a4a"/>
+  <g transform="matrix(1.3333333,0,0,-1.3333333,0,793.70133)">
+    <g
+       id="g42">
+      <g
+         id="g44"
+         >
+        <g
+           id="g50"
+           transform="translate(633.41,270.1286)">
+          <path
+             d="m 0,0 c -10.615,0 -19.216,8.601 -19.216,19.216 0,10.615 8.601,19.216 19.216,19.216 10.606,0 19.216,-8.601 19.216,-19.216 C 19.216,8.601 10.606,0 0,0 m 0,50.213 c -17.123,0 -30.997,-13.874 -30.997,-30.997 0,-17.123 13.874,-30.996 30.997,-30.996 17.114,0 30.997,13.873 30.997,30.996 0,17.123 -13.883,30.997 -30.997,30.997"
+             style="fill:#c8102e;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path52" />
+        </g>
+        <g
+           id="g54"
+           transform="translate(631.4553,301.733)">
+          <path
+             d="m 0,0 v -1.633 c -4.413,-0.833 -7.877,-4.297 -8.71,-8.71 h -1.625 C -9.477,-5.015 -5.328,-0.866 0,0"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path56" />
+        </g>
+        <g
+           id="g58"
+           transform="translate(631.4553,278.5894)">
+          <path
+             d="M 0,0 V -1.625 C -5.328,-0.767 -9.477,3.382 -10.335,8.71 H -8.71 C -7.877,4.297 -4.413,0.833 0,0"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path60" />
+        </g>
+        <g
+           id="g62"
+           transform="translate(645.889,287.2992)">
+          <path
+             d="m 0,0 c -0.866,-5.328 -5.015,-9.477 -10.343,-10.335 v 1.625 c 4.413,0.833 7.877,4.297 8.71,8.71 z"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path64" />
+        </g>
+        <g
+           id="g66"
+           transform="translate(645.889,291.3902)">
+          <path
+             d="m 0,0 h -1.633 c -0.833,4.413 -4.297,7.877 -8.71,8.71 v 1.633 C -5.015,9.477 -0.866,5.328 0,0"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path68" />
+        </g>
+        <path
+           d="m 618.103,290.151 h 7.135 v -1.613 h -7.135 z"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path70" />
+        <path
+           d="m 641.582,290.151 h 7.135 v -1.613 h -7.135 z"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path72" />
+        <path
+           d="m 632.696,281.173 h 1.613 v -7.135 h -1.613 z"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path74" />
+        <path
+           d="m 632.696,304.652 h 1.613 v -7.135 h -1.613 z"
+           style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path76" />
+        <g
+           id="g78"
+           transform="translate(636.3601,289.3447)">
+          <path
+             d="m 0,0 c 0,-1.629 -1.321,-2.95 -2.95,-2.95 -1.629,0 -2.95,1.321 -2.95,2.95 0,1.629 1.321,2.95 2.95,2.95 C -1.321,2.95 0,1.629 0,0"
+             style="fill:#c8102e;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path80" />
+        </g>
+      </g>
+    </g>
+  </g>
 </svg>

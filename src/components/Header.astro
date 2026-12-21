@@ -1,4 +1,6 @@
 ---
+import Logo from './Logo.astro';
+
 export interface Props {
   currentPath: string;
 }
@@ -27,8 +29,7 @@ const isCompanyActive = companyItems.some(
 <header class="site-header" id="site-header">
   <div class="header__inner">
     <a href="/" class="header__logo" aria-label="Ammunition Media Home">
-      <span class="logo-text">AMMUNITI<span class="logo-o">◎</span>N</span>
-      <span class="logo-sub">M E D I A</span>
+      <Logo variant="on-dark" />
     </a>
 
     <nav class="header__nav" id="main-nav" aria-label="Main navigation">
@@ -108,10 +109,10 @@ const isCompanyActive = companyItems.some(
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(5, 5, 16, 0.85);
+    background: rgba(11, 42, 74, 0.96);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    border-bottom: 1px solid var(--color-border);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     height: var(--header-height);
   }
 
@@ -128,37 +129,14 @@ const isCompanyActive = companyItems.some(
   /* Logo */
   .header__logo {
     display: flex;
-    flex-direction: column;
+    align-items: center;
     text-decoration: none;
     line-height: 1;
   }
 
-  .logo-text {
-    font-family: var(--font-heading);
-    font-size: 1.35rem;
-    font-weight: 600;
-    color: var(--color-text);
-    letter-spacing: 0.12em;
-  }
-
-  .logo-o {
-    background: linear-gradient(135deg, var(--color-accent-start), var(--color-accent-end));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-
-  .logo-sub {
-    font-family: var(--font-body);
-    font-size: 0.5rem;
-    font-weight: 500;
-    background: linear-gradient(135deg, var(--color-accent-start), var(--color-accent-end));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    letter-spacing: 0.4em;
-    text-align: right;
-    margin-top: 2px;
+  .header__logo :global(.brand-logo) {
+    height: 46px;
+    width: auto;
   }
 
   /* Navigation */
@@ -177,7 +155,7 @@ const isCompanyActive = companyItems.some(
     font-family: var(--font-body);
     font-size: 0.85rem;
     font-weight: 500;
-    color: var(--color-text-secondary);
+    color: var(--color-on-dark-secondary);
     text-decoration: none;
     padding: 0.25rem 0;
     position: relative;
@@ -197,14 +175,14 @@ const isCompanyActive = companyItems.some(
     left: 0;
     width: 0;
     height: 2px;
-    background: linear-gradient(90deg, var(--color-accent-start), var(--color-accent-end));
+    background: var(--color-crimson);
     transition: width var(--transition-base);
     border-radius: 1px;
   }
 
   .nav__link:hover,
   .nav__link--active {
-    color: var(--color-text);
+    color: var(--color-on-dark);
   }
 
   .nav__link:hover::after,
@@ -228,10 +206,10 @@ const isCompanyActive = companyItems.some(
     left: 50%;
     transform: translateX(-50%);
     min-width: 180px;
-    background: rgba(13, 13, 26, 0.95);
+    background: var(--color-navy-elevated);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    border: 1px solid var(--glass-border);
+    border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 12px;
     padding: 0.5rem;
     list-style: none;
@@ -259,7 +237,7 @@ const isCompanyActive = companyItems.some(
     padding: 0.6rem 1rem;
     font-size: 0.85rem;
     font-weight: 500;
-    color: var(--color-text-secondary);
+    color: var(--color-on-dark-secondary);
     border-radius: 8px;
     text-decoration: none;
     transition: color var(--transition-fast), background var(--transition-fast);
@@ -267,8 +245,8 @@ const isCompanyActive = companyItems.some(
 
   .nav__dropdown-link:hover,
   .nav__dropdown-link--active {
-    color: var(--color-text);
-    background: rgba(99, 102, 241, 0.1);
+    color: var(--color-on-dark);
+    background: rgba(31, 95, 191, 0.28);
   }
 
   /* Actions */
@@ -279,7 +257,7 @@ const isCompanyActive = companyItems.some(
   }
 
   .social-link {
-    color: var(--color-text-secondary);
+    color: var(--color-on-dark-secondary);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -287,14 +265,14 @@ const isCompanyActive = companyItems.some(
   }
 
   .social-link:hover {
-    color: var(--color-text);
+    color: var(--color-on-dark);
   }
 
   .header__cta {
     display: inline-flex;
     align-items: center;
     padding: 0.5rem 1.25rem;
-    background: linear-gradient(135deg, var(--color-accent-start), var(--color-accent-end));
+    background: var(--color-crimson);
     color: #ffffff;
     font-size: 0.8rem;
     font-weight: 600;
@@ -321,7 +299,7 @@ const isCompanyActive = companyItems.some(
   .toggle-bar {
     width: 24px;
     height: 2px;
-    background: var(--color-text);
+    background: var(--color-on-dark);
     transition: transform var(--transition-base), opacity var(--transition-base);
     border-radius: 1px;
   }
@@ -343,7 +321,7 @@ const isCompanyActive = companyItems.some(
     .site-header {
       backdrop-filter: none;
       -webkit-backdrop-filter: none;
-      background: rgba(5, 5, 16, 0.96);
+      background: rgba(11, 42, 74, 0.98);
     }
 
     .header__toggle {
@@ -360,7 +338,7 @@ const isCompanyActive = companyItems.some(
       left: 0;
       right: 0;
       bottom: 0;
-      background: rgba(5, 5, 16, 0.98);
+      background: rgba(11, 42, 74, 0.98);
       backdrop-filter: blur(30px);
       -webkit-backdrop-filter: blur(30px);
       display: flex;
@@ -387,7 +365,7 @@ const isCompanyActive = companyItems.some(
 
     .nav__link {
       font-size: 1.4rem;
-      color: var(--color-text);
+      color: var(--color-on-dark);
     }
 
     /* Flatten dropdown on mobile */
@@ -421,7 +399,7 @@ const isCompanyActive = companyItems.some(
       font-size: 1.4rem;
       padding: 0;
       background: none;
-      color: var(--color-text);
+      color: var(--color-on-dark);
     }
 
     .nav__dropdown-link:hover {
