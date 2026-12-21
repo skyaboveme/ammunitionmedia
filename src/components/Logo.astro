@@ -1,0 +1,17 @@
+---
+export interface Props {
+  variant?: 'on-dark' | 'on-light';
+  class?: string;
+}
+
+const { variant = 'on-dark', class: className } = Astro.props;
+const src = variant === 'on-light' ? '/images/logo.svg' : '/images/logo-on-dark.svg';
+---
+
+<img
+  src={src}
+  alt="Ammunition Media"
+  class:list={['brand-logo', className]}
+  width="220"
+  height="44"
+/>
