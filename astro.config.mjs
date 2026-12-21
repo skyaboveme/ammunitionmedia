@@ -4,7 +4,11 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://www.ammunition.media',
   output: 'static',
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      filter: (page) => !page.includes('/geo-website') && !page.includes('/industries/healthcare-pharma'),
+    }),
+  ],
   build: {
     format: 'directory',
   },

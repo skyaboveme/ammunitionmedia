@@ -26,12 +26,23 @@ const ogImageUrl = ogImage.startsWith('http') ? ogImage : new URL(ogImage, siteU
 
 // Build breadcrumbs from URL path
 const pathSegments = Astro.url.pathname.split('/').filter(Boolean);
+const breadcrumbNames: Record<string, string> = {
+  'ai-websites': 'AI Websites',
+  'modern-media': 'Modern Media',
+  'retail-ecommerce': 'Retail and E-Commerce',
+  'healthcare': 'Healthcare',
+  'real-estate': 'Real Estate',
+  'financial-services': 'Financial Services',
+  'entertainment-media': 'Entertainment and Media',
+  'travel-tourism': 'Travel and Tourism',
+  'attorneys-legal': 'Attorneys and Legal Services',
+};
 const breadcrumbItems = [
   { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
   ...pathSegments.map((seg, i) => ({
     '@type': 'ListItem',
     position: i + 2,
-    name: seg.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '),
+    name: breadcrumbNames[seg] || seg.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '),
     item: `${siteUrl}/${pathSegments.slice(0, i + 1).join('/')}/`,
   })),
 ];
@@ -51,24 +62,28 @@ const orgSchema = {
     '@type': 'Person',
     '@id': `${siteUrl}/#founder`,
     name: 'John Mark Rankins',
-    jobTitle: 'Founder & CEO',
+    jobTitle: 'Founder & Lead, Intelligence | Growth',
     worksFor: { '@id': `${siteUrl}/#organization` },
   },
   contactPoint: {
     '@type': 'ContactPoint',
     email: 'johnmark@ammunition.media',
+    telephone: '419-494-8450',
     contactType: 'sales',
     availableLanguage: 'English',
   },
   areaServed: [
-    { '@type': 'City', name: 'Toledo', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Beaufort', addressRegion: 'SC', addressCountry: 'US' },
+    { '@type': 'City', name: 'Bowling Green', addressRegion: 'OH', addressCountry: 'US' },
     { '@type': 'Country', name: 'United States' },
   ],
-  address: [
-    { '@type': 'PostalAddress', addressLocality: 'Toledo', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'PostalAddress', addressLocality: 'Beaufort', addressRegion: 'SC', addressCountry: 'US' },
-  ],
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'P.O. Box 1271',
+    addressLocality: 'Bowling Green',
+    addressRegion: 'OH',
+    postalCode: '43402',
+    addressCountry: 'US',
+  },
   knowsAbout: [
     'Connected Television Advertising', 'CTV', 'OTT Advertising',
     'Programmatic Display Advertising', 'Digital Audio Advertising',
@@ -87,7 +102,7 @@ const orgSchema = {
       { '@type': 'Service', name: 'Identity Resolution', description: 'Cross-device matching, cookie-free solutions, and unified customer view' },
       { '@type': 'Service', name: 'Digital Out of Home (DOOH)', description: 'Programmatic billboard ads, location-based targeting' },
       { '@type': 'Service', name: 'Retail Media Networks', description: 'Shopper marketing, first-party retail data, and closed-loop attribution' },
-      { '@type': 'Service', name: 'GEO Website', description: 'AI-ready website design with Generative Engine Optimization starting at $2,500', offers: { '@type': 'Offer', price: '2500', priceCurrency: 'USD' } },
+      { '@type': 'Service', name: 'AI Websites', description: 'Custom-coded, AI-ready websites engineered for Generative Engine Optimization and AI search visibility, starting at $2,500', offers: { '@type': 'Offer', price: '2500', priceCurrency: 'USD' } },
     ],
   },
   sameAs: [

@@ -3,7 +3,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Hero3D from '../components/Hero3D.astro';
-import StatsBar from '../components/StatsBar.astro';
 import ServiceGrid from '../components/ServiceGrid.astro';
 import PhilosophyCards from '../components/PhilosophyCards.astro';
 import InsightCard from '../components/InsightCard.astro';
@@ -15,13 +14,6 @@ const allPosts = await getCollection('insights');
 const latestPosts = allPosts
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
   .slice(0, 3);
-
-const stats = [
-  { value: '6', label: 'Core Channels' },
-  { value: '87%', label: 'US CTV Reach' },
-  { value: '11+', label: 'Industry Insights' },
-  { value: '2', label: 'Markets' },
-];
 
 const digitalServices = [
   {
@@ -133,8 +125,6 @@ const philosophyBlocks = [
   />
 
   <LogoMarquee />
-
-  <StatsBar stats={stats} />
 
   <ServiceGrid
     title="What We "

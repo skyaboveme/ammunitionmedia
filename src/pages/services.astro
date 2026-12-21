@@ -141,7 +141,7 @@ const philosophyBlocks = [
 
 <BaseLayout
   title="Services - Ammunition Media"
-  description="Ammunition Media offers Connected TV, Digital Audio, Programmatic, DOOH, Retail Media, PESO PR, Entertainment & Events, Influencer Marketing, and Sponsorship services."
+  description="Ammunition Media offers Connected TV, Digital Audio, Programmatic, DOOH, Retail Media, AI-Enabled GEO Websites, PESO PR, Entertainment and Events, Influencer Marketing, and Sponsorship services."
 >
   <Header slot="header" currentPath="/services/" />
 
@@ -159,6 +159,22 @@ const philosophyBlocks = [
     services={digitalServices}
     id="digital-media"
   />
+
+  <section class="ai-websites-teaser section" id="ai-websites">
+    <div class="container">
+      <div class="ai-websites-teaser__card glass-card reveal">
+        <span class="ai-websites-teaser__label">Website Development</span>
+        <h2>AI-Enabled <span class="gradient-text">GEO Websites</span></h2>
+        <p>We build custom-coded, AI-ready websites engineered for Generative Engine Optimization. Clean semantic HTML, structured JSON-LD schema, and clear entity signals help ChatGPT, Perplexity, and Google AI Overviews understand and cite your business. These are developer-built sites, not generic AI template builders.</p>
+        <a href="/ai-websites/" class="ai-websites-teaser__link">
+          Explore AI Websites
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
 
   <ServiceGrid
     title="PR, Events & "
@@ -185,3 +201,49 @@ const philosophyBlocks = [
 
   <Footer slot="footer" />
 </BaseLayout>
+
+<style>
+  .ai-websites-teaser__card {
+    padding: var(--space-xl);
+    max-width: 860px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .ai-websites-teaser__label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--color-accent-solid);
+    margin-bottom: var(--space-sm);
+  }
+
+  .ai-websites-teaser__card h2 {
+    font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .ai-websites-teaser__card p {
+    font-size: 1.05rem;
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+    margin-bottom: var(--space-lg);
+  }
+
+  .ai-websites-teaser__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--color-accent-solid);
+    text-decoration: none;
+    transition: gap var(--transition-fast);
+  }
+
+  .ai-websites-teaser__link:hover {
+    gap: 0.6rem;
+  }
+</style>

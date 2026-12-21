@@ -4,20 +4,11 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Hero from '../components/Hero.astro';
 
-const locations = [
-  {
-    city: 'Toledo',
-    state: 'Ohio',
-    description: 'Our Midwest hub, connecting brands across the Great Lakes region and beyond.',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>`,
-  },
-  {
-    city: 'Beaufort',
-    state: 'South Carolina',
-    description: 'Our Southeast presence, serving brands across the Lowcountry and Atlantic coast.',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>`,
-  },
-];
+const mailingAddress = {
+  line: 'P.O. Box 1271, Bowling Green, Ohio 43402',
+  description: 'Mail correspondence for Ammunition Media. Reach us by phone or email to schedule a consultation.',
+  icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>`,
+};
 
 const values = [
   {
@@ -45,7 +36,7 @@ const values = [
 
 <BaseLayout
   title="About Us | Ammunition Media"
-  description="Learn about Ammunition Media, led by founder John Mark Rankins. Modern AdTech solutions from Toledo, Ohio and Beaufort, South Carolina."
+  description="Learn about Ammunition Media, led by John Mark Rankins, Founder and Lead, Intelligence | Growth. Modern AdTech solutions from Bowling Green, Ohio."
 >
   <Header slot="header" currentPath="/about/" />
 
@@ -64,7 +55,7 @@ const values = [
         <div class="founder__image-wrap">
           <img
             src="/images/johnmark-headshot.webp"
-            alt="John Mark Rankins, Founder of Ammunition Media"
+            alt="John Mark Rankins, Founder and Lead, Intelligence | Growth at Ammunition Media"
             class="founder__image"
             width="400"
             height="400"
@@ -73,7 +64,7 @@ const values = [
           <div class="founder__image-glow" aria-hidden="true"></div>
         </div>
         <div class="founder__content">
-          <span class="founder__label">Founder & CEO</span>
+          <span class="founder__label">Founder & Lead, Intelligence | Growth</span>
           <h2 class="founder__name">John Mark <span class="gradient-text">Rankins</span></h2>
           <p>John Mark Rankins founded Ammunition Media with a clear mission: to make enterprise-grade advertising technology accessible to ambitious brands of every size.</p>
           <p>With deep expertise in programmatic media, identity resolution, and multi-channel campaign strategy, John Mark has spent his career at the intersection of data science and creative storytelling.</p>
@@ -123,18 +114,16 @@ const values = [
     </div>
   </section>
 
-  <!-- Locations Section -->
+  <!-- Mailing Address Section -->
   <section class="locations section">
     <div class="container">
-      <h2 class="locations__title reveal">Our <span class="gradient-text">Markets</span></h2>
-      <div class="locations__grid">
-        {locations.map((loc, i) => (
-          <div class={`locations__card glass-card reveal reveal-delay-${i + 1}`}>
-            <div class="locations__icon" set:html={loc.icon} />
-            <h3>{loc.city}, <span class="gradient-text">{loc.state}</span></h3>
-            <p>{loc.description}</p>
-          </div>
-        ))}
+      <h2 class="locations__title reveal">Mailing <span class="gradient-text">Address</span></h2>
+      <div class="locations__grid locations__grid--single">
+        <div class="locations__card glass-card reveal">
+          <div class="locations__icon" set:html={mailingAddress.icon} />
+          <h3>{mailingAddress.line}</h3>
+          <p>{mailingAddress.description}</p>
+        </div>
       </div>
     </div>
   </section>
@@ -310,6 +299,11 @@ const values = [
     gap: var(--space-md);
     max-width: 800px;
     margin: 0 auto;
+  }
+
+  .locations__grid--single {
+    grid-template-columns: 1fr;
+    max-width: 560px;
   }
 
   .locations__card {
