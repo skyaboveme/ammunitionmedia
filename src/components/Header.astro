@@ -8,11 +8,18 @@ export interface Props {
 const { currentPath } = Astro.props;
 
 const navItems = [
-  { label: 'Home', href: '/' },
-  { label: 'Services', href: '/services/' },
   { label: 'AI Websites', href: '/ai-websites/' },
   { label: 'Modern Media', href: '/modern-media/' },
   { label: 'Insights', href: '/insights/' },
+];
+
+const servicesItems = [
+  { label: 'All Services', href: '/services/' },
+  { label: 'Programmatic Streaming', href: '/services/programmatic-streaming/' },
+  { label: 'CTV and OTT', href: '/services/ctv-ott/' },
+  { label: 'Streaming Audio', href: '/services/streaming-audio/' },
+  { label: 'Addressable Display', href: '/services/addressable-display/' },
+  { label: 'PESO PR', href: '/services/peso-pr/' },
 ];
 
 const companyItems = [
@@ -21,6 +28,9 @@ const companyItems = [
   { label: 'Service Areas', href: '/service-areas/' },
   { label: 'Contact', href: '/contact/' },
 ];
+
+const isServicesActive =
+  currentPath === '/services/' || currentPath.startsWith('/services/');
 
 const isCompanyActive = companyItems.some(
   (item) => currentPath === item.href || currentPath.startsWith(item.href)
@@ -35,6 +45,55 @@ const isCompanyActive = companyItems.some(
 
     <nav class="header__nav" id="main-nav" aria-label="Main navigation">
       <ul class="nav__list">
+        <li class="nav__item">
+          <a
+            href="/"
+            class:list={['nav__link', { 'nav__link--active': currentPath === '/' }]}
+          >
+            Home
+          </a>
+        </li>
+        <li class="nav__item nav__item--mobile-only">
+          <a
+            href="/services/"
+            class:list={['nav__link', { 'nav__link--active': currentPath === '/services/' }]}
+          >
+            Services
+          </a>
+        </li>
+        <li class="nav__item nav__item--mobile-only">
+          <a
+            href="/services/peso-pr/"
+            class:list={['nav__link', { 'nav__link--active': currentPath.startsWith('/services/peso-pr') }]}
+          >
+            PESO PR
+          </a>
+        </li>
+        <!-- Services Dropdown -->
+        <li class="nav__item nav__item--dropdown nav__item--services-menu">
+          <button
+            class:list={['nav__link nav__dropdown-trigger', { 'nav__link--active': isServicesActive }]}
+            aria-expanded="false"
+            aria-haspopup="true"
+          >
+            Services
+            <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+          <ul class="nav__dropdown nav__dropdown--services">
+            {servicesItems.map((item) => (
+              <li>
+                <a
+                  href={item.href}
+                  class:list={['nav__dropdown-link', { 'nav__dropdown-link--active': currentPath === item.href || (item.href !== '/services/' && currentPath.startsWith(item.href)) }]}
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </li>
         {navItems.map((item) => (
           <li class="nav__item">
             <a
@@ -227,6 +286,10 @@ const isCompanyActive = companyItems.some(
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
   }
 
+  .nav__dropdown--services {
+    min-width: 220px;
+  }
+
   .nav__item--dropdown:hover .nav__dropdown,
   .nav__item--dropdown.is-open .nav__dropdown {
     opacity: 1;
@@ -287,7 +350,8 @@ const isCompanyActive = companyItems.some(
     color: #ffffff;
   }
 
-  .nav__item--phone {
+  .nav__item--phone,
+  .nav__item--mobile-only {
     display: none;
   }
 
@@ -361,7 +425,7 @@ const isCompanyActive = companyItems.some(
 
     .header__nav {
       position: fixed;
-      top: 0;
+      top: var(--header-height);
       left: 0;
       right: 0;
       bottom: 0;
@@ -376,7 +440,7 @@ const isCompanyActive = companyItems.some(
       transition: opacity var(--transition-base);
       z-index: 999;
       overflow-y: auto;
-      padding: calc(var(--header-height) + 1rem) 1.25rem 1.5rem;
+      padding: 1rem 1.25rem 1.5rem;
     }
 
     .header__nav.is-open {
@@ -440,8 +504,13 @@ const isCompanyActive = companyItems.some(
       background: none;
     }
 
-    .nav__item--phone {
+    .nav__item--phone,
+    .nav__item--mobile-only {
       display: list-item;
+    }
+
+    .nav__item--dropdown.nav__item--services-menu {
+      display: none;
     }
   }
 </style>

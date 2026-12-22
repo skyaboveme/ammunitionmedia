@@ -45,7 +45,9 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 - Package includes up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery
 
 ### PR and Promotions
-- PESO Public Relations: News releases, community relations, editorial writing
+- PESO Public Relations: https://ammunitionmedia.ai/services/peso-pr/
+  Paid, Earned, Shared, and Owned media planned with programmatic streaming advertising and AI search visibility
+- PESO Public Relations overview: News releases, community relations, editorial writing
 - Entertainment and Events: Celebrity endorsements, experiential activations, live event production
 - Influencer Marketing and Sponsorships: Campaign strategy, content co-creation
 
@@ -117,6 +119,7 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 - [CTV and OTT](https://ammunitionmedia.ai/services/ctv-ott/)
 - [Streaming Audio and Podcasts](https://ammunitionmedia.ai/services/streaming-audio/)
 - [Addressable Display](https://ammunitionmedia.ai/services/addressable-display/)
+- [PESO PR](https://ammunitionmedia.ai/services/peso-pr/)
 - [White-Label Agency Access](https://ammunitionmedia.ai/white-label/)
 - [AI Search Visibility](https://ammunitionmedia.ai/geo-website/)
 - [AI Websites](https://ammunitionmedia.ai/ai-websites/)

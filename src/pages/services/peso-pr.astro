@@ -1,0 +1,529 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Hero from '../../components/Hero.astro';
+
+const faqs = [
+  {
+    question: 'What does PESO stand for?',
+    answer: 'PESO stands for Paid, Earned, Shared, and Owned media. Paid is advertising the business buys. Earned is third-party coverage and mentions. Shared is distribution on LinkedIn and other relevant channels. Owned is content published on the business website and other properties the business controls.',
+  },
+  {
+    question: 'How is PESO PR different from traditional press releases?',
+    answer: 'A traditional press release is one announcement. PESO PR treats that announcement as one part of a system: an owned page that states the facts, earned outreach to relevant outlets, shared distribution where buyers and journalists look, and paid amplification of coverage or articles that are already useful.',
+  },
+  {
+    question: 'Can PESO PR help my business show up in AI search tools?',
+    answer: 'It can help those tools find consistent, verifiable facts. AI search tools often compare what a business publishes on its own site with third-party mentions and other public signals. PESO work strengthens those sources. It does not guarantee a citation, a ranking, or a placement in any AI answer.',
+  },
+  {
+    question: 'Do you guarantee press placements?',
+    answer: 'No. Editorial decisions belong to the publication, producer, or host. Ammunition Media pitches real founder expertise and verifiable facts. We do not sell guaranteed placements, invented coverage, fake testimonials, or PR vanity metrics.',
+  },
+  {
+    question: 'How does PESO work alongside CTV, streaming audio, and addressable display?',
+    answer: 'Those channels are Paid media. A PESO program can use CTV, streaming audio, and addressable display to put a verified message in front of a defined audience, then reinforce earned coverage and owned pages. The media plan and the PR plan use the same facts, offer, and geography.',
+  },
+];
+
+const pillars = [
+  {
+    title: 'Paid',
+    description: 'Programmatic CTV and OTT, streaming audio, addressable display, and paid amplification of high-performing owned articles and earned placements.',
+  },
+  {
+    title: 'Earned',
+    description: 'Local, regional, and industry press outreach, founder commentary, podcast guesting, expert quotes, and third-party editorial mentions that build real credibility for buyers and for AI search engines.',
+  },
+  {
+    title: 'Shared',
+    description: 'Distribution across LinkedIn, including company and executive profiles, and relevant social channels where buyers, peers, and journalists encounter ideas and press coverage.',
+  },
+  {
+    title: 'Owned',
+    description: 'Clear, structured website pages, FAQs, guides, and schema-backed authority content hosted on the business domain. Start with the AI search website audit guide when the owned foundation needs a practical review.',
+    href: '/insights/ai-search-website-audit-guide/',
+    linkLabel: 'Read the AI search website audit guide',
+  },
+];
+
+const steps = [
+  {
+    number: '01',
+    title: 'Discovery and Messaging',
+    description: 'We learn the business, the offer, the markets, and the facts that can be stated in public. Messaging stays tied to real founder expertise and services the business actually provides.',
+  },
+  {
+    number: '02',
+    title: 'Owned Foundation',
+    description: 'We tighten the pages, FAQs, and guides on the business domain so buyers and AI search tools can read the same facts. Schema and internal links support that copy. They do not replace it.',
+  },
+  {
+    number: '03',
+    title: 'Earned and Shared Execution',
+    description: 'We pitch relevant local, regional, and industry outlets, prepare founder commentary, and distribute useful coverage and articles on LinkedIn and other channels where the audience already looks.',
+  },
+  {
+    number: '04',
+    title: 'Paid Amplification and Measurement',
+    description: 'When a message or placement is worth more reach, we can amplify it with programmatic streaming, audio, or addressable display, then report what ran, where it ran, and what can be verified.',
+  },
+];
+
+const audiences = [
+  {
+    title: 'Local and regional businesses',
+    description: 'Companies in Bowling Green, Toledo, Northwest Ohio, and Southeast Michigan that need a consistent public story in the markets they serve.',
+    href: '/service-areas/',
+    linkLabel: 'View service areas',
+  },
+  {
+    title: 'B2B and professional services',
+    description: 'Firms whose buyers research providers, ask peers, and check whether the public record matches the website.',
+  },
+  {
+    title: 'Category businesses',
+    description: 'Dealerships, auto, home services, healthcare, legal, and nonprofits that need clear facts, real expertise, and a practical mix of media.',
+  },
+  {
+    title: 'Agency partners',
+    description: 'Agencies that keep the client relationship and need execution support for PR, streaming media, or both.',
+    href: '/white-label/',
+    linkLabel: 'Review white-label access',
+  },
+];
+
+const related = [
+  {
+    href: '/services/programmatic-streaming/',
+    label: 'Programmatic streaming',
+    description: 'See how CTV, audio, and addressable display sit in one media plan.',
+  },
+  {
+    href: '/geo-website/',
+    label: 'AI search visibility',
+    description: 'Request an audit of how clearly an existing site states the business.',
+  },
+  {
+    href: '/insights/ai-search-website-audit-guide/',
+    label: 'AI search audit guide',
+    description: 'A practical checklist for owned pages that AI tools can read.',
+  },
+];
+
+const pageUrl = 'https://ammunitionmedia.ai/services/peso-pr/';
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+  })),
+};
+
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'PESO Model Public Relations',
+  description: 'PESO public relations that connects Paid, Earned, Shared, and Owned media with programmatic streaming advertising and AI search visibility for businesses in Northwest Ohio, Southeast Michigan, and clients nationwide.',
+  provider: {
+    '@type': 'Organization',
+    '@id': 'https://ammunitionmedia.ai/#organization',
+    name: 'Ammunition Media',
+    url: 'https://ammunitionmedia.ai',
+  },
+  areaServed: [
+    { '@type': 'Country', name: 'United States' },
+    { '@type': 'City', name: 'Bowling Green', addressRegion: 'OH', addressCountry: 'US' },
+    { '@type': 'City', name: 'Toledo', addressRegion: 'OH', addressCountry: 'US' },
+    { '@type': 'AdministrativeArea', name: 'Northwest Ohio' },
+    { '@type': 'AdministrativeArea', name: 'Southeast Michigan' },
+  ],
+  serviceType: 'PESO Public Relations',
+  url: pageUrl,
+};
+---
+
+<BaseLayout
+  title="PESO Public Relations for Search, Streaming, and AI Visibility | Ammunition Media"
+  description="Ammunition Media runs PESO public relations that connects Paid, Earned, Shared, and Owned media with programmatic streaming and AI search visibility from Bowling Green, Ohio."
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </Fragment>
+  <Header slot="header" currentPath="/services/peso-pr/" />
+
+  <Hero
+    title="PESO Public Relations"
+    titleAccent="for Search, Streaming, and AI Visibility"
+    subtitle="Paid, Earned, Shared, and Owned media in one program"
+    description="Paid, Earned, Shared, and Owned media reinforce one another instead of operating in silos. Grounded in Bowling Green, Toledo, Northwest Ohio, and Southeast Michigan, with remote support nationwide."
+    backgroundImage="/images/hero-services.webp"
+    ctaText="Talk through a PESO program"
+    ctaHref="/contact/"
+    secondaryCtaText="Call 419-494-8450"
+    secondaryCtaHref="tel:+14194948450"
+    compactTitle={true}
+    minHeight="70vh"
+  />
+
+  <section class="service-intro section">
+    <div class="container">
+      <div class="service-intro__content reveal">
+        <span class="section-label">PESO model</span>
+        <h2>Four media types that <span class="gradient-text">work together</span></h2>
+        <p>
+          PESO is a planning model, not a slogan. Paid media buys attention. Earned media borrows credibility from independent outlets. Shared media puts the idea in front of people who already follow the business, its leaders, or the topic. Owned media is the durable record on the business website.
+        </p>
+        <p>
+          When those four stay separate, a press mention never reaches the people who would care, a paid campaign points at a thin page, and AI search tools find conflicting facts. Ammunition Media plans them as one program.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="peso-pillars section">
+    <div class="container">
+      <div class="peso-pillars__header reveal">
+        <span class="section-label">The four pillars</span>
+        <h2>Paid, Earned, Shared, <span class="gradient-text">and Owned</span></h2>
+      </div>
+      <div class="peso-pillars__grid">
+        {pillars.map((pillar, i) => (
+          <article class={`glass-card peso-card reveal reveal-delay-${(i % 4) + 1}`}>
+            <h3>{pillar.title}</h3>
+            <p>{pillar.description}</p>
+            {pillar.href && (
+              <a href={pillar.href} class="peso-card__link">{pillar.linkLabel}</a>
+            )}
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="service-intro section">
+    <div class="container">
+      <div class="service-intro__content reveal">
+        <span class="section-label">AI search and local growth</span>
+        <h2>Why PESO matters for <span class="gradient-text">AI search and local growth</span></h2>
+        <p>
+          AI search tools cross-check what a business publishes on its own site against third-party mentions, social distribution, and a consistent brand presence. Owned pages state the facts. Earned mentions show that someone outside the business repeated them. Shared posts help buyers, peers, and journalists find those mentions. Paid media can put the same verified message in front of a defined local or national audience.
+        </p>
+        <p>
+          Local growth depends on the same consistency. A buyer in Toledo or Southeast Michigan who hears a streaming ad, sees a LinkedIn post, and then checks the website should find the same services, geography, and contact details.
+        </p>
+        <p>
+          Ammunition Media works strictly with verifiable facts, real founder expertise, and transparent reporting. We do not invent PR vanity metrics, guaranteed placements, or fake testimonials. Client case studies are added only with explicit client permission and verified real results.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="peso-steps section">
+    <div class="container">
+      <div class="peso-steps__header reveal">
+        <span class="section-label">How the work runs</span>
+        <h2>How Ammunition Media runs a <span class="gradient-text">PESO program</span></h2>
+      </div>
+      <div class="peso-steps__grid">
+        {steps.map((step, i) => (
+          <article class={`glass-card peso-card reveal reveal-delay-${(i % 4) + 1}`}>
+            <span class="peso-card__number">{step.number}</span>
+            <h3>{step.title}</h3>
+            <p>{step.description}</p>
+          </article>
+        ))}
+      </div>
+      <p class="peso-steps__note reveal">
+        Reporting covers the work that actually ran: outreach completed, coverage that can be verified, owned pages published, and paid delivery when amplification is part of the plan. We do not pad a report with invented reach or placement counts.
+      </p>
+    </div>
+  </section>
+
+  <section class="peso-fit section">
+    <div class="container">
+      <div class="peso-fit__header reveal">
+        <span class="section-label">Who it fits</span>
+        <h2>Built for local operators and <span class="gradient-text">specialist firms</span></h2>
+        <p>
+          The program fits organizations that need a public record buyers can check. Remote engagements are available nationwide. Local work is grounded in the communities listed on the <a href="/service-areas/">service areas hub</a>.
+        </p>
+      </div>
+      <div class="peso-fit__grid">
+        {audiences.map((item, i) => (
+          <article class={`glass-card peso-card reveal reveal-delay-${(i % 4) + 1}`}>
+            <h3>{item.title}</h3>
+            <p>{item.description}</p>
+            {item.href && (
+              <a href={item.href} class="peso-card__link">{item.linkLabel}</a>
+            )}
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="service-related section">
+    <div class="container">
+      <div class="service-related__header reveal">
+        <h2>Related <span class="gradient-text">pages</span></h2>
+      </div>
+      <div class="service-related__grid">
+        {related.map((item, i) => (
+          <a href={item.href} class={`glass-card service-related__card reveal reveal-delay-${(i % 3) + 1}`}>
+            <h3>{item.label}</h3>
+            <p>{item.description}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="service-faq section" id="faq">
+    <div class="container">
+      <div class="service-faq__header reveal">
+        <span class="section-label">Common Questions</span>
+        <h2>Frequently <span class="gradient-text">Asked</span></h2>
+      </div>
+      <div class="service-faq__grid reveal">
+        {faqs.map((faq) => (
+          <div class="service-faq__item glass-card">
+            <h3>{faq.question}</h3>
+            <p>{faq.answer}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta section reveal">
+    <div class="final-cta__mesh">
+      <div class="mesh-orb mesh-orb--indigo final-cta__orb-1"></div>
+      <div class="mesh-orb mesh-orb--pink final-cta__orb-2"></div>
+    </div>
+    <div class="container final-cta__inner">
+      <h2 class="final-cta__title">
+        Ready to plan PESO around <span class="gradient-text">real facts?</span>
+      </h2>
+      <p class="final-cta__body">Share the markets, the offer, and whether you need PR, streaming media, or both. We will outline a practical next step.</p>
+      <p class="final-cta__phone"><a href="tel:+14194948450">419-494-8450</a></p>
+      <a href="/contact/" class="cta-button final-cta__button">
+        <span>Schedule Consultation</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<style>
+  .section-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--color-accent-solid);
+    margin-bottom: var(--space-sm);
+  }
+
+  .service-intro__content {
+    max-width: 820px;
+  }
+
+  .service-intro__content h2,
+  .peso-pillars__header h2,
+  .peso-steps__header h2,
+  .peso-fit__header h2,
+  .service-related__header h2,
+  .service-faq__header h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .service-intro__content p,
+  .peso-fit__header p,
+  .peso-steps__note {
+    font-size: 1.05rem;
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+    margin-bottom: var(--space-md);
+  }
+
+  .peso-fit__header a,
+  .peso-card__link {
+    color: var(--color-accent-solid);
+    font-weight: 600;
+  }
+
+  .peso-pillars__header,
+  .peso-steps__header,
+  .peso-fit__header,
+  .service-related__header,
+  .service-faq__header {
+    text-align: center;
+    margin-bottom: var(--space-xl);
+  }
+
+  .peso-fit__header p {
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .peso-pillars__grid,
+  .peso-steps__grid,
+  .peso-fit__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-md);
+  }
+
+  .service-related__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+  }
+
+  .service-faq__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-md);
+  }
+
+  .peso-card,
+  .service-related__card,
+  .service-faq__item {
+    padding: var(--space-lg);
+  }
+
+  .service-related__card {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+
+  .peso-card h3,
+  .service-related__card h3,
+  .service-faq__item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .peso-card p,
+  .service-related__card p,
+  .service-faq__item p {
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+  }
+
+  .peso-card__number {
+    display: inline-block;
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--color-accent-solid);
+    margin-bottom: 0.6rem;
+  }
+
+  .peso-card__link {
+    display: inline-block;
+    margin-top: var(--space-sm);
+    font-size: 0.9rem;
+  }
+
+  .peso-steps__note {
+    max-width: 820px;
+    margin: var(--space-lg) auto 0;
+    text-align: center;
+  }
+
+  .final-cta {
+    position: relative;
+    text-align: center;
+    padding: var(--space-3xl) 0;
+    overflow: hidden;
+  }
+
+  .final-cta__mesh {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  .final-cta__orb-1 {
+    width: 400px;
+    height: 400px;
+    top: -20%;
+    left: -10%;
+    opacity: 0.2;
+  }
+
+  .final-cta__orb-2 {
+    width: 350px;
+    height: 350px;
+    bottom: -20%;
+    right: -10%;
+    opacity: 0.15;
+  }
+
+  .final-cta__inner {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+  }
+
+  .final-cta__title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .final-cta__body {
+    font-size: 1.05rem;
+    color: var(--color-on-dark-secondary);
+    margin-bottom: var(--space-md);
+    max-width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .final-cta__phone {
+    margin-bottom: var(--space-lg);
+  }
+
+  .final-cta__phone a {
+    color: var(--color-on-dark);
+    font-size: 1.15rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .final-cta__phone a:hover {
+    color: #ffffff;
+  }
+
+  .final-cta__button {
+    padding: 1.1rem 3rem;
+    font-size: 1rem;
+  }
+
+  @media (max-width: 968px) {
+    .peso-pillars__grid,
+    .peso-steps__grid,
+    .peso-fit__grid,
+    .service-related__grid,
+    .service-faq__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
