@@ -41,6 +41,8 @@ Ammunition Media offers white-label programmatic and DSP access for agencies. Th
 - Retail Media Networks: Shopper marketing, first-party retail data, and purchase-based targeting.
 
 ### PR, Events, and Influencer
+- PESO Public Relations: https://ammunitionmedia.ai/services/peso-pr/
+  PESO Model Public Relations covering Paid, Earned, Shared, and Owned media, integrated with programmatic streaming advertising and AI search visibility. Grounded in Bowling Green, Toledo, Northwest Ohio, and Southeast Michigan, with remote nationwide reach.
 - PESO Public Relations and Promotions: News releases, community relations, event management, editorial writing, on-air interview development, and charity and philanthropy.
 - Entertainment, Events, and Experiential: Celebrity endorsements, sports marketing, entertainment partnerships, experiential activations, live event production, and brand ambassador programs.
 - Influencer Marketing and Sponsorships: Influencer identification and vetting, campaign strategy and execution, sponsorship negotiation, content co-creation, and performance tracking.
@@ -195,6 +197,7 @@ What to expect after you reach out:
 - CTV and OTT: https://ammunitionmedia.ai/services/ctv-ott/
 - Streaming Audio and Podcasts: https://ammunitionmedia.ai/services/streaming-audio/
 - Addressable Display: https://ammunitionmedia.ai/services/addressable-display/
+- PESO PR: https://ammunitionmedia.ai/services/peso-pr/
 - White-Label Agency Access: https://ammunitionmedia.ai/white-label/
 - AI Search Visibility: https://ammunitionmedia.ai/geo-website/
 - AI Websites: https://ammunitionmedia.ai/ai-websites/
