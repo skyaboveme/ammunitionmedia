@@ -136,6 +136,8 @@ const isCompanyActive = companyItems.some(
     align-items: center;
     text-decoration: none;
     line-height: 1;
+    position: relative;
+    z-index: 1001;
   }
 
   .header__logo :global(.brand-logo) {
@@ -311,8 +313,12 @@ const isCompanyActive = companyItems.some(
   .header__toggle {
     display: none;
     flex-direction: column;
+    align-items: center;
+    justify-content: center;
     gap: 5px;
-    padding: 8px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 10px;
     z-index: 1001;
   }
 
@@ -341,7 +347,7 @@ const isCompanyActive = companyItems.some(
     .site-header {
       backdrop-filter: none;
       -webkit-backdrop-filter: none;
-      background: rgba(11, 42, 74, 0.98);
+      background: var(--color-navy);
     }
 
     .header__toggle {
@@ -358,18 +364,18 @@ const isCompanyActive = companyItems.some(
       left: 0;
       right: 0;
       bottom: 0;
-      background: rgba(11, 42, 74, 0.98);
-      backdrop-filter: blur(30px);
-      -webkit-backdrop-filter: blur(30px);
+      background: var(--color-navy);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: center;
       opacity: 0;
       pointer-events: none;
       transition: opacity var(--transition-base);
       z-index: 999;
       overflow-y: auto;
-      padding: calc(var(--header-height) + 1.5rem) 1.25rem 2rem;
+      padding: calc(var(--header-height) + 1rem) 1.25rem 1.5rem;
     }
 
     .header__nav.is-open {
@@ -380,12 +386,15 @@ const isCompanyActive = companyItems.some(
     .nav__list {
       flex-direction: column;
       align-items: center;
-      gap: 2rem;
+      gap: 0.35rem;
+      width: 100%;
     }
 
     .nav__link {
       font-size: 1.4rem;
       color: var(--color-on-dark);
+      min-height: 44px;
+      padding: 0.35rem 0.5rem;
     }
 
     /* Flatten dropdown on mobile */
@@ -412,12 +421,16 @@ const isCompanyActive = companyItems.some(
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 2rem;
+      gap: 0.35rem;
+      width: 100%;
     }
 
     .nav__dropdown-link {
       font-size: 1.4rem;
-      padding: 0;
+      padding: 0.35rem 0.5rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
       background: none;
       color: var(--color-on-dark);
     }

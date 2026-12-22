@@ -188,6 +188,7 @@ const {
     margin-top: var(--space-sm);
     padding: 1.1rem 2.75rem;
     font-size: 1rem;
+    min-height: 44px;
     animation: pulse-glow 3s ease-in-out infinite;
   }
 
@@ -214,11 +215,52 @@ const {
 
   @media (max-width: 768px) {
     .hero {
-      min-height: 80vh !important;
+      min-height: 80svh !important;
     }
 
-    .hero__orb-1 { width: 300px; height: 300px; }
-    .hero__orb-2 { width: 250px; height: 250px; }
-    .hero__orb-3 { width: 200px; height: 200px; }
+    .hero__content {
+      padding: 5.5rem 1.15rem 4.5rem;
+    }
+
+    .hero__title {
+      font-size: clamp(2.15rem, 9vw, 3.1rem);
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+    }
+
+    .hero__subtitle {
+      font-size: 1.05rem;
+    }
+
+    .hero__description {
+      font-size: 0.98rem;
+    }
+
+    .hero__cta {
+      width: min(100%, 22rem);
+      padding: 0.95rem 1.5rem;
+    }
+
+    .hero__orb-1 { width: 220px; height: 220px; filter: blur(56px); }
+    .hero__orb-2 { width: 180px; height: 180px; filter: blur(56px); }
+    .hero__orb-3 { width: 150px; height: 150px; filter: blur(48px); }
+
+    .hero__scroll {
+      display: none;
+    }
+  }
+
+  @media (max-width: 430px) {
+    .hero__title {
+      font-size: clamp(2rem, 8.6vw, 2.55rem);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero__cta,
+    .hero__scroll-line,
+    .mesh-orb {
+      animation: none;
+    }
   }
 </style>

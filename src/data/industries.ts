@@ -67,10 +67,10 @@ export const industries: Record<string, IndustryData> = {
       { name: 'Digital Out of Home', description: 'Dynamic billboards near dealership corridors and commuter routes.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/></svg>` },
       { name: 'Identity Resolution', description: 'Cross-device targeting of household-level auto intenders.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>` },
     ],
-    stats: [
-      { value: '4.2x', label: 'Showroom Visit Lift' },
-      { value: '67%', label: 'Lower Cost Per Lead' },
-      { value: '91%', label: 'Brand Recall Rate' },
+    highlights: [
+      { title: 'In-market reach', description: 'Plan streaming, audio, and out-of-home around shoppers who are researching vehicles and dealerships.' },
+      { title: 'Local inventory context', description: 'Keep creative and geography close to the rooftops and corridors that matter for each campaign.' },
+      { title: 'Coordinated follow-through', description: 'Align media, landing pages, and dealership contact paths so interested shoppers know the next step.' },
     ],
   },
   'real-estate': {
@@ -88,10 +88,10 @@ export const industries: Record<string, IndustryData> = {
       { name: 'Programmatic Display', description: 'Targeted ads on real estate portals, financial planning sites, and local news.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/></svg>` },
       { name: 'Digital Out of Home', description: 'Billboards and transit screens in target neighborhoods and commuter corridors.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/></svg>` },
     ],
-    stats: [
-      { value: '3.1x', label: 'Inquiry Volume Lift' },
-      { value: '52%', label: 'Lower Cost Per Lead' },
-      { value: '78%', label: 'Geo-Targeting Accuracy' },
+    highlights: [
+      { title: 'Hyper-local targeting', description: 'Focus campaigns on the neighborhoods, commute paths, and listing areas that match each property or brokerage.' },
+      { title: 'Buyer and renter intent', description: 'Reach people who are actively comparing homes, rentals, or investment options.' },
+      { title: 'Clear listing story', description: 'Use video, display, and out-of-home to show the property and the next step to inquire or tour.' },
     ],
   },
   'financial-services': {
@@ -109,10 +109,10 @@ export const industries: Record<string, IndustryData> = {
       { name: 'Digital Audio', description: 'Podcast sponsorships in finance, business, and lifestyle programming.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>` },
       { name: 'Programmatic Display', description: 'Contextual targeting on financial news, investment research, and business publications.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/></svg>` },
     ],
-    stats: [
-      { value: '287%', label: 'ROAS' },
-      { value: '$1.2M', label: 'AUM Generated' },
-      { value: '94%', label: 'Brand Safety Score' },
+    highlights: [
+      { title: 'Brand-safe placement', description: 'Keep financial messages in professional environments that support trust and compliance review.' },
+      { title: 'High-value audiences', description: 'Plan around households, business owners, and decision-makers who match the product.' },
+      { title: 'Sustained awareness', description: 'Stay present across a longer decision cycle with coordinated streaming, audio, and display.' },
     ],
   },
   'entertainment-media': {
@@ -130,10 +130,10 @@ export const industries: Record<string, IndustryData> = {
       { name: 'Digital Audio', description: 'Sponsorships and dynamic audio ads across podcasts and music streaming.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>` },
       { name: 'Digital Out of Home', description: 'Programmatic billboards and venue screens for event-driven campaigns.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/></svg>` },
     ],
-    stats: [
-      { value: '12M', label: 'Impressions Delivered' },
-      { value: '340%', label: 'Tune-In Lift' },
-      { value: '5.6x', label: 'Social Amplification' },
+    highlights: [
+      { title: 'Launch window coverage', description: 'Concentrate media in the short period when a title, tour, or release needs attention.' },
+      { title: 'Multi-platform reach', description: 'Meet audiences across streaming, audio, and venue or out-of-home screens.' },
+      { title: 'Tune-in and attendance', description: 'Point creative at a clear action such as watch, listen, buy tickets, or subscribe.' },
     ],
   },
   'travel-tourism': {

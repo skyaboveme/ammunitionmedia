@@ -4,8 +4,7 @@
    Palette: Deep navy, royal blue, crimson red, crisp white
    ============================================================ */
 
-/* ---------- Google Fonts ---------- */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+/* Fonts load from BaseLayout with display=swap. Unused weights are omitted. */
 
 /* ---------- CSS Custom Properties ---------- */
 :root {
@@ -211,6 +210,7 @@ p:last-child {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
+  min-height: 44px;
   padding: 1rem 2.5rem;
   background: var(--color-crimson);
   color: #ffffff;

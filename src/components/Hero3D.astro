@@ -31,7 +31,8 @@ const {
   <div class="hero3d__content">
     <p class="hero3d__subtitle">{subtitle}</p>
     <h1 class="hero3d__title">
-      {title} <span class="gradient-text">{titleAccent}</span>
+      {title}{' '}
+      <span class="gradient-text">{titleAccent}</span>
     </h1>
     <p class="hero3d__description">{description}</p>
     <a href={ctaHref} class="cta-button hero3d__cta">
@@ -50,16 +51,24 @@ const {
 </section>
 
 <script>
-  import * as THREE from 'three';
-  import { gsap } from 'gsap';
-  import { ScrollTrigger } from 'gsap/ScrollTrigger';
+  async function initHero3D() {
+  const canvas = document.getElementById('hero3d-canvas') as HTMLCanvasElement | null;
+  if (!canvas) return;
+
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const compactViewport = window.matchMedia('(max-width: 768px)').matches;
+  if (reduceMotion || compactViewport) {
+    canvas.hidden = true;
+    return;
+  }
+
+  const THREE = await import('three');
+  const { gsap } = await import('gsap');
+  const { ScrollTrigger } = await import('gsap/ScrollTrigger');
 
   gsap.registerPlugin(ScrollTrigger);
 
   // --- Scene Setup ---
-  const canvas = document.getElementById('hero3d-canvas') as HTMLCanvasElement;
-  if (!canvas) throw new Error('Canvas not found');
-
   const renderer = new THREE.WebGLRenderer({
     canvas,
     antialias: true,
@@ -326,6 +335,9 @@ const {
     camera.updateProjectionMatrix();
     renderer.setSize(window.innerWidth, window.innerHeight);
   });
+  }
+
+  initHero3D();
 </script>
 
 <style>
@@ -394,11 +406,17 @@ const {
   .hero3d__title {
     font-family: var(--font-heading);
     font-size: clamp(2.5rem, 7vw, 5rem);
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1.05;
     margin-bottom: var(--space-md);
     color: var(--color-on-dark);
     letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  .hero3d__title .gradient-text {
+    display: block;
+    text-wrap: balance;
   }
 
   .hero3d__description {
@@ -412,6 +430,7 @@ const {
   .hero3d__cta {
     padding: 1.1rem 3rem;
     font-size: 1rem;
+    min-height: 44px;
   }
 
   /* Scroll indicator */
@@ -452,12 +471,55 @@ const {
 
   /* Mobile adjustments */
   @media (max-width: 768px) {
+    .hero3d {
+      height: auto;
+      min-height: 86svh;
+      padding: 4.75rem 0 3rem;
+    }
+
+    #hero3d-canvas,
+    .hero3d__aberration {
+      display: none;
+    }
+
+    .hero3d__content {
+      padding: 0 1.15rem;
+    }
+
     .hero3d__title {
-      font-size: clamp(2rem, 8vw, 3rem);
+      font-size: clamp(1.85rem, 7.4vw, 2.45rem);
+      line-height: 1.15;
+    }
+
+    .hero3d__description {
+      font-size: 0.98rem;
+      margin-bottom: var(--space-lg);
+    }
+
+    .hero3d__cta {
+      width: min(100%, 22rem);
+      padding: 0.95rem 1.5rem;
     }
 
     .hero3d__scroll {
       display: none;
+    }
+  }
+
+  @media (max-width: 430px) {
+    .hero3d__title {
+      font-size: clamp(1.75rem, 7.2vw, 2.2rem);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #hero3d-canvas,
+    .hero3d__aberration {
+      display: none;
+    }
+
+    .hero3d__scroll-line {
+      animation: none;
     }
   }
 </style>
