@@ -7,6 +7,12 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 ## Locations
 - P.O. Box 1271, Bowling Green, Ohio 43402
 - Serving the Toledo area, Northwest Ohio, and Southeast Michigan, plus clients nationwide
+- Service areas hub: https://ammunitionmedia.ai/service-areas/
+- Greater Toledo and Suburbs: https://ammunitionmedia.ai/service-areas/greater-toledo/
+- Bowling Green, Wood County, and Findlay: https://ammunitionmedia.ai/service-areas/bowling-green-wood-county-findlay/
+- West and Rural Northwest Ohio: https://ammunitionmedia.ai/service-areas/west-northwest-ohio/
+- Fremont, Fostoria, Tiffin, Carey, and Lima: https://ammunitionmedia.ai/service-areas/fremont-tiffin-fostoria-carey-lima/
+- Southeast Michigan: https://ammunitionmedia.ai/service-areas/southeast-michigan/
 
 ## Contact
 - Email: johnmark@ammunition.media
@@ -118,9 +124,16 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 - [Insights](https://ammunitionmedia.ai/insights/)
 - [About](https://ammunitionmedia.ai/about/)
 - [Industries](https://ammunitionmedia.ai/industries/)
+- [Service Areas](https://ammunitionmedia.ai/service-areas/)
+- [Greater Toledo and Suburbs](https://ammunitionmedia.ai/service-areas/greater-toledo/)
+- [Bowling Green, Wood County, and Findlay](https://ammunitionmedia.ai/service-areas/bowling-green-wood-county-findlay/)
+- [West and Rural Northwest Ohio](https://ammunitionmedia.ai/service-areas/west-northwest-ohio/)
+- [Fremont, Fostoria, Tiffin, Carey, and Lima](https://ammunitionmedia.ai/service-areas/fremont-tiffin-fostoria-carey-lima/)
+- [Southeast Michigan](https://ammunitionmedia.ai/service-areas/southeast-michigan/)
 - [Contact](https://ammunitionmedia.ai/contact/)
 
 ## Insights
+- [How to Audit Whether Your Business Website Is Ready for AI Search](https://ammunitionmedia.ai/insights/ai-search-website-audit-guide/)
 - [2027: Why Conversations Are Replacing Clicks in Local Search](https://ammunitionmedia.ai/insights/conversations-replacing-clicks-2027/)
 - [AI Optimization](https://ammunitionmedia.ai/insights/ai-optimization/)
 - [Talk to Your Customers Anytime, Anywhere](https://ammunitionmedia.ai/insights/talk-to-your-customers-anytime-anywhere/)

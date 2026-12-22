@@ -1,0 +1,285 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Hero from '../../components/Hero.astro';
+import {
+  areaServedSchema,
+  clusters,
+  countyGroups,
+  michiganCount,
+  ohioCount,
+} from '../../data/serviceAreas';
+
+const faqs = [
+  {
+    question: 'Which communities does Ammunition Media list on this hub?',
+    answer: 'This hub lists 30 communities: 22 in Northwest Ohio and 8 in Southeast Michigan. Each community is grouped by county so the geography stays accurate.',
+  },
+  {
+    question: 'Do you only serve these 30 communities?',
+    answer: 'No. The 30 communities are the current local focus. Ammunition Media also serves clients nationwide by remote engagement. Future phased regional pages may cover South Carolina, North Carolina, Texas, Florida, and California. Those state pages are not published yet.',
+  },
+  {
+    question: 'Why are there five regional pages instead of a page for every town?',
+    answer: 'Each cluster page covers a real market with distinct buyer context. We do not publish thin doorway pages that only swap a town name.',
+  },
+  {
+    question: 'Is the Bowling Green mailing address a walk-in office?',
+    answer: 'No. Mail goes to P.O. Box 1271, Bowling Green, Ohio 43402. Call 419-494-8450 or use the contact form to schedule a consultation.',
+  },
+  {
+    question: 'How should a local business use this hub?',
+    answer: 'Find your county, open the matching regional cluster, then review services, AI websites, or the AI search visibility audit. Keep town names consistent on your own site as well.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+  })),
+};
+
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Northwest Ohio and Southeast Michigan Service Areas',
+  description: 'Programmatic streaming advertising and AI search visibility for 30 communities in Northwest Ohio and Southeast Michigan, plus clients nationwide.',
+  provider: {
+    '@type': 'Organization',
+    '@id': 'https://ammunitionmedia.ai/#organization',
+    name: 'Ammunition Media',
+    url: 'https://ammunitionmedia.ai',
+  },
+  areaServed: areaServedSchema(),
+  serviceType: 'Programmatic streaming advertising and AI search visibility',
+  url: 'https://ammunitionmedia.ai/service-areas/',
+};
+
+const orgAreaSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': 'https://ammunitionmedia.ai/#organization',
+  name: 'Ammunition Media',
+  url: 'https://ammunitionmedia.ai',
+  areaServed: areaServedSchema(),
+};
+---
+
+<BaseLayout
+  title="Service Areas: Northwest Ohio and Southeast Michigan | Ammunition Media"
+  description="Ammunition Media serves 30 communities across Northwest Ohio and Southeast Michigan, plus clients nationwide. See the county list, regional clusters, and how to start."
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(orgAreaSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </Fragment>
+  <Header slot="header" currentPath="/service-areas/" />
+
+  <Hero
+    title="Service"
+    titleAccent="Areas"
+    subtitle="Northwest Ohio, Southeast Michigan, and clients nationwide"
+    description="A practical hub for the 30 communities in the current local focus, with county grouping and links to five regional cluster pages."
+    backgroundImage="/images/hero-services.webp"
+    ctaText="Schedule Consultation"
+    ctaHref="/contact/"
+    minHeight="70vh"
+  />
+
+  <section class="hub-intro section">
+    <div class="container hub-narrow reveal">
+      <span class="section-label">Local focus</span>
+      <h2>Thirty communities, <span class="gradient-text">grouped by county</span></h2>
+      <p>
+        Ammunition Media is based in Bowling Green, Ohio. The current local service area covers {ohioCount} communities in Northwest Ohio and {michiganCount} communities in Southeast Michigan. That is {ohioCount + michiganCount} named places, listed below with county context.
+      </p>
+      <p>
+        The agency also works with clients nationwide through remote planning, reporting, and website work. Future phased regional focus may include Ohio, Michigan, South Carolina, North Carolina, Texas, Florida, and California. This site does not yet publish dedicated pages for those other states.
+      </p>
+      <p>
+        Mail: P.O. Box 1271, Bowling Green, Ohio 43402. Phone: <a href="tel:+14194948450">419-494-8450</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="hub-clusters section">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">Regional clusters</span>
+        <h2>Five pages with <span class="gradient-text">distinct local context</span></h2>
+        <p class="hub-lead">Each cluster covers a real market. Open the page that matches the towns you serve.</p>
+      </div>
+      <div class="hub-clusters__grid">
+        {clusters.map((cluster, i) => (
+          <a href={cluster.path} class={`glass-card hub-card reveal reveal-delay-${(i % 3) + 1}`}>
+            <h3>{cluster.navLabel}</h3>
+            <p>{cluster.communities.join(', ')}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="hub-counties section">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">County list</span>
+        <h2>Northwest Ohio and <span class="gradient-text">Southeast Michigan</span></h2>
+      </div>
+      <div class="hub-counties__grid">
+        {countyGroups.map((group) => (
+          <article class="glass-card hub-card">
+            <h3>{group.county}, {group.state}</h3>
+            <ul>
+              {group.communities.map((community) => (
+                <li>
+                  {community.name}
+                  {community.note && <span class="hub-note"> {community.note}</span>}
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="hub-links section">
+    <div class="container">
+      <div class="reveal">
+        <h2>Next <span class="gradient-text">pages</span></h2>
+      </div>
+      <div class="hub-links__grid">
+        <a href="/ai-websites/" class="glass-card hub-card">
+          <h3>AI Websites</h3>
+          <p>Custom-coded websites starting at $2,500.</p>
+        </a>
+        <a href="/geo-website/" class="glass-card hub-card">
+          <h3>AI Search Visibility</h3>
+          <p>Request an audit of an existing website.</p>
+        </a>
+        <a href="/services/" class="glass-card hub-card">
+          <h3>Services</h3>
+          <p>Programmatic streaming and related media offers.</p>
+        </a>
+        <a href="/contact/" class="glass-card hub-card">
+          <h3>Contact</h3>
+          <p>Call 419-494-8450 or send a note.</p>
+        </a>
+        <a href="/insights/ai-search-website-audit-guide/" class="glass-card hub-card">
+          <h3>AI Search Audit Guide</h3>
+          <p>How to audit whether a business website is ready for AI search.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="hub-faq section" id="faq">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">Common Questions</span>
+        <h2>Frequently <span class="gradient-text">Asked</span></h2>
+      </div>
+      <div class="hub-faq__grid">
+        {faqs.map((faq) => (
+          <article class="glass-card hub-card">
+            <h3>{faq.question}</h3>
+            <p>{faq.answer}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<style>
+  .section-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--color-accent-solid);
+    margin-bottom: var(--space-sm);
+  }
+
+  .hub-narrow {
+    max-width: 760px;
+  }
+
+  .hub-intro h2,
+  .hub-clusters h2,
+  .hub-counties h2,
+  .hub-links h2,
+  .hub-faq h2 {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .hub-intro p,
+  .hub-lead {
+    color: var(--color-text-secondary);
+    font-size: 1.05rem;
+  }
+
+  .hub-intro a {
+    color: var(--color-accent-solid);
+    font-weight: 600;
+  }
+
+  .hub-clusters__grid,
+  .hub-counties__grid,
+  .hub-links__grid,
+  .hub-faq__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-md);
+    margin-top: var(--space-lg);
+  }
+
+  .hub-card {
+    padding: var(--space-md);
+    display: block;
+  }
+
+  .hub-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+    color: var(--color-text);
+  }
+
+  .hub-card p,
+  .hub-card li {
+    color: var(--color-text-secondary);
+  }
+
+  .hub-card ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .hub-note {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    margin-top: 0.15rem;
+  }
+
+  @media (max-width: 768px) {
+    .hub-clusters__grid,
+    .hub-counties__grid,
+    .hub-links__grid,
+    .hub-faq__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,466 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+const title = 'How to Audit Whether Your Business Website Is Ready for AI Search';
+const description = 'A practical, vendor-neutral guide for checking whether a business website can be crawled, understood, and cited by AI search tools. Includes pass or fail checklists and tables.';
+const pageUrl = 'https://ammunitionmedia.ai/insights/ai-search-website-audit-guide/';
+const datePublished = '2026-12-22';
+
+const faqs = [
+  {
+    question: 'What does AI search readiness mean for a business website?',
+    answer: 'It means a crawler or assistant can reach the important pages, read who the business is, what it offers, where it serves, and how to contact it, then quote those facts without guessing.',
+  },
+  {
+    question: 'Do I need a new website to pass this audit?',
+    answer: 'Not always. Some sites need clearer copy, headings, schema, or crawl files. A rebuild is a separate decision if the current site cannot state the business facts cleanly.',
+  },
+  {
+    question: 'Should every service and city have its own page?',
+    answer: 'Only when the page can say something useful. Thin pages that swap a place name and repeat the same paragraph are weaker than one clear hub plus a few distinct regional pages.',
+  },
+  {
+    question: 'Does schema replace visible copy?',
+    answer: 'No. JSON-LD helps machines read structured facts. People and many AI systems still rely on the visible page. The two should agree.',
+  },
+  {
+    question: 'Can this audit guarantee a citation in ChatGPT or Google AI Overviews?',
+    answer: 'No. This guide checks whether the site is ready to be understood. It does not promise that a specific engine will cite the business.',
+  },
+  {
+    question: 'Who wrote this guide?',
+    answer: 'John Mark Rankins, Founder & Lead, Intelligence | Growth at Ammunition Media.',
+  },
+];
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  datePublished,
+  dateModified: datePublished,
+  inLanguage: 'en-US',
+  mainEntityOfPage: pageUrl,
+  author: {
+    '@type': 'Person',
+    name: 'John Mark Rankins',
+    jobTitle: 'Founder & Lead, Intelligence | Growth',
+    url: 'https://ammunitionmedia.ai/about/',
+  },
+  publisher: {
+    '@type': 'Organization',
+    '@id': 'https://ammunitionmedia.ai/#organization',
+    name: 'Ammunition Media',
+    url: 'https://ammunitionmedia.ai',
+  },
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+  })),
+};
+---
+
+<BaseLayout
+  title={`${title} - Ammunition Media`}
+  description={description}
+  type="article"
+  author="John Mark Rankins"
+  datePublished={datePublished}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </Fragment>
+  <Header slot="header" currentPath="/insights/" />
+
+  <article class="guide">
+    <header class="guide__header reveal">
+      <a href="/insights/" class="guide__back">Back to Insights</a>
+      <p class="guide__meta">
+        <time datetime={datePublished}>December 22, 2026</time>
+        <span>John Mark Rankins, Founder & Lead, Intelligence | Growth</span>
+      </p>
+      <h1>{title}</h1>
+      <p class="guide__dek">
+        Use this guide to review a live business website. Mark each item pass or fail. The goal is a site that states the business clearly enough for a person, a crawler, or an AI assistant to quote it.
+      </p>
+    </header>
+
+    <div class="guide__content">
+      <h2>How to use this audit</h2>
+      <p>
+        Open the homepage, the main service pages, the contact page, and any location or about page. Check the live site, not a design mockup. If an item is missing, write down the URL and the gap. Do not invent traffic numbers or citation promises while you work.
+      </p>
+      <p>
+        This is a readiness review. It does not score a brand against competitors, and it does not require a specific software vendor.
+      </p>
+
+      <h2>Crawlability and technical readiness</h2>
+      <p>
+        If a crawler cannot fetch the page, nothing else on this list matters. Start with access, indexation, and basic page health.
+      </p>
+      <div class="guide__table-wrap">
+        <table>
+          <caption>Crawlability and technical readiness checklist</caption>
+          <thead>
+            <tr>
+              <th scope="col">Check</th>
+              <th scope="col">Pass if</th>
+              <th scope="col">Fail if</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Check">Important pages return a successful response</td>
+              <td data-label="Pass if">Home, services, about, and contact pages load without errors</td>
+              <td data-label="Fail if">Key URLs 404, redirect in a loop, or require a login</td>
+            </tr>
+            <tr>
+              <td data-label="Check">robots.txt allows the public pages</td>
+              <td data-label="Pass if">Public marketing pages are allowed for ordinary crawlers</td>
+              <td data-label="Fail if">The whole site or key folders are blocked by accident</td>
+            </tr>
+            <tr>
+              <td data-label="Check">XML sitemap lists canonical URLs</td>
+              <td data-label="Pass if">Indexable pages appear in the sitemap with the preferred URL form</td>
+              <td data-label="Fail if">The sitemap is missing, stale, or full of thank-you or duplicate URLs</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Canonical tags match the live URL</td>
+              <td data-label="Pass if">Each indexable page points to itself or the chosen canonical</td>
+              <td data-label="Fail if">Canonicals point to the wrong host, HTTP, or an old path</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Pages are usable on a phone</td>
+              <td data-label="Pass if">Text is readable, tap targets work, and content is not cut off</td>
+              <td data-label="Fail if">Horizontal overflow, tiny text, or blocked content on mobile</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Primary content is in HTML</td>
+              <td data-label="Pass if">Services, locations, and contact facts are visible in the page source</td>
+              <td data-label="Fail if">Key facts exist only in images, canvas, or a script that never renders text</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Schema and entity checklist</h2>
+      <p>
+        Entity clarity means the site uses one business name, one set of contact facts, and consistent location language. Schema should repeat those facts, not invent a second version.
+      </p>
+      <div class="guide__table-wrap">
+        <table>
+          <caption>Schema and entity checklist</caption>
+          <thead>
+            <tr>
+              <th scope="col">Check</th>
+              <th scope="col">Pass if</th>
+              <th scope="col">Fail if</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Check">Organization name is consistent</td>
+              <td data-label="Pass if">The same public name appears in the header, footer, about page, and schema</td>
+              <td data-label="Fail if">The site uses several unofficial names with no explanation</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Contact facts match</td>
+              <td data-label="Pass if">Phone, email, and mailing address agree across pages and JSON-LD</td>
+              <td data-label="Fail if">The footer, contact page, and schema disagree</td>
+            </tr>
+            <tr>
+              <td data-label="Check">JSON-LD is valid</td>
+              <td data-label="Pass if">Organization or other relevant types parse as JSON and use real URLs</td>
+              <td data-label="Fail if">Broken JSON, placeholder values, or types that contradict the page</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Address markup matches reality</td>
+              <td data-label="Pass if">A mailing address is labeled as mail, and a storefront is labeled as a storefront</td>
+              <td data-label="Fail if">A P.O. Box is presented as a walk-in street address</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Service and FAQ schema match visible copy</td>
+              <td data-label="Pass if">Questions and answers on the page match the FAQ markup</td>
+              <td data-label="Fail if">Schema lists offers or answers that the page never shows</td>
+            </tr>
+            <tr>
+              <td data-label="Check">sameAs links are official profiles</td>
+              <td data-label="Pass if">Profile URLs are canonical and belong to the business or named founder</td>
+              <td data-label="Fail if">Links include tracking parameters, placeholders, or unrelated profiles</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Content and citability checklist</h2>
+      <p>
+        AI tools quote pages that answer a question in plain language. A slogan is not enough. The page should say what the business does, who it is for, and where it works.
+      </p>
+      <div class="guide__table-wrap">
+        <table>
+          <caption>Content and citability checklist</caption>
+          <thead>
+            <tr>
+              <th scope="col">Check</th>
+              <th scope="col">Pass if</th>
+              <th scope="col">Fail if</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Check">The homepage states the offer</td>
+              <td data-label="Pass if">A visitor can tell what the business sells in the first screen or two</td>
+              <td data-label="Fail if">The homepage is only a slogan, video, or abstract brand line</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Service pages explain the work</td>
+              <td data-label="Pass if">Each core service has a page with scope, audience, and next step</td>
+              <td data-label="Fail if">Services exist only as a list of labels with no explanation</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Locations are named accurately</td>
+              <td data-label="Pass if">Towns, counties, or regions are spelled correctly and match the real service area</td>
+              <td data-label="Fail if">The site uses vague geography or misspelled place names</td>
+            </tr>
+            <tr>
+              <td data-label="Check">FAQs answer real buyer questions</td>
+              <td data-label="Pass if">Answers are specific, visible, and free of unverified claims</td>
+              <td data-label="Fail if">FAQs are missing, generic, or stuffed with invented statistics</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Author or leadership is identifiable</td>
+              <td data-label="Pass if">About or article pages name a real person and role where that matters</td>
+              <td data-label="Fail if">Advice pages have no accountable author or organization</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Internal links connect related topics</td>
+              <td data-label="Pass if">Service, location, guide, and contact pages link to each other in context</td>
+              <td data-label="Fail if">Important pages are orphaned or reachable only from the sitemap</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Measurement checklist</h2>
+      <p>
+        Measurement does not make a page citable. It does tell you whether people can complete the next step after they arrive. Keep the checks practical.
+      </p>
+      <div class="guide__table-wrap">
+        <table>
+          <caption>Measurement checklist</caption>
+          <thead>
+            <tr>
+              <th scope="col">Check</th>
+              <th scope="col">Pass if</th>
+              <th scope="col">Fail if</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Check">Primary conversion path works</td>
+              <td data-label="Pass if">The contact form or phone link can be completed on desktop and mobile</td>
+              <td data-label="Fail if">The form errors, the thank-you path is broken, or the phone link is missing</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Analytics is installed once</td>
+              <td data-label="Pass if">One intended analytics setup records page views without duplicate loaders</td>
+              <td data-label="Fail if">Tags are missing, duplicated, or firing on the wrong property</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Thank-you pages stay out of search</td>
+              <td data-label="Pass if">Confirmation pages are noindex and omitted from the sitemap</td>
+              <td data-label="Fail if">Thank-you URLs are indexable or listed as marketing pages</td>
+            </tr>
+            <tr>
+              <td data-label="Check">You can see which pages attract visits</td>
+              <td data-label="Pass if">You can review landing pages and referral sources at a basic level</td>
+              <td data-label="Fail if">No one can tell whether service or location pages are being used</td>
+            </tr>
+            <tr>
+              <td data-label="Check">Claims on the site can be sourced</td>
+              <td data-label="Pass if">Any number on the site has a named source or is removed</td>
+              <td data-label="Fail if">The site uses unsourced percentages, multipliers, or timelines</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>A short pass or fail worksheet</h2>
+      <p>Copy these lines into a note and mark each one.</p>
+      <ol>
+        <li>Pass or fail: key pages load and are allowed to be crawled.</li>
+        <li>Pass or fail: sitemap and canonicals use the preferred URLs.</li>
+        <li>Pass or fail: business name, phone, and address match everywhere.</li>
+        <li>Pass or fail: services and locations are written in visible HTML.</li>
+        <li>Pass or fail: schema matches the visible facts.</li>
+        <li>Pass or fail: FAQs answer real questions without invented stats.</li>
+        <li>Pass or fail: contact works on a phone.</li>
+        <li>Pass or fail: confirmation pages are not treated as marketing pages.</li>
+      </ol>
+
+      <h2>Questions and answers</h2>
+      {faqs.map((faq) => (
+        <section class="guide__qa">
+          <h3>{faq.question}</h3>
+          <p>{faq.answer}</p>
+        </section>
+      ))}
+
+      <h2>Where to go next</h2>
+      <p>
+        If you want a second set of eyes on a live site, read the <a href="/geo-website/">AI search visibility</a> page or review the <a href="/ai-websites/">AI Websites</a> package. Local coverage for this agency is listed on the <a href="/service-areas/">service areas hub</a>. To talk through a site, call <a href="tel:+14194948450">419-494-8450</a> or use the <a href="/contact/">contact form</a>.
+      </p>
+    </div>
+  </article>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<style>
+  .guide {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: var(--space-xl) clamp(1.25rem, 4vw, 3rem) var(--space-3xl);
+  }
+
+  .guide__back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-accent-solid);
+    font-weight: 600;
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .guide h1 {
+    font-size: clamp(2rem, 5vw, 3.1rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__dek,
+  .guide__content p,
+  .guide__content li {
+    color: var(--color-text-secondary);
+    font-size: 1.05rem;
+  }
+
+  .guide__content h2 {
+    font-size: clamp(1.45rem, 3vw, 1.9rem);
+    margin: var(--space-xl) 0 var(--space-md);
+    color: var(--color-navy);
+  }
+
+  .guide__content h3 {
+    font-size: 1.15rem;
+    margin: var(--space-md) 0 0.5rem;
+  }
+
+  .guide__content ol {
+    list-style: decimal;
+    padding-left: 1.4rem;
+    margin: var(--space-md) 0;
+  }
+
+  .guide__content li {
+    margin-bottom: 0.45rem;
+  }
+
+  .guide__content a {
+    color: var(--color-accent-solid);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .guide__table-wrap {
+    overflow-x: auto;
+    margin: var(--space-md) 0 var(--space-lg);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 640px;
+    background: #ffffff;
+  }
+
+  @media (max-width: 768px) {
+    .guide__table-wrap {
+      overflow-x: visible;
+    }
+
+    table {
+      min-width: 0;
+    }
+
+    thead {
+      display: none;
+    }
+
+    tbody tr {
+      display: block;
+      padding: 0.85rem 1rem;
+      border-top: 1px solid var(--color-border);
+    }
+
+    td {
+      display: block;
+      border: none;
+      padding: 0.35rem 0;
+    }
+
+    td::before {
+      content: attr(data-label);
+      display: block;
+      font-weight: 600;
+      color: var(--color-text);
+      margin-bottom: 0.15rem;
+    }
+  }
+
+  caption {
+    text-align: left;
+    font-weight: 600;
+    color: var(--color-text);
+    padding: 0.85rem 1rem 0;
+  }
+
+  th,
+  td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.75rem 1rem;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-secondary);
+    font-size: 0.95rem;
+  }
+
+  th {
+    color: var(--color-text);
+    background: var(--color-bg-alt);
+  }
+
+  .guide__qa {
+    margin-bottom: var(--space-md);
+  }
+</style>
