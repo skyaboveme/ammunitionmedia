@@ -54,7 +54,7 @@ const {
   <div class="hero__content">
     <h1 class="hero__title">
       {title}
-      {titleAccent && <span class="gradient-text">{titleAccent}</span>}
+      {titleAccent && <>{' '}<span class="gradient-text">{titleAccent}</span></>}
     </h1>
     {subtitle && <p class="hero__subtitle">{subtitle}</p>}
     {description && <p class="hero__description">{description}</p>}
