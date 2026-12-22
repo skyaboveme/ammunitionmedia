@@ -6,3 +6,6 @@
 /geo-website/ /ai-websites/ 301
 /industries/healthcare-pharma /industries/healthcare/ 301
 /industries/healthcare-pharma/ /industries/healthcare/ 301
+/case-studies /services/ 301
+/case-studies/ /services/ 301
+/llm.txt /llms.txt 301
