@@ -31,7 +31,7 @@ const { industry } = Astro.props;
     titleAccent="Advertising"
     subtitle={industry.heroSubtitle}
     description={industry.heroDescription}
-    backgroundImage="/images/hero-industries.jpg"
+    backgroundImage="/images/hero-industries.webp"
   />
 
   {industry.stats && industry.stats.length > 0 && (
@@ -43,6 +43,21 @@ const { industry } = Astro.props;
             <span class="industry-stats__label">{stat.label}</span>
           </div>
         ))}
+      </div>
+    </section>
+  )}
+
+  {industry.highlights && industry.highlights.length > 0 && (
+    <section class="industry-highlights section">
+      <div class="container">
+        <div class="industry-highlights__grid">
+          {industry.highlights.map((item, i) => (
+            <article class={`glass-card industry-highlights__card reveal reveal-delay-${i + 1}`}>
+              <h2>{item.title}</h2>
+              <p>{item.description}</p>
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   )}
@@ -142,6 +157,27 @@ const { industry } = Astro.props;
     letter-spacing: 0.08em;
   }
 
+  .industry-highlights__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+  }
+
+  .industry-highlights__card {
+    padding: var(--space-lg);
+  }
+
+  .industry-highlights__card h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .industry-highlights__card p {
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+  }
+
   /* Pain Points */
   .pain-points__title {
     text-align: center;
@@ -230,7 +266,8 @@ const { industry } = Astro.props;
 
   @media (max-width: 768px) {
     .pain-points__grid,
-    .recommended__grid {
+    .recommended__grid,
+    .industry-highlights__grid {
       grid-template-columns: 1fr;
     }
 

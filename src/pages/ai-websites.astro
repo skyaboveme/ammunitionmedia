@@ -146,8 +146,10 @@ const serviceSchema = {
   title="AI Websites - Custom-Coded Sites for AI Search | Ammunition Media"
   description="Hire a website developer for custom-coded AI websites engineered for GEO and AI search visibility. Built for ChatGPT, Perplexity, and Google AI Overviews, starting at $2,500."
 >
-  <script slot="header" type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
-  <script slot="header" type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
+  </Fragment>
   <Header slot="header" currentPath="/ai-websites/" />
 
   <Hero
@@ -155,8 +157,8 @@ const serviceSchema = {
     titleAccent="Websites"
     subtitle="Custom-Coded for AI Search Visibility"
     description="We build custom-coded, AI-ready websites engineered for Generative Engine Optimization, so AI engines can read, trust, and cite your business."
-    backgroundImage="/images/hero-geo-website.jpg"
-    ctaText="Schedule Consultation"
+    backgroundImage="/images/hero-geo-website.webp"
+    ctaText="Ask about an AI website"
     ctaHref="/contact/"
   />
 
@@ -274,7 +276,7 @@ const serviceSchema = {
               <li>4 to 6 week delivery</li>
             </ul>
             <a href="/contact/" class="cta-button pricing-card__cta">
-              <span>Get Started</span>
+              <span>Ask about an AI website</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
                 <path d="M5 12h14M12 5l7 7-7 7" />
               </svg>
@@ -313,7 +315,7 @@ const serviceSchema = {
       <h2 class="final-cta__title">Need a website built for <span class="gradient-text">AI search?</span></h2>
       <p class="final-cta__body">Talk with Ammunition Media about a custom-coded AI website engineered for GEO and citation in AI answers.</p>
       <a href="/contact/" class="cta-button final-cta__button">
-        <span>Schedule Consultation</span>
+        <span>Ask about an AI website</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
           <path d="M5 12h14M12 5l7 7-7 7" />
         </svg>

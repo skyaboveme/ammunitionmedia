@@ -10,6 +10,7 @@ const digitalServices = [
   {
     icon: 'tv',
     title: 'Connected Television',
+    href: '/services/ctv-ott/',
     items: [
       'Streaming TV Ads',
       'OTT Platform Targeting',
@@ -22,6 +23,7 @@ const digitalServices = [
   {
     icon: 'audio',
     title: 'Digital Audio',
+    href: '/services/streaming-audio/',
     items: [
       'Podcast Advertising',
       'Streaming Music Platforms',
@@ -34,6 +36,7 @@ const digitalServices = [
   {
     icon: 'display',
     title: 'Programmatic Display, Native & Video',
+    href: '/services/addressable-display/',
     items: [
       'Real-Time Bidding (RTB)',
       'Native Content Integration',
@@ -150,7 +153,7 @@ const philosophyBlocks = [
     titleAccent="Services"
     subtitle="End-to-end advertising solutions across every channel"
     minHeight="70vh"
-    backgroundImage="/images/hero-services.jpg"
+    backgroundImage="/images/hero-services.webp"
   />
 
   <ServiceGrid
@@ -160,6 +163,28 @@ const philosophyBlocks = [
     id="digital-media"
   />
 
+  <section class="ai-websites-teaser section" id="programmatic-streaming">
+    <div class="container">
+      <div class="ai-websites-teaser__card glass-card reveal">
+        <span class="ai-websites-teaser__label">Programmatic Streaming</span>
+        <h2>CTV, audio, and <span class="gradient-text">addressable display</span></h2>
+        <p>Start with the programmatic streaming hub for CTV and OTT, streaming audio and podcasts, and addressable display. Agencies can also ask about white-label programmatic access.</p>
+        <a href="/services/programmatic-streaming/" class="ai-websites-teaser__link">
+          Explore programmatic streaming
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="/white-label/" class="ai-websites-teaser__link" style="margin-left: 1.25rem;">
+          White-label access for agencies
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="ai-websites-teaser section" id="ai-websites">
     <div class="container">
       <div class="ai-websites-teaser__card glass-card reveal">
@@ -168,6 +193,12 @@ const philosophyBlocks = [
         <p>We build custom-coded, AI-ready websites engineered for Generative Engine Optimization. Clean semantic HTML, structured JSON-LD schema, and clear entity signals help ChatGPT, Perplexity, and Google AI Overviews understand and cite your business. These are developer-built sites, not generic AI template builders.</p>
         <a href="/ai-websites/" class="ai-websites-teaser__link">
           Explore AI Websites
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="/geo-website/" class="ai-websites-teaser__link" style="margin-left: 1.25rem;">
+          Request an AI visibility audit
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
             <path d="M5 12h14M12 5l7 7-7 7" />
           </svg>
@@ -190,7 +221,7 @@ const philosophyBlocks = [
     <div class="container" style="text-align:center; max-width:700px;">
       <h2 style="margin-bottom: var(--space-md);">Let's Build Your <span class="gradient-text">Media Strategy</span></h2>
       <p style="color: var(--color-on-dark-secondary); margin-bottom: var(--space-xl);">Every brand deserves a custom approach. Let's talk about how we can connect your message with your ideal audience.</p>
-      <a href="mailto:johnmark@ammunition.media" class="cta-button">
+      <a href="/contact/" class="cta-button">
         <span>Schedule Consultation</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
           <path d="M5 12h14M12 5l7 7-7 7" />
@@ -245,5 +276,13 @@ const philosophyBlocks = [
 
   .ai-websites-teaser__link:hover {
     gap: 0.6rem;
+  }
+
+  @media (max-width: 700px) {
+    .ai-websites-teaser__link {
+      display: flex;
+      justify-content: center;
+      margin: 0.75rem 0 0 !important;
+    }
   }
 </style>

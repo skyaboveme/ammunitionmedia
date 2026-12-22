@@ -6,6 +6,7 @@ export interface IndustryData {
   painPoints: { title: string; description: string }[];
   channels: { name: string; description: string; icon: string }[];
   stats?: { value: string; label: string }[];
+  highlights?: { title: string; description: string }[];
 }
 
 export const industries: Record<string, IndustryData> = {
@@ -24,10 +25,10 @@ export const industries: Record<string, IndustryData> = {
       { name: 'Connected TV', description: 'Premium video ads on streaming platforms with household-level targeting.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>` },
       { name: 'Identity Resolution', description: 'Unify online and offline customer profiles for cross-device retargeting.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>` },
     ],
-    stats: [
-      { value: '89%', label: 'Identity Match Rate' },
-      { value: '2.4x', label: 'Conversion Lift' },
-      { value: '34%', label: 'Lower Wasted Spend' },
+    highlights: [
+      { title: 'Omnichannel reach', description: 'Connect streaming, retail media, and identity so shoppers see a consistent message across devices and stores.' },
+      { title: 'Clear channel roles', description: 'Give CTV, audio, and display a defined job in the plan instead of stacking disconnected buys.' },
+      { title: 'Practical measurement', description: 'Review delivery and agreed outcomes without relying on unpublished benchmark claims.' },
     ],
   },
   'healthcare': {
@@ -45,10 +46,10 @@ export const industries: Record<string, IndustryData> = {
       { name: 'Digital Out of Home', description: 'Programmatic billboards near clinic corridors and high-traffic health zones.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>` },
       { name: 'Programmatic Display', description: 'Contextually targeted ads on health information sites and apps.', icon: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>` },
     ],
-    stats: [
-      { value: '156%', label: 'Booking Increase' },
-      { value: '3.8x', label: 'Foot Traffic Lift' },
-      { value: '$12', label: 'Cost Per Appointment' },
+    highlights: [
+      { title: 'Audience fit', description: 'Plan audio, display, and out-of-home around the patients, caregivers, or providers the campaign needs to reach.' },
+      { title: 'Local access', description: 'Use geography and context so clinic and health-system messages stay close to the communities they serve.' },
+      { title: 'Coordinated channels', description: 'Keep creative and landing pages aligned across the media mix.' },
     ],
   },
   'automotive': {

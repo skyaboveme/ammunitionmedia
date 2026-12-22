@@ -1,0 +1,122 @@
+---
+import ServiceLanding from '../../components/ServiceLanding.astro';
+
+const faqs = [
+  {
+    question: 'What is addressable display?',
+    answer: 'Addressable display is programmatic display advertising planned around defined audiences rather than a single website buy. It can support awareness, site visits, and follow-up after streaming exposure.',
+  },
+  {
+    question: 'What is audience data layering?',
+    answer: 'Audience data layering means combining more than one signal when building a target group. Common inputs include CRM or customer lists, in-market signals, household income, and property value. Political and issue campaigns may also use voter-propensity audiences.',
+  },
+  {
+    question: 'Can we use our own customer list?',
+    answer: 'Yes. A CRM or customer list can be part of the audience plan when the advertiser has the right to use that data for advertising. We review the list, the match approach, and how it should sit next to other signals.',
+  },
+  {
+    question: 'How does display support streaming campaigns?',
+    answer: 'Display can extend reach, reinforce a CTV or audio message, and bring people back to a landing page. It works best when the audience and creative are planned with the rest of the program.',
+  },
+];
+---
+
+<ServiceLanding
+  seoTitle="Addressable Display Advertising | Ammunition Media"
+  seoDescription="Ammunition Media plans addressable display advertising with audience data layering for brands, agencies, and issue campaigns."
+  currentPath="/services/addressable-display/"
+  heroTitle="Addressable"
+  heroAccent="Display"
+  heroSubtitle="Programmatic display planned around defined audiences"
+  heroDescription="Use addressable display to support streaming campaigns, reach defined audiences, and keep the message in front of people after the first impression."
+  heroImage="/images/hero-industries.webp"
+  ctaText="Plan an addressable display campaign"
+  introLabel="Programmatic display"
+  introTitle="Display that follows a"
+  introAccent="defined audience"
+  introParagraphs={[
+    'Addressable display is the supporting digital layer in many programmatic programs. It can introduce a brand, reinforce a streaming message, or return visitors to a landing page.',
+    'Ammunition Media plans display around the audience and the role the channel should play, then reviews delivery against that plan.',
+  ]}
+  featuresTitle="How display is"
+  featuresAccent="used"
+  features={[
+    {
+      title: 'Prospecting',
+      description: 'Reach people who match the campaign audience even if they have not visited the site yet.',
+    },
+    {
+      title: 'Reinforcement',
+      description: 'Keep a CTV or audio message visible on sites and apps after the first exposure.',
+    },
+    {
+      title: 'Site follow-up',
+      description: 'Bring previous visitors back to a landing page when that is part of the agreed plan.',
+    },
+  ]}
+  relatedTitle="Related"
+  relatedAccent="services"
+  related={[
+    {
+      href: '/services/programmatic-streaming/',
+      label: 'Programmatic streaming hub',
+      description: 'See how display supports CTV and audio.',
+    },
+    {
+      href: '/services/ctv-ott/',
+      label: 'CTV and OTT',
+      description: 'Pair display with streaming television.',
+    },
+    {
+      href: '/white-label/',
+      label: 'White-label access',
+      description: 'Agencies can ask about white-label programmatic access.',
+    },
+  ]}
+  faqs={faqs}
+  serviceName="Addressable Display Advertising"
+  serviceDescription="Planning and management of addressable programmatic display campaigns, including audience data layering."
+  serviceType="Addressable Display Advertising"
+  finalTitle="Need display planned around a"
+  finalAccent="defined audience?"
+  finalBody="Share the audience, markets, and how display should support the rest of the program."
+>
+  <section class="audience-layering section">
+    <div class="container">
+      <div class="audience-layering__content reveal">
+        <span class="section-label">Audience data layering</span>
+        <h2>Layer signals that match the <span class="gradient-text">campaign</span></h2>
+        <p>Audience data layering combines more than one input when a campaign needs a tighter target than geography alone. A plan may use CRM or customer lists, in-market signals, household income, and property value. Political and issue campaigns may also include voter-propensity audiences when that signal fits the brief.</p>
+        <p>The mix depends on the advertiser, the offer, and the data available for that campaign. We review which layers belong in the plan before launch.</p>
+      </div>
+    </div>
+  </section>
+</ServiceLanding>
+
+<style>
+  .section-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--color-accent-solid);
+    margin-bottom: var(--space-sm);
+  }
+
+  .audience-layering__content {
+    max-width: 820px;
+  }
+
+  .audience-layering__content h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .audience-layering__content p {
+    font-size: 1.05rem;
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+    margin-bottom: var(--space-md);
+  }
+</style>

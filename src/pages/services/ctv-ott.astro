@@ -1,0 +1,83 @@
+---
+import ServiceLanding from '../../components/ServiceLanding.astro';
+
+const faqs = [
+  {
+    question: 'What is the difference between CTV and OTT?',
+    answer: 'CTV refers to television sets and devices connected to the internet. OTT refers to video delivered over the internet through apps and streaming services. In practice, Ammunition Media plans both as streaming television advertising.',
+  },
+  {
+    question: 'Can CTV campaigns be local or national?',
+    answer: 'Yes. Plans can focus on a local market such as the Toledo area, a regional footprint in Northwest Ohio, or a national audience. Geography is set in the media plan before launch.',
+  },
+  {
+    question: 'What creative do CTV campaigns use?',
+    answer: 'Most CTV placements use video spots, often 15 or 30 seconds. We review length, offer, and landing experience so the ad matches the viewing environment.',
+  },
+  {
+    question: 'How do we request a CTV plan?',
+    answer: 'Use the contact form or call 419-494-8450. Share the markets, timing, and whether the goal is awareness, site visits, or another business outcome.',
+  },
+];
+---
+
+<ServiceLanding
+  seoTitle="CTV and OTT Advertising | Ammunition Media"
+  seoDescription="Ammunition Media plans CTV and OTT streaming television advertising for local, regional, and national campaigns."
+  currentPath="/services/ctv-ott/"
+  heroTitle="CTV and"
+  heroAccent="OTT"
+  heroSubtitle="Streaming television with a planned media strategy"
+  heroDescription="Reach viewers on connected TVs and streaming apps with CTV and OTT campaigns built around geography, audience, and creative."
+  heroImage="/images/hero-modern-media.webp"
+  ctaText="Get a CTV plan"
+  introLabel="Streaming television"
+  introTitle="Television ads built for"
+  introAccent="streaming viewing"
+  introParagraphs={[
+    'Connected TV and OTT put full-screen video in front of people who watch through streaming apps rather than a traditional cable schedule. Ammunition Media plans those campaigns as part of a broader programmatic streaming program.',
+    'A CTV plan covers markets, flight dates, audience approach, creative requirements, and how results will be reviewed. The goal is a clear recommendation, not a generic package.',
+  ]}
+  featuresTitle="What a CTV plan"
+  featuresAccent="covers"
+  features={[
+    {
+      title: 'Market and audience',
+      description: 'Define the geography and the households or audience segments the campaign should reach before inventory is selected.',
+    },
+    {
+      title: 'Inventory approach',
+      description: 'Choose streaming environments that fit the brand, the creative, and the viewing context.',
+    },
+    {
+      title: 'Creative and measurement',
+      description: 'Match spot length and message to the screen, then review delivery and agreed campaign outcomes after launch.',
+    },
+  ]}
+  relatedTitle="Related"
+  relatedAccent="services"
+  related={[
+    {
+      href: '/services/programmatic-streaming/',
+      label: 'Programmatic streaming hub',
+      description: 'See how CTV fits with audio and addressable display.',
+    },
+    {
+      href: '/services/streaming-audio/',
+      label: 'Streaming audio',
+      description: 'Add podcast and streaming music reach alongside television.',
+    },
+    {
+      href: '/white-label/',
+      label: 'White-label access',
+      description: 'Agencies can ask about white-label programmatic access.',
+    },
+  ]}
+  faqs={faqs}
+  serviceName="CTV and OTT Advertising"
+  serviceDescription="Planning and management of connected TV and OTT streaming television campaigns for local, regional, and national advertisers."
+  serviceType="CTV and OTT Advertising"
+  finalTitle="Ready for a"
+  finalAccent="CTV plan?"
+  finalBody="Share the markets and the outcome you need. We will outline a CTV and OTT approach and the next step."
+/>

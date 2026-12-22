@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout
+  title="Thank You | Ammunition Media"
+  description="Thank you for contacting Ammunition Media. We received your message and will follow up shortly."
+  noindex={true}
+>
+  <Header slot="header" currentPath="/thank-you/" />
+
+  <section class="thank-you section">
+    <div class="container thank-you__inner">
+      <span class="thank-you__label">Message received</span>
+      <h1>Thank you for <span class="gradient-text">reaching out</span></h1>
+      <p>Your note is on its way to johnmark@ammunition.media. We review new inquiries and follow up with next steps.</p>
+      <p>If you prefer to talk now, call <a href="tel:+14194948450">419-494-8450</a>.</p>
+      <div class="thank-you__actions">
+        <a href="/" class="cta-button"><span>Back to home</span></a>
+        <a href="/contact/" class="thank-you__secondary">Return to contact</a>
+      </div>
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<style>
+  .thank-you {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+  }
+
+  .thank-you__inner {
+    max-width: 720px;
+  }
+
+  .thank-you__label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--color-accent-solid);
+    margin-bottom: var(--space-sm);
+  }
+
+  .thank-you h1 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .thank-you p {
+    font-size: 1.05rem;
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+  }
+
+  .thank-you a {
+    font-weight: 600;
+  }
+
+  .thank-you__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+    align-items: center;
+    margin-top: var(--space-lg);
+  }
+
+  .thank-you__secondary {
+    color: var(--color-accent-solid);
+    font-weight: 600;
+  }
+</style>

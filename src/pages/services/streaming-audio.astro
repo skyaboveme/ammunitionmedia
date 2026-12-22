@@ -1,0 +1,83 @@
+---
+import ServiceLanding from '../../components/ServiceLanding.astro';
+
+const faqs = [
+  {
+    question: 'What does streaming audio advertising include?',
+    answer: 'Streaming audio covers ads delivered in music streaming and similar listening environments. Podcast advertising covers spots placed in podcast episodes. Ammunition Media plans both as part of a digital audio program.',
+  },
+  {
+    question: 'When should audio sit next to CTV?',
+    answer: 'Audio is useful when the audience is listening rather than watching, such as commutes, workouts, or work hours. Many plans use CTV for the living-room screen and audio for additional frequency.',
+  },
+  {
+    question: 'Can podcast campaigns be targeted by market?',
+    answer: 'Yes. Geography, genre, and listening context can be part of the plan. The right mix depends on the offer and the markets you serve.',
+  },
+  {
+    question: 'How do we start an audio campaign?',
+    answer: 'Contact Ammunition Media with the audience, markets, and timing. Call 419-494-8450 or use the contact form.',
+  },
+];
+---
+
+<ServiceLanding
+  seoTitle="Streaming Audio and Podcast Advertising | Ammunition Media"
+  seoDescription="Ammunition Media plans streaming audio and podcast advertising for brands that need reach beyond the television screen."
+  currentPath="/services/streaming-audio/"
+  heroTitle="Streaming Audio"
+  heroAccent="and Podcasts"
+  heroSubtitle="Reach listeners during music, podcasts, and daily routines"
+  heroDescription="Plan podcast and streaming music ads that sit alongside CTV and display in a coordinated media program."
+  heroImage="/images/hero-about.webp"
+  ctaText="Plan a streaming audio campaign"
+  introLabel="Digital audio"
+  introTitle="Ads for people who are"
+  introAccent="listening"
+  introParagraphs={[
+    'Streaming audio and podcasts reach people when a television spot cannot. Listeners hear the message through headphones, car speakers, and smart devices while they move through the day.',
+    'Ammunition Media plans audio as a channel with its own creative needs, not as leftover video inventory. Scripts, length, and offer language are written for listening.',
+  ]}
+  featuresTitle="Audio planning"
+  featuresAccent="focus"
+  features={[
+    {
+      title: 'Streaming music',
+      description: 'Place ads in music streaming sessions with geography and audience settings that match the media plan.',
+    },
+    {
+      title: 'Podcasts',
+      description: 'Use podcast inventory when the message benefits from a listening environment and a host or show context.',
+    },
+    {
+      title: 'Cross-channel support',
+      description: 'Coordinate audio with CTV and addressable display so frequency and message stay consistent.',
+    },
+  ]}
+  relatedTitle="Related"
+  relatedAccent="services"
+  related={[
+    {
+      href: '/services/programmatic-streaming/',
+      label: 'Programmatic streaming hub',
+      description: 'See the full streaming mix.',
+    },
+    {
+      href: '/services/ctv-ott/',
+      label: 'CTV and OTT',
+      description: 'Pair audio with streaming television.',
+    },
+    {
+      href: '/services/addressable-display/',
+      label: 'Addressable display',
+      description: 'Support audio with display reach.',
+    },
+  ]}
+  faqs={faqs}
+  serviceName="Streaming Audio and Podcast Advertising"
+  serviceDescription="Planning and management of streaming music and podcast advertising as part of a programmatic media program."
+  serviceType="Streaming Audio and Podcast Advertising"
+  finalTitle="Want audio in the"
+  finalAccent="media mix?"
+  finalBody="Tell us who you need to reach and where they listen. We will recommend a streaming audio and podcast approach."
+/>

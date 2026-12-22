@@ -1,21 +1,88 @@
 ---
-const destination = '/ai-websites/';
+import ServiceLanding from '../components/ServiceLanding.astro';
+
+const faqs = [
+  {
+    question: 'What is an AI visibility audit?',
+    answer: 'An AI visibility audit reviews how clearly a website states who the business is, what it offers, and where it serves. It looks at page structure, entity details, schema, and whether AI search tools can read and cite those facts.',
+  },
+  {
+    question: 'Who is this for?',
+    answer: 'B2B buyers, professional services firms, and other organizations that want to be understood when people ask ChatGPT, Perplexity, Google AI Overviews, or similar tools for a provider in their category.',
+  },
+  {
+    question: 'How is this different from the AI Websites package?',
+    answer: 'The audit reviews an existing site and recommends what to fix. The AI Websites package is a custom-coded website build. Some organizations start with the audit. Others already know they need a new site.',
+  },
+  {
+    question: 'Do you promise a citation timeline?',
+    answer: 'No. AI systems crawl and cite sources on their own schedules. The audit identifies gaps and recommended fixes. It does not guarantee that a specific engine will cite the business by a set date.',
+  },
+  {
+    question: 'How do we request an audit?',
+    answer: 'Use the contact form or call 419-494-8450. Share the website URL, the services you want to be known for, and the markets you serve.',
+  },
+];
 ---
 
-<!doctype html>
-<html lang="en-US">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AI Websites | Ammunition Media</title>
-    <link rel="canonical" href="https://ammunitionmedia.ai/ai-websites/" />
-    <meta http-equiv="refresh" content={`0; url=${destination}`} />
-    <meta name="robots" content="noindex, follow" />
-    <script is:inline>
-      window.location.replace('/ai-websites/');
-    </script>
-  </head>
-  <body>
-    <p>This page has moved to <a href="/ai-websites/">AI Websites</a>.</p>
-  </body>
-</html>
+<ServiceLanding
+  seoTitle="AI Search Visibility and AI Optimization | Ammunition Media"
+  seoDescription="Request an AI visibility audit from Ammunition Media. We review how B2B websites present services, locations, and entity details for ChatGPT, Perplexity, and Google AI Overviews."
+  currentPath="/geo-website/"
+  heroTitle="AI Search"
+  heroAccent="Visibility"
+  heroSubtitle="AI optimization for B2B buyers"
+  heroDescription="Ammunition Media reviews how clearly your site can be read, trusted, and cited by AI search tools, then recommends the next fixes."
+  heroImage="/images/hero-geo-website.webp"
+  ctaText="Request an AI visibility audit"
+  introLabel="AI Optimization"
+  introTitle="Help AI engines understand"
+  introAccent="the business"
+  introParagraphs={[
+    'Buyers now ask AI tools who to hire, which firm covers a market, and which provider fits a specific need. Those systems work from pages they can parse: clear services, consistent business facts, and structured data.',
+    'Ammunition Media offers an AI visibility audit for organizations that want a practical review before they rewrite pages or rebuild a site. The audit looks at entity clarity, service pages, schema, and crawlable copy. It does not invent performance claims or promise a citation date.',
+    'If the review shows the current site cannot support that work, the custom-coded AI Websites package is a separate build option.',
+  ]}
+  featuresTitle="What the audit"
+  featuresAccent="reviews"
+  features={[
+    {
+      title: 'Entity clarity',
+      description: 'Whether the site states the organization name, services, locations, and contact details in language a model can quote.',
+    },
+    {
+      title: 'Page structure',
+      description: 'Headings, service pages, FAQs, and internal links that help both people and crawlers find the same facts.',
+    },
+    {
+      title: 'Schema and crawl files',
+      description: 'JSON-LD, sitemap, robots.txt, and llms.txt coverage, plus gaps that make the business harder to interpret.',
+    },
+  ]}
+  relatedTitle="Related"
+  relatedAccent="offers"
+  related={[
+    {
+      href: '/ai-websites/',
+      label: 'AI Websites',
+      description: 'Custom-coded websites engineered for GEO and AI search visibility.',
+    },
+    {
+      href: '/modern-media/',
+      label: 'Modern Media',
+      description: 'See how AI Optimization sits with the broader media capabilities.',
+    },
+    {
+      href: '/contact/',
+      label: 'Contact',
+      description: 'Request the audit or ask a question about AI search visibility.',
+    },
+  ]}
+  faqs={faqs}
+  serviceName="AI Search Visibility Audit"
+  serviceDescription="An AI optimization review of website structure, entity details, schema, and crawl files so B2B buyers can see how AI search tools may interpret the business."
+  serviceType="AI Search Visibility and Generative Engine Optimization"
+  finalTitle="Request an"
+  finalAccent="AI visibility audit"
+  finalBody="Share the website URL and the services you want AI tools to understand. We will follow up with next steps."
+/>

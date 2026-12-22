@@ -8,6 +8,7 @@ export interface Props {
   ctaHref?: string;
   minHeight?: string;
   backgroundImage?: string;
+  backgroundAlt?: string;
 }
 
 const {
@@ -19,6 +20,7 @@ const {
   ctaHref,
   minHeight = '95vh',
   backgroundImage,
+  backgroundAlt = '',
 } = Astro.props;
 ---
 
@@ -35,7 +37,11 @@ const {
 
   {backgroundImage && (
     <div class="hero__bg-image">
-      <img src={backgroundImage} alt="" loading="eager" />
+      {backgroundAlt ? (
+        <img src={backgroundImage} alt={backgroundAlt} loading="eager" decoding="async" />
+      ) : (
+        <img src={backgroundImage} alt="" loading="eager" decoding="async" aria-hidden="true" />
+      )}
     </div>
   )}
 
