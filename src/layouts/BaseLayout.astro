@@ -226,9 +226,23 @@ const webSiteSchema = {
       <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     )}
 
-    <!-- Preconnect to Google Fonts -->
+    <!-- Search Console and Bing Webmaster Tools: ammunitionmedia.ai currently has zero TXT DNS records.
+         After merge, add a Google Search Console Domain property and verify with a DNS TXT record.
+         Then import that property into Bing Webmaster Tools, or add Bing verification after Bing issues a code.
+         Do not paste placeholder verification codes into meta tags. -->
+
+    <!-- Fonts actually used on the site: Inter 400/500/600 and Space Grotesk 500/600/700. display=swap is set on the Google Fonts URL. -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    />
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -249,6 +263,16 @@ const webSiteSchema = {
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
     <slot name="head" />
 
+    <!-- GA4 Measurement ID G-WTH70DWBRD via direct gtag.js. Web data stream ID: 16606114584. -->
+    <!-- GTM-MWN33Q3T exists in John's Google account and must not be loaded alongside direct gtag.js without removing gtag.js first. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WTH70DWBRD"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-WTH70DWBRD', { send_page_view: true });
+    </script>
+
     <!-- Global Styles -->
     <style is:global>
       @import '../styles/global.css';
@@ -260,6 +284,165 @@ const webSiteSchema = {
       <slot />
     </main>
     <slot name="footer" />
+
+    <!-- Cloudflare Web Analytics beacon. auto_install: true is currently set in Cloudflare.
+         John: please confirm in PR review whether we should toggle auto_install to false in the Cloudflare Dashboard
+         after merge so there is never duplicate counting if Cloudflare changes edge injection behavior. -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "87db466aeaf24424b4ebbfb832687042"}'></script>
+
+    <!-- GA4 event tracking: lead, phone click, and AI referral. No View Transitions in this repo. -->
+    <script is:inline>
+      (function () {
+        var AI_HOSTS = [
+          'chatgpt.com',
+          'chat.openai.com',
+          'perplexity.ai',
+          'claude.ai',
+          'gemini.google.com',
+          'copilot.microsoft.com',
+          'you.com',
+          'phind.com',
+          'meta.ai',
+          'grok.com'
+        ];
+        var UTM_AI_MAP = {
+          chatgpt: 'chatgpt.com',
+          openai: 'chat.openai.com',
+          'chat.openai.com': 'chat.openai.com',
+          perplexity: 'perplexity.ai',
+          claude: 'claude.ai',
+          gemini: 'gemini.google.com',
+          copilot: 'copilot.microsoft.com',
+          you: 'you.com',
+          phind: 'phind.com',
+          meta: 'meta.ai',
+          grok: 'grok.com'
+        };
+
+        function sendEvent(name, params) {
+          if (typeof gtag === 'function') {
+            gtag('event', name, params || {});
+          }
+        }
+
+        function storageGet(key) {
+          try { return sessionStorage.getItem(key); } catch (e) { return null; }
+        }
+
+        function storageSet(key, value) {
+          try { sessionStorage.setItem(key, value); } catch (e) {}
+        }
+
+        function storageRemove(key) {
+          try { sessionStorage.removeItem(key); } catch (e) {}
+        }
+
+        function hostMatches(hostname, domain) {
+          return hostname === domain || hostname.slice(-(domain.length + 1)) === '.' + domain;
+        }
+
+        function matchAiHost(hostname) {
+          if (!hostname) return '';
+          var host = hostname.toLowerCase().replace(/^www\./, '');
+          for (var i = 0; i < AI_HOSTS.length; i++) {
+            if (hostMatches(host, AI_HOSTS[i])) return AI_HOSTS[i];
+          }
+          return '';
+        }
+
+        function pathName() {
+          return window.location.pathname || '/';
+        }
+
+        function isThankYou() {
+          return pathName().replace(/\/+$/, '') === '/thank-you';
+        }
+
+        function isContact() {
+          return pathName().replace(/\/+$/, '') === '/contact';
+        }
+
+        function referrerInfo() {
+          var info = { host: '', path: '' };
+          if (!document.referrer) return info;
+          try {
+            var url = new URL(document.referrer);
+            info.host = url.hostname.toLowerCase();
+            info.path = url.pathname || '';
+          } catch (e) {}
+          return info;
+        }
+
+        function trackAiReferral() {
+          if (storageGet('am_ai_referral_sent') === '1') return;
+          var source = '';
+          var ref = referrerInfo();
+          source = matchAiHost(ref.host);
+          if (!source) {
+            try {
+              var utm = new URLSearchParams(window.location.search).get('utm_source');
+              if (utm) {
+                var key = utm.toLowerCase();
+                source = matchAiHost(key) || UTM_AI_MAP[key] || '';
+              }
+            } catch (e) {}
+          }
+          if (!source) return;
+          sendEvent('ai_referral', {
+            ai_source: source,
+            landing_page: pathName()
+          });
+          if (typeof gtag === 'function') {
+            gtag('set', 'user_properties', { ai_source: source });
+          }
+          storageSet('am_ai_referral_sent', '1');
+        }
+
+        function trackLead() {
+          if (!isThankYou()) return;
+          if (storageGet('am_generate_lead_sent') === '1') return;
+          var pending = storageGet('am_contact_form_submit') === '1';
+          var ref = referrerInfo();
+          var fromContact = /\/contact\/?$/.test(ref.path);
+          var fromFormSubmit = hostMatches(ref.host.replace(/^www\./, ''), 'formsubmit.co');
+          if (!pending && !fromContact && !fromFormSubmit) return;
+          sendEvent('generate_lead', { method: 'contact_form' });
+          storageSet('am_generate_lead_sent', '1');
+          storageRemove('am_contact_form_submit');
+        }
+
+        function bindContactForm() {
+          if (!isContact()) return;
+          var form = document.getElementById('contact-form');
+          if (!form || form.getAttribute('data-am-tracked') === '1') return;
+          form.setAttribute('data-am-tracked', '1');
+          form.addEventListener('submit', function () {
+            storageSet('am_contact_form_submit', '1');
+            sendEvent('contact_form_submit', { page_path: pathName() });
+          });
+        }
+
+        function bindPhoneClicks() {
+          if (document.documentElement.getAttribute('data-am-phone-tracked') === '1') return;
+          document.documentElement.setAttribute('data-am-phone-tracked', '1');
+          document.addEventListener('click', function (event) {
+            var target = event.target;
+            if (!target || !target.closest) return;
+            var link = target.closest('a[href^="tel:"]');
+            if (!link) return;
+            sendEvent('phone_click', {
+              link_url: link.getAttribute('href') || '',
+              page_path: pathName()
+            });
+          });
+        }
+
+        trackAiReferral();
+        trackLead();
+        bindContactForm();
+        bindPhoneClicks();
+      })();
+    </script>
 
     <!-- Scroll Reveal Observer -->
     <script>
