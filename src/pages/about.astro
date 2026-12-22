@@ -38,6 +38,21 @@ const values = [
   title="About Us | Ammunition Media"
   description="Learn about Ammunition Media, led by John Mark Rankins, Founder and Lead, Intelligence | Growth. Modern AdTech solutions from Bowling Green, Ohio."
 >
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Person',
+      '@id': 'https://ammunitionmedia.ai/#founder',
+      name: 'John Mark Rankins',
+      subjectOf: {
+        '@type': 'NewsArticle',
+        url: 'https://www.adexchanger.com/tv/televisaunivision-joins-the-streaming-self-service-bandwagon/',
+        publisher: { '@type': 'Organization', name: 'AdExchanger' },
+        author: { '@type': 'Person', name: 'Alyssa Boyle' },
+        datePublished: '2026-04-15',
+      },
+    })} />
+  </Fragment>
   <Header slot="header" currentPath="/about/" />
 
   <Hero
@@ -69,6 +84,9 @@ const values = [
           <p>John Mark Rankins founded Ammunition Media with a clear mission: to make enterprise-grade advertising technology accessible to ambitious brands of every size.</p>
           <p>With deep expertise in programmatic media, identity resolution, and multi-channel campaign strategy, John Mark has spent his career at the intersection of data science and creative storytelling.</p>
           <p>His approach is simple - combine the precision of modern AdTech with the art of compelling creative to deliver measurable business outcomes that scale.</p>
+          <p class="founder__press">
+            Quoted in <a href="https://www.adexchanger.com/tv/televisaunivision-joins-the-streaming-self-service-bandwagon/" target="_blank" rel="noopener noreferrer">AdExchanger</a> (April 2026) as a media strategist and advisor at Drako Media Group on self-serve CTV buying, reach, frequency, and avoiding siloed linear and programmatic activations.
+          </p>
           <div class="founder__connect">
             <a href="https://www.linkedin.com/in/johnmarkrankins/" target="_blank" rel="noopener noreferrer" class="founder__linkedin">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -202,6 +220,18 @@ const values = [
     color: var(--color-text-secondary);
     font-size: 1.05rem;
     line-height: 1.8;
+  }
+
+  .founder__content .founder__press {
+    margin-top: 0.85rem;
+    font-size: 0.92rem;
+    color: var(--color-text-muted);
+  }
+
+  .founder__content .founder__press a {
+    color: var(--color-accent-solid);
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
 
   .founder__connect {
