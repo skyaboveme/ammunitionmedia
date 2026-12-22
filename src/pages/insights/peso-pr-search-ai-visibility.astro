@@ -1,0 +1,250 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+const title = 'How PESO Public Relations Feeds Search and AI Visibility';
+const description = 'A practical guide to connecting Paid, Earned, Shared, and Owned media so search engines and AI assistants can find consistent, verifiable facts about a business.';
+const pageUrl = 'https://ammunitionmedia.ai/insights/peso-pr-search-ai-visibility/';
+const datePublished = '2026-12-22';
+
+const faqs = [
+  {
+    question: 'What does PESO mean in public relations?',
+    answer: 'PESO stands for Paid, Earned, Shared, and Owned media. Paid is advertising the business buys. Earned is independent coverage and mentions. Shared is distribution on LinkedIn and other relevant channels. Owned is content published on properties the business controls, especially its website.',
+  },
+  {
+    question: 'Can PESO PR guarantee a press placement or an AI citation?',
+    answer: 'No. Editorial decisions belong to the publication, producer, or host. Search engines and AI assistants also decide what to show. PESO work can make facts easier to find and verify. It does not promise a placement, a ranking, or a citation.',
+  },
+  {
+    question: 'Why do owned pages still matter if a business gets press coverage?',
+    answer: 'A press mention can confirm a claim. The business website still has to state the offer, geography, and contact path in plain language. If those pages are thin or inconsistent, buyers and machines have no stable primary source to check.',
+  },
+  {
+    question: 'How should a business measure whether PESO work is helping?',
+    answer: 'Track real inquiries: contact form submissions, phone clicks, and qualified conversations. In GA4, review direct traffic, referral traffic, and landing pages. Do not treat vanity placement counts as proof that buyers understood the business.',
+  },
+];
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  '@id': 'https://ammunitionmedia.ai/insights/peso-pr-search-ai-visibility/#article',
+  headline: title,
+  description,
+  datePublished,
+  dateModified: datePublished,
+  inLanguage: 'en-US',
+  mainEntityOfPage: pageUrl,
+  author: {
+    '@type': 'Person',
+    '@id': 'https://ammunitionmedia.ai/#founder',
+    name: 'John Mark Rankins',
+    jobTitle: 'Founder & Lead, Intelligence | Growth',
+  },
+  publisher: {
+    '@type': 'Organization',
+    '@id': 'https://ammunitionmedia.ai/#organization',
+    name: 'Ammunition Media',
+    url: 'https://ammunitionmedia.ai',
+  },
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+  })),
+};
+---
+
+<BaseLayout
+  title={`${title} - Ammunition Media`}
+  description={description}
+  type="article"
+  author="John Mark Rankins"
+  datePublished={datePublished}
+  omitWebPageSchema={true}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </Fragment>
+  <Header slot="header" currentPath="/insights/" />
+
+  <article class="guide">
+    <header class="guide__header reveal">
+      <a href="/insights/" class="guide__back">Back to Insights</a>
+      <p class="guide__meta">
+        <time datetime={datePublished}>December 22, 2026</time>
+        <span>
+          <a href="https://ammunitionmedia.ai/#founder">John Mark Rankins, Founder & Lead, Intelligence | Growth</a>
+        </span>
+      </p>
+      <h1>{title}</h1>
+      <p class="guide__dek">
+        Paid, Earned, Shared, and Owned media work better as one connected system than as four separate silos. That matters when buyers use both search engines and AI assistants to evaluate agencies and local businesses.
+      </p>
+    </header>
+
+    <div class="guide__content">
+      <h2>Why PESO works better as one system</h2>
+      <p>
+        A buyer rarely meets a business in only one place. Someone may hear a streaming ad, read a local article, see a LinkedIn post, and then search the company name. Another person may skip the search results and ask an AI assistant which firms serve a market, what they offer, and how to contact them. In both paths, the question is the same: do the public facts agree?
+      </p>
+      <p>
+        PESO is a planning model for that public record. Paid media buys attention. Earned media borrows credibility from independent sources. Shared media puts useful material in front of people who already follow the business, its leaders, or the topic. Owned media is the durable source on the business domain. When those four stay in separate silos, a press mention never reaches the people who would care, a paid campaign points at a thin page, and machines find conflicting names, services, or locations.
+      </p>
+      <p>
+        Connected PESO work does not invent authority. It makes real facts easier to publish, repeat, discover, and check. Ammunition Media plans that work through its <a href="/services/peso-pr/">PESO public relations</a> program, alongside search visibility and streaming media when those channels fit the brief.
+      </p>
+
+      <h2>How each PESO pillar feeds search and AI visibility</h2>
+      <p>
+        Search crawlers and AI assistants do not all use the same ranking method. They still depend on readable sources. Each PESO pillar contributes a different kind of evidence.
+      </p>
+
+      <h3>Owned: the primary source on the business domain</h3>
+      <p>
+        Owned media is the page a buyer or a machine can return to. Clear, structured service pages, FAQs, and guides should state what the business does, who it serves, where it works, and how to make contact. Schema markup can repeat those facts for machines. It should not invent a second version of the business.
+      </p>
+      <p>
+        If the owned foundation is weak, start with a practical review. The <a href="/insights/ai-search-website-audit-guide/">AI search website audit guide</a> walks through crawlability, entity consistency, citable copy, and measurement. The <a href="/geo-website/">AI search visibility</a> page describes how Ammunition Media reviews an existing site. Owned pages are the source of record. Everything else should point back to them.
+      </p>
+
+      <h3>Earned: independent confirmation of what the brand claims</h3>
+      <p>
+        Earned media includes independent press mentions, interviews, founder commentary, and third-party editorial citations. Those sources help verify what the brand claims on its own website. A buyer who reads the same service, market, or expertise in an outside article has a reason to trust the owned page. A machine that sees the same facts in more than one public place has less reason to guess.
+      </p>
+      <p>
+        Earned work only helps if the claims are true and specific. Pitch real founder expertise and services the business actually provides. Do not invent coverage, testimonials, or placement counts. Editorial decisions stay with the outlet. A useful earned mention is one a buyer can open, read, and compare with the website.
+      </p>
+
+      <h3>Shared: distribution where buyers, peers, and journalists look</h3>
+      <p>
+        Shared media is how owned and earned pieces travel. Consistent distribution on LinkedIn, including the company page and executive profiles, helps buyers, peers, and journalists discover useful articles, interviews, and service explanations. Other relevant channels can help when the audience already uses them. The point is discovery, not noise.
+      </p>
+      <p>
+        Shared posts should use the same business name, offer, and geography as the website. A LinkedIn profile that describes a different company, a different market, or a different set of services creates a second public record. Keep the shared language close to the owned language so a person who clicks through finds the same facts.
+      </p>
+
+      <h3>Paid: amplification of consistent messaging</h3>
+      <p>
+        Paid media can put a verified message in front of a defined audience. Programmatic CTV and OTT, streaming audio, and addressable display are useful when the core positioning is already clear and when a strong owned or earned asset is worth more reach. Paid distribution should repeat the same facts the website and any earned coverage already support.
+      </p>
+      <p>
+        Paid media does not repair a confusing offer. If the landing page cannot explain the service, extra impressions only send more people to a weak source. Plan paid amplification after the owned facts are stable, and send traffic to pages that answer the question the ad raised.
+      </p>
+
+      <h2>A practical checklist for connecting PR, SEO, and AI search</h2>
+      <p>
+        Use this list before a campaign, a pitch cycle, or a website revision. Mark each item done only when the live public record matches.
+      </p>
+      <ol>
+        <li>Keep the business name, founder name, phone, mailing address, and service geography consistent across the website, LinkedIn, and relevant directories.</li>
+        <li>Write plain factual answers on service pages and FAQs. State what the business does, who it is for, and how to contact it.</li>
+        <li>Publish only verifiable claims. Remove unsourced numbers, invented case studies, and testimonials the business cannot document.</li>
+        <li>Make zero guaranteed placement promises. Do not sell a press hit, a ranking, or an AI citation as a contracted outcome.</li>
+        <li>Use clean internal linking so service pages, guides, location pages, and the contact path connect in context.</li>
+        <li>Measure real inquiries with GA4 direct tracking, referral traffic, landing pages, form submissions, and phone clicks. Review whether people who arrived could complete the next step.</li>
+      </ol>
+      <p>
+        This checklist is operational. It does not score a brand against competitors, and it does not require a specific software vendor. If an item fails, fix the public fact first. Then decide whether earned outreach, shared distribution, or paid amplification is worth adding.
+      </p>
+
+      <h2>Questions and answers</h2>
+      {faqs.map((faq) => (
+        <section class="guide__qa">
+          <h3>{faq.question}</h3>
+          <p>{faq.answer}</p>
+        </section>
+      ))}
+
+      <h2>Where to go next</h2>
+      <p>
+        Review the <a href="/services/peso-pr/">PESO PR service page</a> for how Ammunition Media runs Paid, Earned, Shared, and Owned work. If the owned foundation needs a closer look, use the <a href="/insights/ai-search-website-audit-guide/">AI search website audit guide</a> or the <a href="/geo-website/">AI search visibility</a> review. To talk through a program, call <a href="tel:+14194948450">419-494-8450</a> or use the <a href="/contact/">contact form</a>.
+      </p>
+    </div>
+  </article>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<style>
+  .guide {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: var(--space-xl) clamp(1.25rem, 4vw, 3rem) var(--space-3xl);
+  }
+
+  .guide__back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-accent-solid);
+    font-weight: 600;
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__meta a {
+    color: var(--color-text-muted);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .guide h1 {
+    font-size: clamp(2rem, 5vw, 3.1rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__dek,
+  .guide__content p,
+  .guide__content li {
+    color: var(--color-text-secondary);
+    font-size: 1.05rem;
+  }
+
+  .guide__content h2 {
+    font-size: clamp(1.45rem, 3vw, 1.9rem);
+    margin: var(--space-xl) 0 var(--space-md);
+    color: var(--color-navy);
+  }
+
+  .guide__content h3 {
+    font-size: 1.15rem;
+    margin: var(--space-md) 0 0.5rem;
+  }
+
+  .guide__content ol {
+    list-style: decimal;
+    padding-left: 1.4rem;
+    margin: var(--space-md) 0;
+  }
+
+  .guide__content li {
+    margin-bottom: 0.45rem;
+  }
+
+  .guide__content a {
+    color: var(--color-accent-solid);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .guide__qa {
+    margin-bottom: var(--space-md);
+  }
+</style>

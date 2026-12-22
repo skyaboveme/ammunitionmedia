@@ -175,7 +175,7 @@ const serviceSchema = {
             </h2>
           </div>
         )}
-        <div class="service-related__grid">
+        <div class:list={['service-related__grid', { 'service-related__grid--four': related.length === 4 }]}>
           {related.map((item, i) => (
             <a href={item.href} class={`glass-card service-related__card reveal reveal-delay-${(i % 3) + 1}`}>
               <h3>{item.label}</h3>
@@ -273,6 +273,10 @@ const serviceSchema = {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: var(--space-md);
+  }
+
+  .service-related__grid--four {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .service-faq__grid {

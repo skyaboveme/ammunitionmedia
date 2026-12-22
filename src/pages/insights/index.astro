@@ -22,11 +22,23 @@ const sortedPosts = allPosts.sort((a, b) => b.data.date.getTime() - a.data.date.
         <p class="insights-page__subtitle">Expert analysis on advertising trends, technology, and strategy.</p>
       </div>
 
-      <a href="/insights/ai-search-website-audit-guide/" class="insights-guide glass-card reveal">
-        <span class="insights-guide__label">Guide</span>
-        <h2>How to Audit Whether Your Business Website Is Ready for AI Search</h2>
-        <p>A practical checklist for crawlability, schema, citable copy, and measurement. Written by John Mark Rankins, Founder & Lead, Intelligence | Growth.</p>
-      </a>
+      <div class="insights-guides">
+        <a href="/insights/ai-search-website-audit-guide/" class="insights-guide glass-card">
+          <span class="insights-guide__label">Guide</span>
+          <h2>How to Audit Whether Your Business Website Is Ready for AI Search</h2>
+          <p>A practical checklist for crawlability, schema, citable copy, and measurement. Written by John Mark Rankins, Founder & Lead, Intelligence | Growth.</p>
+        </a>
+        <a href="/insights/peso-pr-search-ai-visibility/" class="insights-guide glass-card">
+          <span class="insights-guide__label">Guide</span>
+          <h2>How PESO Public Relations Feeds Search and AI Visibility</h2>
+          <p>How Paid, Earned, Shared, and Owned media work as one system for search engines and AI assistants. Written by John Mark Rankins, Founder & Lead, Intelligence | Growth.</p>
+        </a>
+        <a href="/insights/multicultural-streaming-reach-frequency-measurement/" class="insights-guide glass-card">
+          <span class="insights-guide__label">Guide</span>
+          <h2>Multi-Language and Multicultural Streaming Advertising: Planning Reach, Frequency, and Measurement</h2>
+          <p>A practical framework for unified streaming plans, household frequency guardrails, and honest measurement. Written by John Mark Rankins, Founder & Lead, Intelligence | Growth.</p>
+        </a>
+      </div>
 
       <div class="insights-grid">
         {sortedPosts.map((post, i) => (
@@ -66,10 +78,15 @@ const sortedPosts = allPosts.sort((a, b) => b.data.date.getTime() - a.data.date.
     max-width: 500px;
   }
 
+  .insights-guides {
+    display: grid;
+    gap: var(--space-md);
+    margin-bottom: var(--space-xl);
+  }
+
   .insights-guide {
     display: block;
     padding: var(--space-lg);
-    margin-bottom: var(--space-xl);
   }
 
   .insights-guide__label {
