@@ -38,6 +38,7 @@ const faqs = [
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
+  '@id': 'https://ammunitionmedia.ai/insights/ai-search-website-audit-guide/#article',
   headline: title,
   description,
   datePublished,
@@ -75,6 +76,7 @@ const faqSchema = {
   type="article"
   author="John Mark Rankins"
   datePublished={datePublished}
+  omitWebPageSchema={true}
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />

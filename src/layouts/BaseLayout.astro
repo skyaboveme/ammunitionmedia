@@ -8,6 +8,7 @@ export interface Props {
   author?: string;
   datePublished?: string;
   noindex?: boolean;
+  omitWebPageSchema?: boolean;
 }
 
 const {
@@ -19,6 +20,7 @@ const {
   author,
   datePublished,
   noindex = false,
+  omitWebPageSchema = false,
 } = Astro.props;
 
 const siteUrl = 'https://ammunitionmedia.ai';
@@ -263,8 +265,12 @@ const webSiteSchema = {
     <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
     <!-- JSON-LD: WebSite -->
     <script type="application/ld+json" set:html={JSON.stringify(webSiteSchema)} />
-    <!-- JSON-LD: WebPage -->
-    <script type="application/ld+json" set:html={JSON.stringify(webPageSchema)} />
+    {!omitWebPageSchema && (
+      <>
+        <!-- JSON-LD: WebPage -->
+        <script type="application/ld+json" set:html={JSON.stringify(webPageSchema)} />
+      </>
+    )}
     <!-- JSON-LD: Breadcrumbs -->
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
     <slot name="head" />
