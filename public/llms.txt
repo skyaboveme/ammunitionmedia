@@ -6,87 +6,127 @@ Ammunition Media is a data-driven digital advertising and media agency led by Jo
 
 ## Locations
 - P.O. Box 1271, Bowling Green, Ohio 43402
+- Serving Northwest Ohio and Southeast Michigan, plus clients across the United States
 
 ## Contact
 - Email: johnmark@ammunition.media
 - Phone: 419-494-8450
 - LinkedIn: https://www.linkedin.com/in/johnmarkrankins/
-- Website: https://www.ammunition.media
+- Website: https://ammunitionmedia.ai
+- Contact page: https://ammunitionmedia.ai/contact/
 
 ## Services
 
 ### Digital Media
-- Connected Television (CTV) - Streaming TV ads with household-level precision and cross-screen attribution
-- Digital Audio - Podcast and streaming music advertising with dynamic insertion and listen-through attribution
-- Programmatic Display, Native & Video - Real-time bidding, contextual targeting, and cross-device reach
-- Identity Resolution - Cross-device matching, cookie-free solutions, and unified customer view
-- Digital Out of Home (DOOH) - Programmatic billboard ads, location-based targeting, and foot traffic attribution
-- Retail Media Networks - Shopper marketing, first-party retail data, and closed-loop attribution
+- Connected Television (CTV): Streaming TV ads with household-level precision and cross-screen attribution
+- Digital Audio: Podcast and streaming music advertising with dynamic insertion and listen-through attribution
+- Programmatic Display, Native and Video: Real-time bidding, contextual targeting, and cross-device reach
+- Identity Resolution: Cross-device matching, cookie-free solutions, and unified customer view
+- Digital Out of Home (DOOH): Programmatic billboard ads, location-based targeting, and foot traffic attribution
+- Retail Media Networks: Shopper marketing, first-party retail data, and closed-loop attribution
 
-### PR & Promotions
-- PESO Public Relations - News releases, community relations, editorial writing
-- Entertainment & Events - Celebrity endorsements, experiential activations, live event production
-- Influencer Marketing & Sponsorships - Campaign strategy, content co-creation, ROI measurement
+### PR and Promotions
+- PESO Public Relations: News releases, community relations, editorial writing
+- Entertainment and Events: Celebrity endorsements, experiential activations, live event production
+- Influencer Marketing and Sponsorships: Campaign strategy, content co-creation, ROI measurement
 
 ### Modern Media Capabilities
-- Identity Resolution - Unified customer view across devices and channels
-- Data Activation - First-party and third-party data audience segmentation
-- Monitor & Measurement - Real-time performance tracking and multi-touch attribution
-- Addressable Audiences - Household and individual-level deterministic targeting
-- People-Based Inventory - Premium, authenticated audience reach at scale
-- Data Collection - Privacy-compliant first-party data foundation building
-- AI Optimization - Website, schema, and authority signals structured so ChatGPT, Perplexity, and Google AI Overviews can cite and recommend the business
+- Identity Resolution: Unified customer view across devices and channels
+- Data Activation: First-party and third-party data audience segmentation
+- Monitor and Measurement: Real-time performance tracking and multi-touch attribution
+- Addressable Audiences: Household and individual-level deterministic targeting
+- People-Based Inventory: Premium, authenticated audience reach at scale
+- Data Collection: Privacy-compliant first-party data foundation building
+- AI Optimization: Website, schema, and authority signals structured so ChatGPT, Perplexity, and Google AI Overviews can cite and recommend the business
 
 ### AI Websites
 - Custom-coded, AI-ready websites engineered for Generative Engine Optimization and AI search visibility
+- Starting at $2,500
+- Package includes up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery
 - Not generic AI template builders: semantic HTML, JSON-LD schema, and entity signals built by a developer
+- Details: https://ammunitionmedia.ai/ai-websites/
 
 ## Philosophy
-- **Creativity**: Bright, thoughtful ads that resonate with ideal audiences
-- **Strategy**: Data-driven evaluation of consumer touchpoints and marketing channels
-- **Safety**: Contextual relevance ensuring brand-safe, appropriate ad environments
+- Creativity: Bright, thoughtful ads that resonate with ideal audiences
+- Strategy: Data-driven evaluation of consumer touchpoints and marketing channels
+- Safety: Contextual relevance ensuring brand-safe, appropriate ad environments
 
 ## Our Process
-1. **Discovery** - We learn your business, audience, and goals through an in-depth strategy session
-2. **Strategy** - We design a custom media plan with the right channels, targeting, and budget allocation
-3. **Launch** - Campaigns go live with precision targeting, real-time bidding, and creative optimization
-4. **Optimize** - Continuous measurement, A/B testing, and refinement to maximize ROAS
+1. Identify: We learn your business, audience, and goals through an in-depth strategy session
+2. Isolate: We design a custom media plan with the right channels, targeting, and budget allocation
+3. Implement: Campaigns go live with precision targeting, real-time bidding, and creative optimization
+4. Improve: Continuous measurement, A/B testing, and refinement to maximize ROAS and scale what works
 
 ## Industries We Serve
-- [Retail & E-Commerce](https://www.ammunition.media/industries/retail-ecommerce/): Omnichannel advertising - Retail Media Networks, CTV, Identity Resolution
-- [Healthcare](https://www.ammunition.media/industries/healthcare/): Compliant, targeted reach - Digital Audio, DOOH, Programmatic Display
-- [Automotive](https://www.ammunition.media/industries/automotive/): Showroom traffic & brand loyalty - CTV, DOOH, Identity Resolution
-- [Real Estate](https://www.ammunition.media/industries/real-estate/): High-intent buyer targeting - CTV, Programmatic Display, DOOH
-- [Financial Services](https://www.ammunition.media/industries/financial-services/): Trust-building & client acquisition - CTV, Digital Audio, Programmatic Display
-- [Entertainment & Media](https://www.ammunition.media/industries/entertainment-media/): Launch amplification & audience growth - CTV, Digital Audio, DOOH
-- [Travel & Tourism](https://www.ammunition.media/industries/travel-tourism/): Destination and booking demand - CTV, Digital Audio, Programmatic Display
-- [Attorneys & Legal Services](https://www.ammunition.media/industries/attorneys-legal/): Trust-building and local client acquisition - CTV, Digital Audio, Programmatic Display
+- [Retail and E-Commerce](https://ammunitionmedia.ai/industries/retail-ecommerce/): Omnichannel advertising across Retail Media Networks, CTV, and Identity Resolution
+- [Healthcare](https://ammunitionmedia.ai/industries/healthcare/): Compliant, targeted reach across Digital Audio, DOOH, and Programmatic Display
+- [Automotive](https://ammunitionmedia.ai/industries/automotive/): Showroom traffic and brand loyalty across CTV, DOOH, and Identity Resolution
+- [Real Estate](https://ammunitionmedia.ai/industries/real-estate/): High-intent buyer targeting across CTV, Programmatic Display, and DOOH
+- [Financial Services](https://ammunitionmedia.ai/industries/financial-services/): Trust-building and client acquisition across CTV, Digital Audio, and Programmatic Display
+- [Entertainment and Media](https://ammunitionmedia.ai/industries/entertainment-media/): Launch amplification and audience growth across CTV, Digital Audio, and DOOH
+- [Travel and Tourism](https://ammunitionmedia.ai/industries/travel-tourism/): Destination and booking demand across CTV, Digital Audio, and Programmatic Display
+- [Attorneys and Legal Services](https://ammunitionmedia.ai/industries/attorneys-legal/): Trust-building and local client acquisition across CTV, Digital Audio, and Programmatic Display
 
-## Case Studies
-- **DTC E-Commerce Brand** - CTV + Programmatic campaign delivering 327% ROAS, 42% lower CPA, 2.1M households reached
-- **Regional Healthcare Network** - Digital Audio + DOOH driving 156% increase in bookings, 3.8x foot traffic lift, $12 cost per appointment
-- **National Retail Chain** - Identity Resolution achieving 89% match rate, 2.4x conversion lift, 34% reduction in wasted spend
+## Communities Served
+
+### Northwest Ohio
+- Toledo, OH
+- Sylvania, OH
+- Maumee, OH
+- Monclova, OH
+- Perrysburg, OH
+- Bowling Green, OH
+- Findlay, OH
+- Fremont, OH
+- Defiance, OH
+- Napoleon, OH
+- Wauseon, OH
+- Delta, OH
+- Swanton, OH
+- North Baltimore, OH
+- Fostoria, OH
+- Tiffin, OH
+- Carey, OH
+- Berkey, OH
+- Archbold, OH
+- Stryker, OH
+- Ottawa, OH
+- Lima, OH
+
+### Southeast Michigan
+- Temperance, MI
+- Lambertville, MI
+- Erie, MI
+- Bedford Township, MI
+- Blissfield, MI
+- Adrian, MI
+- Tecumseh, MI
+- Ottawa Lake, MI
 
 ## Pages
-- [Home](https://www.ammunition.media/)
-- [Services](https://www.ammunition.media/services/)
-- [AI Websites](https://www.ammunition.media/ai-websites/)
-- [Case Studies](https://www.ammunition.media/case-studies/)
-- [Modern Media](https://www.ammunition.media/modern-media/)
-- [Insights](https://www.ammunition.media/insights/)
-- [About](https://www.ammunition.media/about/)
-- [Industries](https://www.ammunition.media/industries/)
-- [Contact](https://www.ammunition.media/contact/)
+- [Home](https://ammunitionmedia.ai/)
+- [Services](https://ammunitionmedia.ai/services/)
+- [AI Websites](https://ammunitionmedia.ai/ai-websites/)
+- [Modern Media](https://ammunitionmedia.ai/modern-media/)
+- [Insights](https://ammunitionmedia.ai/insights/)
+- [About](https://ammunitionmedia.ai/about/)
+- [Industries](https://ammunitionmedia.ai/industries/)
+- [Contact](https://ammunitionmedia.ai/contact/)
 
-## Insights (Blog)
-- [AI Optimization](https://www.ammunition.media/insights/ai-optimization/)
-- [Bid Shading Prevents Overpaying](https://www.ammunition.media/insights/bid-shading-prevents-overpaying/)
-- [CTV is the Future](https://www.ammunition.media/insights/ctv-is-the-future/)
-- [DOOH is Booming](https://www.ammunition.media/insights/dooh-is-booming/)
-- [How Much of Your Audience Are You Reaching?](https://www.ammunition.media/insights/how-much-of-your-audience-are-you-reaching/)
-- [How to Win in 2026](https://www.ammunition.media/insights/how-to-win-in-2026/)
-- [Podcast Reach Hits New Milestone](https://www.ammunition.media/insights/podcast-reach-hits-new-milestone/)
-- [Remembering David Ogilvy](https://www.ammunition.media/insights/remembering-david-ogilvy/)
-- [Talk to Your Customers Anytime, Anywhere](https://www.ammunition.media/insights/talk-to-your-customers-anytime-anywhere/)
-- [The Best of Both Worlds](https://www.ammunition.media/insights/the-best-of-both-worlds/)
-- [Why BOF is Top Dog](https://www.ammunition.media/insights/why-bof-is-top-dog/)
+## Insights
+- [2027: Why Conversations Are Replacing Clicks in Local Search](https://ammunitionmedia.ai/insights/conversations-replacing-clicks-2027/)
+- [AI Optimization](https://ammunitionmedia.ai/insights/ai-optimization/)
+- [Talk to Your Customers Anytime, Anywhere](https://ammunitionmedia.ai/insights/talk-to-your-customers-anytime-anywhere/)
+- [How Much of Your Audience Are You Reaching?](https://ammunitionmedia.ai/insights/how-much-of-your-audience-are-you-reaching/)
+- [Bid Shading Prevents Overpaying](https://ammunitionmedia.ai/insights/bid-shading-prevents-overpaying/)
+- [The Best of Both Worlds](https://ammunitionmedia.ai/insights/the-best-of-both-worlds/)
+- [Why BOF is Top Dog](https://ammunitionmedia.ai/insights/why-bof-is-top-dog/)
+- [How to Win in 2026](https://ammunitionmedia.ai/insights/how-to-win-in-2026/)
+- [Podcast Reach Hits New Milestone](https://ammunitionmedia.ai/insights/podcast-reach-hits-new-milestone/)
+- [Remembering David Ogilvy](https://ammunitionmedia.ai/insights/remembering-david-ogilvy/)
+- [CTV is the Future](https://ammunitionmedia.ai/insights/ctv-is-the-future/)
+- [DOOH is Booming](https://ammunitionmedia.ai/insights/dooh-is-booming/)
+
+## Optional
+- [Full AI manifest](https://ammunitionmedia.ai/llms-full.txt)
+- [Sitemap](https://ammunitionmedia.ai/sitemap-index.xml)

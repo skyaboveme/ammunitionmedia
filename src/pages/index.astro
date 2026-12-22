@@ -6,7 +6,6 @@ import Hero3D from '../components/Hero3D.astro';
 import ServiceGrid from '../components/ServiceGrid.astro';
 import PhilosophyCards from '../components/PhilosophyCards.astro';
 import InsightCard from '../components/InsightCard.astro';
-import LogoMarquee from '../components/LogoMarquee.astro';
 import ProcessSteps from '../components/ProcessSteps.astro';
 import { getCollection } from 'astro:content';
 
@@ -124,8 +123,6 @@ const philosophyBlocks = [
     ctaHref="/contact/"
   />
 
-  <LogoMarquee />
-
   <ServiceGrid
     title="What We "
     titleAccent="Deliver"
@@ -171,7 +168,7 @@ const philosophyBlocks = [
     <div class="container final-cta__inner">
       <h2 class="final-cta__title">Ready to Enhance <span class="gradient-text">Your Reach?</span></h2>
       <p class="final-cta__body">Let's build a data-driven advertising strategy that connects your brand with the right audience.</p>
-      <a href="mailto:johnmark@ammunition.media" class="cta-button final-cta__button">
+      <a href="/contact/" class="cta-button final-cta__button">
         <span>Schedule Consultation</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
           <path d="M5 12h14M12 5l7 7-7 7" />

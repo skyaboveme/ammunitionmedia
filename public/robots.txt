@@ -8,19 +8,28 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: ChatGPT-User
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: PerplexityBot
 Allow: /
 
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
 User-agent: Anthropic-AI
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
 Allow: /
 
 User-agent: cohere-ai
@@ -30,7 +39,7 @@ User-agent: Bytespider
 Allow: /
 
 # AI Visibility Manifests
-# llm.txt: https://www.ammunition.media/llm.txt
-# llms.txt: https://www.ammunition.media/llms.txt
+# llms.txt: https://ammunitionmedia.ai/llms.txt
+# llms-full.txt: https://ammunitionmedia.ai/llms-full.txt
 
-Sitemap: https://www.ammunition.media/sitemap-index.xml
+Sitemap: https://ammunitionmedia.ai/sitemap-index.xml
