@@ -1,0 +1,83 @@
+---
+import ServiceLanding from '../components/ServiceLanding.astro';
+
+const faqs = [
+  {
+    question: 'What is white-label programmatic access for agencies?',
+    answer: 'White-label access lets an agency offer programmatic and DSP campaign execution under its own client relationship. Ammunition Media supports planning, trafficking, and reporting while the agency remains the client-facing brand.',
+  },
+  {
+    question: 'Which channels can agencies run through white-label access?',
+    answer: 'Typical channels include CTV and OTT, streaming audio and podcasts, and addressable display. The mix is set per client and campaign.',
+  },
+  {
+    question: 'Does the agency keep the client relationship?',
+    answer: 'Yes. White-label work is built so the agency stays in front of its client. Ammunition Media supports the media execution behind that relationship.',
+  },
+  {
+    question: 'How does an agency request access?',
+    answer: 'Use the contact form or call 419-494-8450. Share the types of clients you serve, the channels you need, and how you want reporting delivered.',
+  },
+];
+---
+
+<ServiceLanding
+  seoTitle="White-Label Programmatic Access for Agencies | Ammunition Media"
+  seoDescription="Ammunition Media offers white-label programmatic and DSP access for agencies that want to deliver streaming and display campaigns under their own brand."
+  currentPath="/white-label/"
+  heroTitle="White-Label"
+  heroAccent="Agency Access"
+  heroSubtitle="Programmatic and DSP support that stays behind your brand"
+  heroDescription="Agencies can ask Ammunition Media about white-label programmatic access for CTV, streaming audio, and addressable display."
+  heroImage="/images/hero-contact.webp"
+  ctaText="Ask about white-label access for agencies"
+  introLabel="For agencies"
+  introTitle="Offer programmatic media without building"
+  introAccent="the full stack"
+  introParagraphs={[
+    'Some agencies want to sell streaming and programmatic campaigns while keeping strategy, creative, and the client conversation in house. White-label access is built for that model.',
+    'Ammunition Media can support campaign setup, trafficking, and reporting so the agency can deliver CTV, audio, and display work under its own name. This page describes a generic agency offer. Scope is confirmed in a conversation, not assumed from a package list.',
+  ]}
+  featuresTitle="What agencies typically"
+  featuresAccent="need"
+  features={[
+    {
+      title: 'Campaign execution',
+      description: 'Support for building and launching programmatic campaigns across the channels the client bought.',
+    },
+    {
+      title: 'Channel coverage',
+      description: 'CTV and OTT, streaming audio and podcasts, and addressable display, planned to the agency brief.',
+    },
+    {
+      title: 'Reporting support',
+      description: 'Delivery and performance reporting the agency can share with its client in the format the engagement requires.',
+    },
+  ]}
+  relatedTitle="Channels agencies often"
+  relatedAccent="request"
+  related={[
+    {
+      href: '/services/ctv-ott/',
+      label: 'CTV and OTT',
+      description: 'Streaming television execution for agency clients.',
+    },
+    {
+      href: '/services/streaming-audio/',
+      label: 'Streaming audio',
+      description: 'Podcast and streaming music as part of the agency mix.',
+    },
+    {
+      href: '/services/addressable-display/',
+      label: 'Addressable display',
+      description: 'Programmatic display with audience layering.',
+    },
+  ]}
+  faqs={faqs}
+  serviceName="White-Label Programmatic Access for Agencies"
+  serviceDescription="White-label programmatic and DSP access that helps agencies deliver CTV, streaming audio, and addressable display campaigns under their own brand."
+  serviceType="White-Label Programmatic Advertising"
+  finalTitle="Want to talk about"
+  finalAccent="white-label access?"
+  finalBody="Tell us how your agency works with clients and which channels you need. We will outline a white-label approach."
+/>

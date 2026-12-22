@@ -69,10 +69,14 @@ const isCompanyActive = companyItems.some(
             ))}
           </ul>
         </li>
+        <li class="nav__item nav__item--phone">
+          <a href="tel:+14194948450" class="nav__link">419-494-8450</a>
+        </li>
       </ul>
     </nav>
 
     <div class="header__actions">
+      <a href="tel:+14194948450" class="header__phone">419-494-8450</a>
       <a
         href="https://www.linkedin.com/in/johnmarkrankins/"
         target="_blank"
@@ -268,6 +272,22 @@ const isCompanyActive = companyItems.some(
     color: var(--color-on-dark);
   }
 
+  .header__phone {
+    color: var(--color-on-dark);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .header__phone:hover {
+    color: #ffffff;
+  }
+
+  .nav__item--phone {
+    display: none;
+  }
+
   .header__cta {
     display: inline-flex;
     align-items: center;
@@ -404,6 +424,10 @@ const isCompanyActive = companyItems.some(
 
     .nav__dropdown-link:hover {
       background: none;
+    }
+
+    .nav__item--phone {
+      display: list-item;
     }
   }
 </style>

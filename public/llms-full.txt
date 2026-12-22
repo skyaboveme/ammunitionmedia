@@ -1,7 +1,7 @@
 # Ammunition Media
-> Modern AdTech for Ambitious Brands
+> Programmatic streaming advertising, AI search visibility, white-label agency access, and PESO public relations
 
-Ammunition Media is a data-driven digital advertising and media agency led by John Mark Rankins, Founder and Lead, Intelligence | Growth. We help ambitious brands turn web traffic into revenue with Connected Television, Digital Audio, Programmatic Display, Identity Resolution, Digital Out of Home, Retail Media Networks, and custom-coded AI websites.
+Ammunition Media is a digital advertising and media agency led by John Mark Rankins, Founder and Lead, Intelligence | Growth. The agency is based in Bowling Green, Ohio, serves the Toledo area and Northwest Ohio, and works with clients nationwide.
 
 Website: https://ammunitionmedia.ai
 Email: johnmark@ammunition.media
@@ -11,39 +11,62 @@ LinkedIn: https://www.linkedin.com/in/johnmarkrankins/
 
 ## Services
 
-Ammunition Media plans and runs full-funnel media programs. Details: https://ammunitionmedia.ai/services/
+Overview: https://ammunitionmedia.ai/services/
+
+### Programmatic streaming
+Hub: https://ammunitionmedia.ai/services/programmatic-streaming/
+
+Ammunition Media plans programmatic streaming advertising across connected television, streaming audio, and supporting display.
+
+- CTV and OTT: https://ammunitionmedia.ai/services/ctv-ott/
+  Streaming television ads on connected devices and OTT apps, planned around markets, audience, creative, and measurement.
+- Streaming audio and podcasts: https://ammunitionmedia.ai/services/streaming-audio/
+  Podcast and streaming music ads for listening environments, often planned alongside CTV.
+- Addressable display: https://ammunitionmedia.ai/services/addressable-display/
+  Programmatic display planned around defined audiences. Audience data layering can include CRM or customer lists, in-market signals, household income, and property value. Political and issue campaigns may also use voter-propensity audiences when that signal fits the brief.
+
+### White-label agency access
+Details: https://ammunitionmedia.ai/white-label/
+
+Ammunition Media offers white-label programmatic and DSP access for agencies. The agency keeps the client relationship. Ammunition Media supports campaign execution, channel coverage, and reporting.
 
 ### Digital Media
-- Connected Television (CTV): Streaming TV ads, OTT platform targeting, addressable TV campaigns, cross-screen attribution, household-level precision, and premium inventory access.
-- Digital Audio: Podcast advertising, streaming music platforms, dynamic audio insertion, genre and mood targeting, voice-enabled ads, and listen-through attribution.
-- Programmatic Display, Native and Video: Real-time bidding, native content integration, video pre-roll and mid-roll, contextual targeting, viewability optimization, and cross-device reach.
-- Identity Resolution: Cross-device matching, deterministic and probabilistic IDs, first-party data activation, cookie-free solutions, privacy-compliant targeting, and a unified customer view.
-- Digital Out of Home (DOOH): Programmatic billboard ads, location-based targeting, dynamic creative optimization, real-time audience measurement, foot traffic attribution, and transit and venue networks.
-- Retail Media Networks: Shopper marketing, in-store digital displays, first-party retail data, purchase-based targeting, closed-loop attribution, and co-op advertising programs.
+- Connected Television (CTV): Streaming TV ads, OTT platform targeting, addressable TV campaigns, and household-level planning.
+- Digital Audio: Podcast advertising, streaming music platforms, and dynamic audio insertion.
+- Programmatic Display, Native and Video: Real-time bidding, contextual targeting, and cross-device reach.
+- Identity Resolution: Cross-device matching, first-party data activation, and a unified customer view.
+- Digital Out of Home (DOOH): Programmatic billboard ads, location-based targeting, and transit and venue networks.
+- Retail Media Networks: Shopper marketing, first-party retail data, and purchase-based targeting.
 
 ### PR, Events, and Influencer
 - PESO Public Relations and Promotions: News releases, community relations, event management, editorial writing, on-air interview development, and charity and philanthropy.
 - Entertainment, Events, and Experiential: Celebrity endorsements, sports marketing, entertainment partnerships, experiential activations, live event production, and brand ambassador programs.
-- Influencer Marketing and Sponsorships: Influencer identification and vetting, campaign strategy and execution, sponsorship negotiation, content co-creation, performance tracking, and ROI measurement.
+- Influencer Marketing and Sponsorships: Influencer identification and vetting, campaign strategy and execution, sponsorship negotiation, content co-creation, and performance tracking.
 
 ### Modern Media Capabilities
 Details: https://ammunitionmedia.ai/modern-media/
-- Identity Resolution: Connects data across devices, platforms, and channels to create a unified customer view for precise targeting.
-- Data Activation: Combines first-party data with premium third-party sources to build audience segments that improve campaign performance.
-- Monitor and Measurement: Real-time monitoring, viewability, engagement metrics, and multi-touch attribution.
+- Identity Resolution: Connects data across devices, platforms, and channels to create a unified customer view.
+- Data Activation: Combines first-party data with other audience sources to build segments for campaign planning.
+- Monitor and Measurement: Campaign monitoring, viewability, engagement metrics, and attribution review.
 - Addressable Audiences: Household and individual-level messages across CTV, digital audio, display, and video.
-- People-Based Inventory: Premium inventory in brand-safe environments with authenticated audiences.
-- Data Collection: Privacy-compliant first-party data foundations, including pixel implementation and CRM integration.
-- AI Optimization: Structures website content, schema, and authority signals so ChatGPT, Perplexity, and Google AI Overviews can understand and cite the business.
+- People-Based Inventory: Premium inventory in brand-safe environments.
+- Data Collection: First-party data foundations, including pixel implementation and CRM integration.
+- AI Optimization: Structures website content, schema, and authority signals so ChatGPT, Perplexity, and Google AI Overviews can understand the business.
+
+## AI Search Visibility
+
+Details: https://ammunitionmedia.ai/geo-website/
+
+Ammunition Media offers an AI visibility audit for B2B buyers and other organizations that want AI search tools to understand their services, locations, and entity details. The audit reviews page structure, schema, crawl files, and whether the site states clear business facts. It does not promise a citation timeline.
 
 ## AI Websites
 
 Details: https://ammunitionmedia.ai/ai-websites/
 Starting price: $2,500
 
-Ammunition Media builds custom-coded, AI-ready websites engineered for Generative Engine Optimization and AI search visibility. These are developer-built sites, not generic AI template builders. Each site uses clean semantic HTML, structured JSON-LD schema, and clear entity signals so ChatGPT, Perplexity, Google AI Overviews, and similar systems can read, trust, and cite the business.
+Ammunition Media builds custom-coded, AI-ready websites engineered for Generative Engine Optimization and AI search visibility. These are developer-built sites, not generic AI template builders. Each site uses clean semantic HTML, structured JSON-LD schema, and clear entity signals so ChatGPT, Perplexity, Google AI Overviews, and similar systems can read the business.
 
-Traditional SEO helps a page rank. GEO, or Generative Engine Optimization, structures the site so AI engines can understand and cite the business in generated answers. The two work together.
+Traditional SEO helps a page rank. GEO, or Generative Engine Optimization, structures the site so AI engines can understand the business in generated answers. The two work together.
 
 ### Package
 - Custom-coded, mobile-first website (up to 10 pages)
@@ -63,19 +86,19 @@ Traditional SEO helps a page rank. GEO, or Generative Engine Optimization, struc
 3. Authority signals: author and organization attribution, consistent name, address, and phone details, clear methodology, and pages kept current as offerings change.
 
 ### Frequently asked questions
-- What is an AI website? An AI website is a custom-coded site engineered so AI search engines can read, trust, and cite the business. It uses semantic HTML, structured JSON-LD schema, clear entity data, and pages written to answer buyer questions. It is not a generic AI template builder.
+- What is an AI website? An AI website is a custom-coded site engineered so AI search engines can read the business. It uses semantic HTML, structured JSON-LD schema, clear entity data, and pages written to answer buyer questions. It is not a generic AI template builder.
 - Who should hire a website developer for an AI website? Businesses that want to be recommended in ChatGPT, Perplexity, Google AI Overviews, and similar tools need a developer who can build the technical foundation, not just a visual theme. Ammunition Media builds custom-coded AI websites for companies that want GEO and AI search visibility.
-- How is this different from a WordPress site? WordPress sites often depend on themes and plugins for layout, schema, and speed. A custom-coded AI website keeps the HTML clean, the schema intentional, and the maintenance load smaller, which makes the site easier for both people and AI crawlers to use.
-- I already have SEO. Why do I need GEO? SEO helps a site rank in traditional search results. GEO structures the site so AI engines can understand and cite the business in generated answers. The two work together.
+- How is this different from a WordPress site? WordPress sites often depend on themes and plugins for layout, schema, and speed. A custom-coded AI website keeps the HTML clean, the schema intentional, and the maintenance load smaller.
+- I already have SEO. Why do I need GEO? SEO helps a site rank in traditional search results. GEO structures the site so AI engines can understand the business in generated answers. The two work together.
 - Can schema be added to an existing site? Schema helps, but it is one part of the system. Semantic HTML, page structure, entity details, and crawlable content also need to work together. We can retrofit a strong existing site or build a new one.
-- Do you use AI website builders or templates? No. These are custom-coded websites built by a developer. Templates and generic AI builders rarely produce the clean markup, schema, and entity structure that AI search systems need in order to cite a business accurately.
+- Do you use AI website builders or templates? No. These are custom-coded websites built by a developer.
 
 ## Process
 
 1. Identify: We learn your business, audience, and goals through an in-depth strategy session.
 2. Isolate: We design a custom media plan with the right channels, targeting, and budget allocation.
 3. Implement: Campaigns go live with precision targeting, real-time bidding, and creative optimization.
-4. Improve: Continuous measurement, A/B testing, and refinement to maximize ROAS and scale what works.
+4. Improve: Continuous measurement, A/B testing, and refinement.
 
 Philosophy:
 - Creativity: Bright, thoughtful ads that resonate and relate with ideal audiences.
@@ -89,15 +112,15 @@ Overview: https://ammunitionmedia.ai/industries/
 - Retail and E-Commerce: https://ammunitionmedia.ai/industries/retail-ecommerce/
   Omnichannel advertising for shoppers who move between devices, apps, and stores. Recommended channels include Retail Media Networks, Connected TV, and Identity Resolution.
 - Healthcare: https://ammunitionmedia.ai/industries/healthcare/
-  Privacy-compliant advertising for patients and providers across Digital Audio, Digital Out of Home, and Programmatic Display.
+  Advertising for patients and providers across Digital Audio, Digital Out of Home, and Programmatic Display.
 - Automotive: https://ammunitionmedia.ai/industries/automotive/
-  Precision reach for auto intenders from brand awareness through test-drive bookings, using Connected TV, Digital Out of Home, and Identity Resolution.
+  Reach for auto intenders from brand awareness through test-drive consideration, using Connected TV, Digital Out of Home, and Identity Resolution.
 - Real Estate: https://ammunitionmedia.ai/industries/real-estate/
-  High-intent buyer, renter, and investor targeting across Connected TV, Programmatic Display, and Digital Out of Home.
+  Buyer, renter, and investor targeting across Connected TV, Programmatic Display, and Digital Out of Home.
 - Financial Services: https://ammunitionmedia.ai/industries/financial-services/
-  Brand-safe, compliance-friendly advertising for affluent consumers and business decision-makers across Connected TV, Digital Audio, and Programmatic Display.
+  Brand-safe advertising for consumers and business decision-makers across Connected TV, Digital Audio, and Programmatic Display.
 - Entertainment and Media: https://ammunitionmedia.ai/industries/entertainment-media/
-  Launch amplification for tune-in, ticket sales, and streaming subscriptions across Connected TV, Digital Audio, and Digital Out of Home.
+  Launch support for tune-in, ticket sales, and streaming subscriptions across Connected TV, Digital Audio, and Digital Out of Home.
 - Travel and Tourism: https://ammunitionmedia.ai/industries/travel-tourism/
   Destination and booking demand across Connected TV, Digital Audio, and Programmatic Display while travelers research and plan.
 - Attorneys and Legal Services: https://ammunitionmedia.ai/industries/attorneys-legal/
@@ -105,7 +128,7 @@ Overview: https://ammunitionmedia.ai/industries/
 
 ## Communities Served
 
-Ammunition Media is based in Bowling Green, Ohio, and serves businesses across Northwest Ohio and Southeast Michigan, as well as clients in the United States.
+Ammunition Media is based in Bowling Green, Ohio, and serves businesses across the Toledo area, Northwest Ohio, and Southeast Michigan, as well as clients nationwide.
 
 ### Northwest Ohio
 - Toledo, OH
@@ -158,6 +181,12 @@ What to expect after you reach out:
 ## Site Pages
 - Home: https://ammunitionmedia.ai/
 - Services: https://ammunitionmedia.ai/services/
+- Programmatic Streaming: https://ammunitionmedia.ai/services/programmatic-streaming/
+- CTV and OTT: https://ammunitionmedia.ai/services/ctv-ott/
+- Streaming Audio and Podcasts: https://ammunitionmedia.ai/services/streaming-audio/
+- Addressable Display: https://ammunitionmedia.ai/services/addressable-display/
+- White-Label Agency Access: https://ammunitionmedia.ai/white-label/
+- AI Search Visibility: https://ammunitionmedia.ai/geo-website/
 - AI Websites: https://ammunitionmedia.ai/ai-websites/
 - Modern Media: https://ammunitionmedia.ai/modern-media/
 - Insights: https://ammunitionmedia.ai/insights/

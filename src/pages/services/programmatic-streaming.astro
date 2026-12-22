@@ -1,0 +1,82 @@
+---
+import ServiceLanding from '../../components/ServiceLanding.astro';
+
+const faqs = [
+  {
+    question: 'What is programmatic streaming advertising?',
+    answer: 'Programmatic streaming advertising uses software to plan, buy, and measure ads across connected TV, streaming audio, and related digital inventory. Ammunition Media builds the media plan, targeting, and reporting around the audience and the business goal.',
+  },
+  {
+    question: 'Which channels sit under programmatic streaming?',
+    answer: 'The core channels are CTV and OTT for streaming television, streaming audio and podcasts for listening environments, and addressable display for supporting reach on the open web and apps.',
+  },
+  {
+    question: 'Who is this for?',
+    answer: 'Brand marketers, local and regional businesses, and agencies that need a planned streaming program rather than a single insertion order. Ammunition Media works from Bowling Green, Ohio, with clients in Northwest Ohio and nationwide.',
+  },
+  {
+    question: 'How do we get started?',
+    answer: 'Share your goals, geography, and timing on the contact page. We follow with a discovery conversation and a recommended channel mix. Call 419-494-8450 or email johnmark@ammunition.media.',
+  },
+];
+---
+
+<ServiceLanding
+  seoTitle="Programmatic Streaming Advertising | Ammunition Media"
+  seoDescription="Ammunition Media plans programmatic streaming advertising across CTV, OTT, streaming audio, podcasts, and addressable display for brands and agencies."
+  currentPath="/services/programmatic-streaming/"
+  heroTitle="Programmatic"
+  heroAccent="Streaming"
+  heroSubtitle="CTV, audio, and addressable media in one plan"
+  heroDescription="Ammunition Media plans and manages programmatic streaming campaigns so brands can reach people on television screens, headphones, and digital placements with a coordinated media strategy."
+  ctaText="Get a programmatic streaming plan"
+  introLabel="Streaming media hub"
+  introTitle="One plan across"
+  introAccent="streaming channels"
+  introParagraphs={[
+    'Programmatic streaming is the buying method behind modern television, audio, and supporting display. Instead of treating each screen as a separate project, Ammunition Media builds a plan that matches inventory, audience, creative, and measurement to the campaign goal.',
+    'This hub covers CTV and OTT, streaming audio and podcasts, and addressable display. Agencies that need white-label programmatic access can also review the white-label page.',
+  ]}
+  featuresTitle="Channels in the"
+  featuresAccent="streaming mix"
+  features={[
+    {
+      title: 'CTV and OTT',
+      description: 'Streaming television ads on connected devices and OTT apps, planned around household reach, creative length, and the markets you serve.',
+    },
+    {
+      title: 'Streaming audio and podcasts',
+      description: 'Audio ads for music streaming and podcast listening, used when the audience is commuting, working, or otherwise off the television screen.',
+    },
+    {
+      title: 'Addressable display',
+      description: 'Programmatic display that supports the streaming plan with additional reach, site retargeting, and audience layering.',
+    },
+  ]}
+  relatedTitle="Explore the"
+  relatedAccent="service pages"
+  related={[
+    {
+      href: '/services/ctv-ott/',
+      label: 'CTV and OTT',
+      description: 'Streaming TV advertising for living-room and connected-device viewing.',
+    },
+    {
+      href: '/services/streaming-audio/',
+      label: 'Streaming audio and podcasts',
+      description: 'Podcast and streaming music ads planned with the rest of the media mix.',
+    },
+    {
+      href: '/services/addressable-display/',
+      label: 'Addressable display',
+      description: 'Programmatic display with audience data layering for supporting reach.',
+    },
+  ]}
+  faqs={faqs}
+  serviceName="Programmatic Streaming Advertising"
+  serviceDescription="Planning and management of programmatic streaming campaigns across CTV, OTT, streaming audio, podcasts, and addressable display."
+  serviceType="Programmatic Streaming Advertising"
+  finalTitle="Need a streaming plan built around"
+  finalAccent="your audience?"
+  finalBody="Tell us the markets, channels, and timing. We will recommend a programmatic streaming mix and the next step."
+/>

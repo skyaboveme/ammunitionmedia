@@ -1,0 +1,370 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import Hero from './Hero.astro';
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface FeatureItem {
+  title: string;
+  description: string;
+}
+
+export interface RelatedLink {
+  href: string;
+  label: string;
+  description: string;
+}
+
+export interface Props {
+  seoTitle: string;
+  seoDescription: string;
+  currentPath: string;
+  heroTitle: string;
+  heroAccent?: string;
+  heroSubtitle?: string;
+  heroDescription?: string;
+  heroImage?: string;
+  ctaText: string;
+  introLabel?: string;
+  introTitle: string;
+  introAccent?: string;
+  introParagraphs: string[];
+  featuresTitle?: string;
+  featuresAccent?: string;
+  features?: FeatureItem[];
+  relatedTitle?: string;
+  relatedAccent?: string;
+  related?: RelatedLink[];
+  faqs: FaqItem[];
+  serviceName: string;
+  serviceDescription: string;
+  serviceType: string;
+  finalTitle: string;
+  finalAccent?: string;
+  finalBody: string;
+}
+
+const {
+  seoTitle,
+  seoDescription,
+  currentPath,
+  heroTitle,
+  heroAccent,
+  heroSubtitle,
+  heroDescription,
+  heroImage = '/images/hero-services.webp',
+  ctaText,
+  introLabel,
+  introTitle,
+  introAccent,
+  introParagraphs,
+  featuresTitle,
+  featuresAccent,
+  features = [],
+  relatedTitle,
+  relatedAccent,
+  related = [],
+  faqs,
+  serviceName,
+  serviceDescription,
+  serviceType,
+  finalTitle,
+  finalAccent,
+  finalBody,
+} = Astro.props;
+
+const pageUrl = new URL(currentPath, 'https://ammunitionmedia.ai').toString();
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+  })),
+};
+
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: serviceName,
+  description: serviceDescription,
+  provider: {
+    '@type': 'Organization',
+    name: 'Ammunition Media',
+    url: 'https://ammunitionmedia.ai',
+  },
+  areaServed: { '@type': 'Country', name: 'United States' },
+  serviceType,
+  url: pageUrl,
+};
+---
+
+<BaseLayout title={seoTitle} description={seoDescription}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
+  </Fragment>
+  <Header slot="header" currentPath={currentPath} />
+
+  <Hero
+    title={heroTitle}
+    titleAccent={heroAccent}
+    subtitle={heroSubtitle}
+    description={heroDescription}
+    backgroundImage={heroImage}
+    ctaText={ctaText}
+    ctaHref="/contact/"
+    minHeight="70vh"
+  />
+
+  <section class="service-intro section">
+    <div class="container">
+      <div class="service-intro__content reveal">
+        {introLabel && <span class="section-label">{introLabel}</span>}
+        <h2>
+          {introTitle}
+          {introAccent && <span class="gradient-text"> {introAccent}</span>}
+        </h2>
+        {introParagraphs.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {features.length > 0 && (
+    <section class="service-features section">
+      <div class="container">
+        {(featuresTitle || featuresAccent) && (
+          <div class="service-features__header reveal">
+            <h2>
+              {featuresTitle}
+              {featuresAccent && <span class="gradient-text"> {featuresAccent}</span>}
+            </h2>
+          </div>
+        )}
+        <div class="service-features__grid">
+          {features.map((feature, i) => (
+            <article class={`glass-card service-features__card reveal reveal-delay-${(i % 3) + 1}`}>
+              <h3>{feature.title}</h3>
+              <p>{feature.description}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <slot />
+
+  {related.length > 0 && (
+    <section class="service-related section">
+      <div class="container">
+        {(relatedTitle || relatedAccent) && (
+          <div class="service-related__header reveal">
+            <h2>
+              {relatedTitle}
+              {relatedAccent && <span class="gradient-text"> {relatedAccent}</span>}
+            </h2>
+          </div>
+        )}
+        <div class="service-related__grid">
+          {related.map((item, i) => (
+            <a href={item.href} class={`glass-card service-related__card reveal reveal-delay-${(i % 3) + 1}`}>
+              <h3>{item.label}</h3>
+              <p>{item.description}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="service-faq section" id="faq">
+    <div class="container">
+      <div class="service-faq__header reveal">
+        <span class="section-label">Common Questions</span>
+        <h2>Frequently <span class="gradient-text">Asked</span></h2>
+      </div>
+      <div class="service-faq__grid reveal">
+        {faqs.map((faq) => (
+          <div class="service-faq__item glass-card">
+            <h3>{faq.question}</h3>
+            <p>{faq.answer}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta section reveal">
+    <div class="final-cta__mesh">
+      <div class="mesh-orb mesh-orb--indigo final-cta__orb-1"></div>
+      <div class="mesh-orb mesh-orb--pink final-cta__orb-2"></div>
+    </div>
+    <div class="container final-cta__inner">
+      <h2 class="final-cta__title">
+        {finalTitle}
+        {finalAccent && <span class="gradient-text"> {finalAccent}</span>}
+      </h2>
+      <p class="final-cta__body">{finalBody}</p>
+      <a href="/contact/" class="cta-button final-cta__button">
+        <span>{ctaText}</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<style>
+  .section-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--color-accent-solid);
+    margin-bottom: var(--space-sm);
+  }
+
+  .service-intro__content {
+    max-width: 820px;
+  }
+
+  .service-intro__content h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .service-intro__content p {
+    font-size: 1.05rem;
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+    margin-bottom: var(--space-md);
+  }
+
+  .service-features__header,
+  .service-related__header,
+  .service-faq__header {
+    text-align: center;
+    margin-bottom: var(--space-xl);
+  }
+
+  .service-features__header h2,
+  .service-related__header h2,
+  .service-faq__header h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+  }
+
+  .service-features__grid,
+  .service-related__grid,
+  .service-faq__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+  }
+
+  .service-faq__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-features__card,
+  .service-related__card,
+  .service-faq__item {
+    padding: var(--space-lg);
+  }
+
+  .service-related__card {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+
+  .service-features__card h3,
+  .service-related__card h3,
+  .service-faq__item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .service-features__card p,
+  .service-related__card p,
+  .service-faq__item p {
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+  }
+
+  .final-cta {
+    position: relative;
+    text-align: center;
+    padding: var(--space-3xl) 0;
+    overflow: hidden;
+  }
+
+  .final-cta__mesh {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  .final-cta__orb-1 {
+    width: 400px;
+    height: 400px;
+    top: -20%;
+    left: -10%;
+    opacity: 0.2;
+  }
+
+  .final-cta__orb-2 {
+    width: 350px;
+    height: 350px;
+    bottom: -20%;
+    right: -10%;
+    opacity: 0.15;
+  }
+
+  .final-cta__inner {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+  }
+
+  .final-cta__title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .final-cta__body {
+    font-size: 1.05rem;
+    color: var(--color-on-dark-secondary);
+    margin-bottom: var(--space-xl);
+    max-width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .final-cta__button {
+    padding: 1.1rem 3rem;
+    font-size: 1rem;
+  }
+
+  @media (max-width: 968px) {
+    .service-features__grid,
+    .service-related__grid,
+    .service-faq__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

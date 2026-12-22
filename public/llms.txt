@@ -1,12 +1,12 @@
 # Ammunition Media
-> Modern AdTech for Ambitious Brands
+> Programmatic streaming advertising, AI search visibility, white-label agency access, and PESO public relations
 
 ## About
-Ammunition Media is a data-driven digital advertising and media agency led by John Mark Rankins. We specialize in modern AdTech solutions that turn web traffic into revenue for ambitious brands. Our approach combines strategic creativity with cutting-edge advertising technology to deliver measurable business outcomes.
+Ammunition Media is a digital advertising and media agency led by John Mark Rankins, Founder and Lead, Intelligence | Growth. The agency plans programmatic streaming advertising, AI search visibility work, white-label programmatic access for agencies, and PESO public relations.
 
 ## Locations
 - P.O. Box 1271, Bowling Green, Ohio 43402
-- Serving Northwest Ohio and Southeast Michigan, plus clients across the United States
+- Serving the Toledo area, Northwest Ohio, and Southeast Michigan, plus clients nationwide
 
 ## Contact
 - Email: johnmark@ammunition.media
@@ -17,34 +17,34 @@ Ammunition Media is a data-driven digital advertising and media agency led by Jo
 
 ## Services
 
+### Programmatic streaming
+- Hub: https://ammunitionmedia.ai/services/programmatic-streaming/
+- CTV and OTT: https://ammunitionmedia.ai/services/ctv-ott/
+- Streaming audio and podcasts: https://ammunitionmedia.ai/services/streaming-audio/
+- Addressable display: https://ammunitionmedia.ai/services/addressable-display/
+- White-label programmatic and DSP access for agencies: https://ammunitionmedia.ai/white-label/
+
 ### Digital Media
-- Connected Television (CTV): Streaming TV ads with household-level precision and cross-screen attribution
-- Digital Audio: Podcast and streaming music advertising with dynamic insertion and listen-through attribution
-- Programmatic Display, Native and Video: Real-time bidding, contextual targeting, and cross-device reach
-- Identity Resolution: Cross-device matching, cookie-free solutions, and unified customer view
-- Digital Out of Home (DOOH): Programmatic billboard ads, location-based targeting, and foot traffic attribution
-- Retail Media Networks: Shopper marketing, first-party retail data, and closed-loop attribution
+- Connected Television (CTV) and OTT: Streaming TV ads planned around geography, audience, and creative
+- Digital Audio: Podcast and streaming music advertising
+- Addressable Display: Programmatic display with audience data layering, including CRM or customer lists, in-market signals, household income, and property value
+- Identity Resolution: Cross-device matching and a unified customer view
+- Digital Out of Home (DOOH): Programmatic billboard ads and location-based targeting
+- Retail Media Networks: Shopper marketing and first-party retail data
+
+### AI search visibility
+- AI visibility audit: https://ammunitionmedia.ai/geo-website/
+- Custom-coded AI websites starting at $2,500: https://ammunitionmedia.ai/ai-websites/
+- Package includes up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery
 
 ### PR and Promotions
 - PESO Public Relations: News releases, community relations, editorial writing
 - Entertainment and Events: Celebrity endorsements, experiential activations, live event production
-- Influencer Marketing and Sponsorships: Campaign strategy, content co-creation, ROI measurement
+- Influencer Marketing and Sponsorships: Campaign strategy, content co-creation
 
 ### Modern Media Capabilities
-- Identity Resolution: Unified customer view across devices and channels
-- Data Activation: First-party and third-party data audience segmentation
-- Monitor and Measurement: Real-time performance tracking and multi-touch attribution
-- Addressable Audiences: Household and individual-level deterministic targeting
-- People-Based Inventory: Premium, authenticated audience reach at scale
-- Data Collection: Privacy-compliant first-party data foundation building
-- AI Optimization: Website, schema, and authority signals structured so ChatGPT, Perplexity, and Google AI Overviews can cite and recommend the business
-
-### AI Websites
-- Custom-coded, AI-ready websites engineered for Generative Engine Optimization and AI search visibility
-- Starting at $2,500
-- Package includes up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery
-- Not generic AI template builders: semantic HTML, JSON-LD schema, and entity signals built by a developer
-- Details: https://ammunitionmedia.ai/ai-websites/
+- Identity Resolution, Data Activation, Monitor and Measurement, Addressable Audiences, People-Based Inventory, Data Collection, and AI Optimization
+- Details: https://ammunitionmedia.ai/modern-media/
 
 ## Philosophy
 - Creativity: Bright, thoughtful ads that resonate with ideal audiences
@@ -55,17 +55,17 @@ Ammunition Media is a data-driven digital advertising and media agency led by Jo
 1. Identify: We learn your business, audience, and goals through an in-depth strategy session
 2. Isolate: We design a custom media plan with the right channels, targeting, and budget allocation
 3. Implement: Campaigns go live with precision targeting, real-time bidding, and creative optimization
-4. Improve: Continuous measurement, A/B testing, and refinement to maximize ROAS and scale what works
+4. Improve: Continuous measurement, A/B testing, and refinement
 
 ## Industries We Serve
-- [Retail and E-Commerce](https://ammunitionmedia.ai/industries/retail-ecommerce/): Omnichannel advertising across Retail Media Networks, CTV, and Identity Resolution
-- [Healthcare](https://ammunitionmedia.ai/industries/healthcare/): Compliant, targeted reach across Digital Audio, DOOH, and Programmatic Display
-- [Automotive](https://ammunitionmedia.ai/industries/automotive/): Showroom traffic and brand loyalty across CTV, DOOH, and Identity Resolution
-- [Real Estate](https://ammunitionmedia.ai/industries/real-estate/): High-intent buyer targeting across CTV, Programmatic Display, and DOOH
-- [Financial Services](https://ammunitionmedia.ai/industries/financial-services/): Trust-building and client acquisition across CTV, Digital Audio, and Programmatic Display
-- [Entertainment and Media](https://ammunitionmedia.ai/industries/entertainment-media/): Launch amplification and audience growth across CTV, Digital Audio, and DOOH
-- [Travel and Tourism](https://ammunitionmedia.ai/industries/travel-tourism/): Destination and booking demand across CTV, Digital Audio, and Programmatic Display
-- [Attorneys and Legal Services](https://ammunitionmedia.ai/industries/attorneys-legal/): Trust-building and local client acquisition across CTV, Digital Audio, and Programmatic Display
+- [Retail and E-Commerce](https://ammunitionmedia.ai/industries/retail-ecommerce/)
+- [Healthcare](https://ammunitionmedia.ai/industries/healthcare/)
+- [Automotive](https://ammunitionmedia.ai/industries/automotive/)
+- [Real Estate](https://ammunitionmedia.ai/industries/real-estate/)
+- [Financial Services](https://ammunitionmedia.ai/industries/financial-services/)
+- [Entertainment and Media](https://ammunitionmedia.ai/industries/entertainment-media/)
+- [Travel and Tourism](https://ammunitionmedia.ai/industries/travel-tourism/)
+- [Attorneys and Legal Services](https://ammunitionmedia.ai/industries/attorneys-legal/)
 
 ## Communities Served
 
@@ -106,6 +106,12 @@ Ammunition Media is a data-driven digital advertising and media agency led by Jo
 ## Pages
 - [Home](https://ammunitionmedia.ai/)
 - [Services](https://ammunitionmedia.ai/services/)
+- [Programmatic Streaming](https://ammunitionmedia.ai/services/programmatic-streaming/)
+- [CTV and OTT](https://ammunitionmedia.ai/services/ctv-ott/)
+- [Streaming Audio and Podcasts](https://ammunitionmedia.ai/services/streaming-audio/)
+- [Addressable Display](https://ammunitionmedia.ai/services/addressable-display/)
+- [White-Label Agency Access](https://ammunitionmedia.ai/white-label/)
+- [AI Search Visibility](https://ammunitionmedia.ai/geo-website/)
 - [AI Websites](https://ammunitionmedia.ai/ai-websites/)
 - [Modern Media](https://ammunitionmedia.ai/modern-media/)
 - [Insights](https://ammunitionmedia.ai/insights/)

@@ -7,16 +7,18 @@ export interface Props {
   type?: 'website' | 'article';
   author?: string;
   datePublished?: string;
+  noindex?: boolean;
 }
 
 const {
   title,
-  description = 'Ammunition Media offers data-driven digital marketing and targeted advertising solutions. Modern AdTech for ambitious brands - CTV, Digital Audio, Programmatic, Identity Resolution, DOOH, and Retail Media.',
+  description = 'Ammunition Media is a Bowling Green, Ohio agency serving the Toledo area, Northwest Ohio, and clients nationwide with programmatic streaming advertising, AI search visibility, white-label agency access, and PESO public relations.',
   ogImage = '/images/logo.png',
   canonicalUrl,
   type = 'website',
   author,
   datePublished,
+  noindex = false,
 } = Astro.props;
 
 const siteUrl = 'https://ammunitionmedia.ai';
@@ -28,6 +30,13 @@ const ogImageUrl = ogImage.startsWith('http') ? ogImage : new URL(ogImage, siteU
 const pathSegments = Astro.url.pathname.split('/').filter(Boolean);
 const breadcrumbNames: Record<string, string> = {
   'ai-websites': 'AI Websites',
+  'geo-website': 'AI Search Visibility',
+  'white-label': 'White-Label Access',
+  'programmatic-streaming': 'Programmatic Streaming',
+  'ctv-ott': 'CTV and OTT',
+  'streaming-audio': 'Streaming Audio',
+  'addressable-display': 'Addressable Display',
+  'thank-you': 'Thank You',
   'modern-media': 'Modern Media',
   'retail-ecommerce': 'Retail and E-Commerce',
   'healthcare': 'Healthcare',
@@ -64,6 +73,9 @@ const orgSchema = {
     name: 'John Mark Rankins',
     jobTitle: 'Founder & Lead, Intelligence | Growth',
     worksFor: { '@id': `${siteUrl}/#organization` },
+    sameAs: [
+      'https://www.linkedin.com/in/johnmarkrankins/',
+    ],
   },
   contactPoint: {
     '@type': 'ContactPoint',
@@ -134,9 +146,10 @@ const orgSchema = {
       { '@type': 'Service', name: 'AI Websites', description: 'Custom-coded, AI-ready websites engineered for Generative Engine Optimization and AI search visibility, starting at $2,500', offers: { '@type': 'Offer', price: '2500', priceCurrency: 'USD' } },
     ],
   },
-  sameAs: [
-    'https://www.linkedin.com/in/johnmarkrankins/',
-  ],
+  // Add the Ammunition Media company LinkedIn URL to Organization.sameAs once John provides it.
+  // sameAs: [
+  //   'COMPANY_LINKEDIN_URL',
+  // ],
 };
 
 // BreadcrumbList Schema
@@ -207,7 +220,11 @@ const webSiteSchema = {
     {datePublished && <meta itemprop="datePublished" content={datePublished} />}
 
     <!-- AI Crawler Directives -->
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    {noindex ? (
+      <meta name="robots" content="noindex, follow" />
+    ) : (
+      <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    )}
 
     <!-- Preconnect to Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -230,6 +247,7 @@ const webSiteSchema = {
     <script type="application/ld+json" set:html={JSON.stringify(webPageSchema)} />
     <!-- JSON-LD: Breadcrumbs -->
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+    <slot name="head" />
 
     <!-- Global Styles -->
     <style is:global>

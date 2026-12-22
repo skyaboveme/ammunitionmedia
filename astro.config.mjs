@@ -7,7 +7,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       filter: (page) =>
-        !page.includes('/geo-website') &&
+        !page.includes('/thank-you') &&
         !page.includes('/industries/healthcare-pharma') &&
         !page.includes('/case-studies'),
     }),
