@@ -8,6 +8,8 @@ Email: johnmark@ammunition.media
 Phone: 419-494-8450
 Mailing address: P.O. Box 1271, Bowling Green, Ohio 43402
 LinkedIn: https://www.linkedin.com/in/johnmarkrankins/
+Company LinkedIn: https://www.linkedin.com/company/ammunitionmedia/
+Service areas: https://ammunitionmedia.ai/service-areas/
 
 ## Services
 
@@ -130,6 +132,13 @@ Overview: https://ammunitionmedia.ai/industries/
 
 Ammunition Media is based in Bowling Green, Ohio, and serves businesses across the Toledo area, Northwest Ohio, and Southeast Michigan, as well as clients nationwide.
 
+Service areas hub: https://ammunitionmedia.ai/service-areas/
+Greater Toledo and Suburbs: https://ammunitionmedia.ai/service-areas/greater-toledo/
+Bowling Green, Wood County, and Findlay: https://ammunitionmedia.ai/service-areas/bowling-green-wood-county-findlay/
+West and Rural Northwest Ohio: https://ammunitionmedia.ai/service-areas/west-northwest-ohio/
+Fremont, Fostoria, Tiffin, Carey, and Lima: https://ammunitionmedia.ai/service-areas/fremont-tiffin-fostoria-carey-lima/
+Southeast Michigan: https://ammunitionmedia.ai/service-areas/southeast-michigan/
+
 ### Northwest Ohio
 - Toledo, OH
 - Sylvania, OH
@@ -171,6 +180,7 @@ Ammunition Media is based in Bowling Green, Ohio, and serves businesses across t
 - Phone: 419-494-8450
 - Mail: P.O. Box 1271, Bowling Green, Ohio 43402
 - LinkedIn: https://www.linkedin.com/in/johnmarkrankins/
+- Company LinkedIn: https://www.linkedin.com/company/ammunitionmedia/
 
 What to expect after you reach out:
 - Response within 24 hours
@@ -192,9 +202,16 @@ What to expect after you reach out:
 - Insights: https://ammunitionmedia.ai/insights/
 - About: https://ammunitionmedia.ai/about/
 - Industries: https://ammunitionmedia.ai/industries/
+- Service Areas: https://ammunitionmedia.ai/service-areas/
+- Greater Toledo and Suburbs: https://ammunitionmedia.ai/service-areas/greater-toledo/
+- Bowling Green, Wood County, and Findlay: https://ammunitionmedia.ai/service-areas/bowling-green-wood-county-findlay/
+- West and Rural Northwest Ohio: https://ammunitionmedia.ai/service-areas/west-northwest-ohio/
+- Fremont, Fostoria, Tiffin, Carey, and Lima: https://ammunitionmedia.ai/service-areas/fremont-tiffin-fostoria-carey-lima/
+- Southeast Michigan: https://ammunitionmedia.ai/service-areas/southeast-michigan/
 - Contact: https://ammunitionmedia.ai/contact/
 
 ## Insights
+- https://ammunitionmedia.ai/insights/ai-search-website-audit-guide/
 - https://ammunitionmedia.ai/insights/conversations-replacing-clicks-2027/
 - https://ammunitionmedia.ai/insights/ai-optimization/
 - https://ammunitionmedia.ai/insights/talk-to-your-customers-anytime-anywhere/

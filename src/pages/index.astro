@@ -136,6 +136,21 @@ const philosophyBlocks = [
 
   <PhilosophyCards blocks={philosophyBlocks} />
 
+  <section class="regional-focus section">
+    <div class="container">
+      <div class="regional-focus__content reveal">
+        <h2>Northwest Ohio, Southeast Michigan, <span class="gradient-text">and nationwide</span></h2>
+        <p>
+          Ammunition Media is based in Bowling Green and serves 30 named communities across Northwest Ohio and Southeast Michigan, plus clients nationwide.
+        </p>
+        <div class="regional-focus__links">
+          <a href="/service-areas/">View service areas</a>
+          <a href="/insights/ai-search-website-audit-guide/">Read the AI search audit guide</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Latest Insights -->
   <section class="latest-insights section">
     <div class="container">
@@ -184,6 +199,35 @@ const philosophyBlocks = [
 </BaseLayout>
 
 <style>
+  .regional-focus__content {
+    max-width: 760px;
+  }
+
+  .regional-focus h2 {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .regional-focus p {
+    color: var(--color-text-secondary);
+    font-size: 1.05rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .regional-focus__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .regional-focus__links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-accent-solid);
+    font-weight: 600;
+  }
+
   /* Latest Insights */
   .latest-insights__header {
     display: flex;

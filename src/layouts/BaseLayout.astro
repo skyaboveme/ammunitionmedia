@@ -8,6 +8,7 @@ export interface Props {
   author?: string;
   datePublished?: string;
   noindex?: boolean;
+  omitWebPageSchema?: boolean;
 }
 
 const {
@@ -19,6 +20,7 @@ const {
   author,
   datePublished,
   noindex = false,
+  omitWebPageSchema = false,
 } = Astro.props;
 
 const siteUrl = 'https://ammunitionmedia.ai';
@@ -45,6 +47,13 @@ const breadcrumbNames: Record<string, string> = {
   'entertainment-media': 'Entertainment and Media',
   'travel-tourism': 'Travel and Tourism',
   'attorneys-legal': 'Attorneys and Legal Services',
+  'service-areas': 'Service Areas',
+  'greater-toledo': 'Greater Toledo and Suburbs',
+  'bowling-green-wood-county-findlay': 'Bowling Green, Wood County, and Findlay',
+  'west-northwest-ohio': 'West and Rural Northwest Ohio',
+  'fremont-tiffin-fostoria-carey-lima': 'Fremont, Fostoria, Tiffin, Carey, and Lima',
+  'southeast-michigan': 'Southeast Michigan',
+  'ai-search-website-audit-guide': 'AI Search Website Audit Guide',
 };
 const breadcrumbItems = [
   { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
@@ -146,10 +155,9 @@ const orgSchema = {
       { '@type': 'Service', name: 'AI Websites', description: 'Custom-coded, AI-ready websites engineered for Generative Engine Optimization and AI search visibility, starting at $2,500', offers: { '@type': 'Offer', price: '2500', priceCurrency: 'USD' } },
     ],
   },
-  // Add the Ammunition Media company LinkedIn URL to Organization.sameAs once John provides it.
-  // sameAs: [
-  //   'COMPANY_LINKEDIN_URL',
-  // ],
+  sameAs: [
+    'https://www.linkedin.com/company/ammunitionmedia/',
+  ],
 };
 
 // BreadcrumbList Schema
@@ -257,8 +265,12 @@ const webSiteSchema = {
     <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
     <!-- JSON-LD: WebSite -->
     <script type="application/ld+json" set:html={JSON.stringify(webSiteSchema)} />
-    <!-- JSON-LD: WebPage -->
-    <script type="application/ld+json" set:html={JSON.stringify(webPageSchema)} />
+    {!omitWebPageSchema && (
+      <>
+        <!-- JSON-LD: WebPage -->
+        <script type="application/ld+json" set:html={JSON.stringify(webPageSchema)} />
+      </>
+    )}
     <!-- JSON-LD: Breadcrumbs -->
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
     <slot name="head" />

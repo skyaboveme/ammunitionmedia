@@ -1,0 +1,8 @@
+---
+import ServiceAreaLanding from '../../components/ServiceAreaLanding.astro';
+import { getCluster } from '../../data/serviceAreas';
+
+const cluster = getCluster('fremont-tiffin-fostoria-carey-lima');
+---
+
+<ServiceAreaLanding cluster={cluster} />
