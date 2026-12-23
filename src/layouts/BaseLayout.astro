@@ -58,8 +58,9 @@ const breadcrumbNames: Record<string, string> = {
   'peso-pr-search-ai-visibility': 'How PESO Public Relations Feeds Search and AI Visibility',
   'multicultural-streaming-reach-frequency-measurement': 'Multi-Language and Multicultural Streaming Advertising: Planning Reach, Frequency, and Measurement',
 };
+const homeUrl = `${siteUrl}/`;
 const breadcrumbItems = [
-  { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
+  { '@type': 'ListItem', position: 1, name: 'Home', item: homeUrl },
   ...pathSegments.map((seg, i) => ({
     '@type': 'ListItem',
     position: i + 2,
@@ -67,6 +68,10 @@ const breadcrumbItems = [
     item: `${siteUrl}/${pathSegments.slice(0, i + 1).join('/')}/`,
   })),
 ];
+// Google requires a BreadcrumbList to contain at least two ListItems.
+// The homepage has no parent trail, so omit BreadcrumbList there.
+const hasBreadcrumbTrail = breadcrumbItems.length >= 2;
+const breadcrumbId = `${canonical}#breadcrumb`;
 
 // Organization Schema (comprehensive)
 const orgSchema = {
@@ -164,11 +169,16 @@ const orgSchema = {
 };
 
 // BreadcrumbList Schema
-const breadcrumbSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: breadcrumbItems,
-};
+// @id must match WebPage.breadcrumb so Google can resolve the trail.
+// An unresolved @id is treated as a BreadcrumbList missing itemListElement.
+const breadcrumbSchema = hasBreadcrumbTrail
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      '@id': breadcrumbId,
+      itemListElement: breadcrumbItems,
+    }
+  : null;
 
 // WebPage Schema
 const webPageSchema = {
@@ -183,7 +193,7 @@ const webPageSchema = {
   ...(author && { author: { '@type': 'Person', name: author } }),
   ...(datePublished && { datePublished }),
   publisher: { '@id': `${siteUrl}/#organization` },
-  breadcrumb: { '@id': `${canonical}#breadcrumb` },
+  ...(hasBreadcrumbTrail && { breadcrumb: { '@id': breadcrumbId } }),
 };
 
 // WebSite Schema
@@ -274,8 +284,12 @@ const webSiteSchema = {
         <script type="application/ld+json" set:html={JSON.stringify(webPageSchema)} />
       </>
     )}
-    <!-- JSON-LD: Breadcrumbs -->
-    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+    {breadcrumbSchema && (
+      <>
+        <!-- JSON-LD: Breadcrumbs -->
+        <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+      </>
+    )}
     <slot name="head" />
 
     <!-- GA4 Measurement ID G-WTH70DWBRD via direct gtag.js. Web data stream ID: 16606114584. -->
