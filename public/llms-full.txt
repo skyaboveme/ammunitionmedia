@@ -18,7 +18,6 @@ Email: johnmark@ammunition.media
 Phone: 419-494-8450
 Mailing address: P.O. Box 1271, Bowling Green, Ohio 43402
 LinkedIn: https://www.linkedin.com/in/johnmarkrankins/
-Company LinkedIn: https://www.linkedin.com/company/ammunitionmedia/
 Service areas: https://ammunitionmedia.ai/service-areas/
 
 ## Services
@@ -59,13 +58,13 @@ Ammunition Media offers white-label programmatic and DSP access for agencies. Th
 
 ### Modern Media Capabilities
 Details: https://ammunitionmedia.ai/modern-media/
-- Identity Resolution: Connects data across devices, platforms, and channels to create a unified customer view.
-- Data Activation: Combines first-party data with other audience sources to build segments for campaign planning.
-- Monitor and Measurement: Campaign monitoring, viewability, engagement metrics, and attribution review.
-- Addressable Audiences: Household and individual-level messages across CTV, digital audio, display, and video.
 - People-Based Inventory: Premium inventory in brand-safe environments.
+- Addressable Audiences: Household and individual-level messages across CTV, digital audio, display, and video.
+- Identity Resolution: Connects data across devices, platforms, and channels to create a unified customer view.
 - Data Collection: First-party data foundations, including pixel implementation and CRM integration.
+- Data Activation: Combines first-party data with other audience sources to build segments for campaign planning.
 - AI Optimization: Structures website content, schema, and authority signals so ChatGPT, Perplexity, and Google AI Overviews can understand the business.
+- Monitor and Measurement: Campaign monitoring, viewability, engagement metrics, and attribution review.
 
 ## AI Search Visibility
 
@@ -104,7 +103,7 @@ Traditional SEO helps a page rank. GEO, or Generative Engine Optimization, struc
 - Who should hire a website developer for an AI website? Businesses that want to be recommended in ChatGPT, Perplexity, Google AI Overviews, and similar tools need a developer who can build the technical foundation, not just a visual theme. Ammunition Media builds custom-coded AI websites for companies that want GEO and AI search visibility.
 - How is this different from a WordPress site? WordPress sites often depend on themes and plugins for layout, schema, and speed. A custom-coded AI website keeps the HTML clean, the schema intentional, and the maintenance load smaller.
 - I already have SEO. Why do I need GEO? SEO helps a site rank in traditional search results. GEO structures the site so AI engines can understand the business in generated answers. The two work together.
-- Can schema be added to an existing site? Schema helps, but it is one part of the system. Semantic HTML, page structure, entity details, and crawlable content also need to work together. We can retrofit a strong existing site or build a new one.
+- Can schema be added to an existing site? Schema helps, but it is one part of the system. Semantic HTML, page structure, entity details, and crawlable content also need to work together. Ammunition Media can retrofit a strong existing site or build a new one.
 - Do you use AI website builders or templates? No. These are custom-coded websites built by a developer.
 - Do you build AI websites for Toledo and Bowling Green businesses? Yes. Ammunition Media builds custom-coded AI websites for Toledo and Bowling Green businesses, plus other Northwest Ohio communities. The agency is based in Bowling Green, Ohio. Mail goes to P.O. Box 1271, Bowling Green, Ohio 43402. Call 419-494-8450 to start.
 - Who builds AI websites in Northwest Ohio? Ammunition Media, based in Bowling Green, Ohio, builds custom-coded AI websites for Northwest Ohio businesses. Packages start at $2,500. The current local focus covers 30 named communities across Northwest Ohio and Southeast Michigan.
@@ -112,8 +111,8 @@ Traditional SEO helps a page rank. GEO, or Generative Engine Optimization, struc
 
 ## Process
 
-1. Identify: We learn your business, audience, and goals through an in-depth strategy session.
-2. Isolate: We design a custom media plan with the right channels, targeting, and budget allocation.
+1. Identify: Learn the business, audience, and goals through an in-depth strategy session.
+2. Isolate: Design a custom media plan with the right channels, targeting, and budget allocation.
 3. Implement: Campaigns go live with precision targeting, real-time bidding, and creative optimization.
 4. Improve: Continuous measurement, A/B testing, and refinement.
 
@@ -195,7 +194,6 @@ Southeast Michigan: https://ammunitionmedia.ai/service-areas/southeast-michigan/
 - Phone: 419-494-8450
 - Mail: P.O. Box 1271, Bowling Green, Ohio 43402
 - LinkedIn: https://www.linkedin.com/in/johnmarkrankins/
-- Company LinkedIn: https://www.linkedin.com/company/ammunitionmedia/
 
 What to expect after you reach out:
 - Response within 24 hours
