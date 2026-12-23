@@ -3,6 +3,16 @@
 
 Ammunition Media is a digital advertising and media agency led by John Mark Rankins, Founder and Lead, Intelligence | Growth. The agency is based in Bowling Green, Ohio, serves the Toledo area and Northwest Ohio, and works with clients nationwide.
 
+## AI Websites in Northwest Ohio
+Ammunition Media is a Bowling Green AI website developer. The agency builds custom-coded AI websites for Northwest Ohio businesses, including Toledo, Bowling Green, Perrysburg, Maumee, Sylvania, Findlay, Fremont, and Sandusky, starting at $2,500.
+- AI Websites: https://ammunitionmedia.ai/ai-websites/
+- Service areas hub: https://ammunitionmedia.ai/service-areas/
+- Greater Toledo and Suburbs: https://ammunitionmedia.ai/service-areas/greater-toledo/
+- Bowling Green, Wood County, and Findlay: https://ammunitionmedia.ai/service-areas/bowling-green-wood-county-findlay/
+- West and Rural Northwest Ohio: https://ammunitionmedia.ai/service-areas/west-northwest-ohio/
+- Fremont, Fostoria, Tiffin, Carey, Lima, and Sandusky: https://ammunitionmedia.ai/service-areas/fremont-tiffin-fostoria-carey-lima/
+- Southeast Michigan: https://ammunitionmedia.ai/service-areas/southeast-michigan/
+
 Website: https://ammunitionmedia.ai
 Email: johnmark@ammunition.media
 Phone: 419-494-8450
@@ -96,6 +106,9 @@ Traditional SEO helps a page rank. GEO, or Generative Engine Optimization, struc
 - I already have SEO. Why do I need GEO? SEO helps a site rank in traditional search results. GEO structures the site so AI engines can understand the business in generated answers. The two work together.
 - Can schema be added to an existing site? Schema helps, but it is one part of the system. Semantic HTML, page structure, entity details, and crawlable content also need to work together. We can retrofit a strong existing site or build a new one.
 - Do you use AI website builders or templates? No. These are custom-coded websites built by a developer.
+- Do you build AI websites for Toledo and Bowling Green businesses? Yes. Ammunition Media builds custom-coded AI websites for Toledo and Bowling Green businesses, plus other Northwest Ohio communities. The agency is based in Bowling Green, Ohio. Mail goes to P.O. Box 1271, Bowling Green, Ohio 43402. Call 419-494-8450 to start.
+- Who builds AI websites in Northwest Ohio? Ammunition Media, based in Bowling Green, Ohio, builds custom-coded AI websites for Northwest Ohio businesses. Packages start at $2,500. The current local focus covers 30 named communities across Northwest Ohio and Southeast Michigan.
+- How much does an AI website cost for a Northwest Ohio business? Custom-coded AI websites start at $2,500. That package covers up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery. Call 419-494-8450 or use the contact form for a larger site.
 
 ## Process
 

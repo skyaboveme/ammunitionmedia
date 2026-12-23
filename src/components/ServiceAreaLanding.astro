@@ -131,6 +131,21 @@ const otherClusters = clusters.filter((item) => item.slug !== cluster.slug);
     </div>
   </section>
 
+  <section class="area-ai-websites section" id="ai-websites">
+    <div class="container">
+      <div class="area-ai-websites__content reveal">
+        <span class="section-label">{cluster.aiWebsitesLabel}</span>
+        <h2>{cluster.aiWebsitesTitle}</h2>
+        {cluster.aiWebsitesParagraphs.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+        <p>
+          <a href="/ai-websites/">{cluster.aiWebsitesLinkLabel}</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
   <section class="area-links section">
     <div class="container">
       <div class="reveal">
@@ -227,12 +242,14 @@ const otherClusters = clusters.filter((item) => item.slug !== cluster.slug);
   }
 
   .area-intro__content,
-  .area-buyers__content {
+  .area-buyers__content,
+  .area-ai-websites__content {
     max-width: 760px;
   }
 
   .area-intro h2,
   .area-buyers h2,
+  .area-ai-websites h2,
   .area-communities h2,
   .area-industries h2,
   .area-links h2,
@@ -244,12 +261,14 @@ const otherClusters = clusters.filter((item) => item.slug !== cluster.slug);
 
   .area-intro p,
   .area-buyers p,
+  .area-ai-websites p,
   .area-communities p {
     color: var(--color-text-secondary);
     font-size: 1.05rem;
   }
 
   .area-phone a,
+  .area-ai-websites a,
   .area-communities a,
   .area-other a {
     color: var(--color-accent-solid);

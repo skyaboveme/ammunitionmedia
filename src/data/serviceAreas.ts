@@ -38,6 +38,10 @@ export interface ClusterPage {
   buyerTitle: string;
   buyerAccent: string;
   buyerParagraphs: string[];
+  aiWebsitesLabel: string;
+  aiWebsitesTitle: string;
+  aiWebsitesParagraphs: string[];
+  aiWebsitesLinkLabel: string;
   faqs: ClusterFaq[];
   serviceName: string;
   serviceDescription: string;
@@ -159,8 +163,8 @@ export const clusters: ClusterPage[] = [
     path: '/service-areas/greater-toledo/',
     navLabel: 'Greater Toledo and Suburbs',
     title: 'Greater Toledo and Suburbs',
-    seoTitle: 'Greater Toledo Advertising and AI Search | Ammunition Media',
-    seoDescription: 'Ammunition Media serves Toledo, Sylvania, Maumee, Monclova, Perrysburg, and Berkey with programmatic streaming advertising and AI search visibility.',
+    seoTitle: 'Greater Toledo AI Websites and Advertising | Ammunition Media',
+    seoDescription: 'Ammunition Media serves Toledo, Sylvania, Maumee, Monclova, Perrysburg, and Berkey with custom-coded AI websites, programmatic streaming advertising, and AI search visibility.',
     heroTitle: 'Greater Toledo',
     heroAccent: 'and Suburbs',
     heroSubtitle: 'Toledo, Sylvania, Maumee, Monclova, Perrysburg, and Berkey',
@@ -201,7 +205,18 @@ export const clusters: ClusterPage[] = [
       'That means the media plan and the website have to agree. If ads mention the Toledo area but the site never names Sylvania, Maumee, or Perrysburg, both people and models have less to work with.',
       'We plan campaigns around the towns you can serve, then make those same places easy to quote on the site.',
     ],
+    aiWebsitesLabel: 'AI websites',
+    aiWebsitesTitle: 'AI websites for Toledo area businesses',
+    aiWebsitesParagraphs: [
+      'Toledo, Sylvania, Maumee, Monclova, Perrysburg, and Berkey businesses often need a site that names those towns and states the offer in plain language. Ammunition Media builds custom-coded AI websites for that job, starting at $2,500.',
+      'The agency is based in nearby Bowling Green. A Toledo-area site should still name the suburbs the business actually serves, so people and AI tools can match the company to the right market.',
+    ],
+    aiWebsitesLinkLabel: 'AI website developer for Toledo area businesses',
     faqs: [
+      {
+        question: 'Do you build AI websites for Toledo area businesses?',
+        answer: 'Yes. Ammunition Media builds custom-coded AI websites for businesses in Toledo, Sylvania, Maumee, Monclova, Perrysburg, and Berkey. Packages start at $2,500. Call 419-494-8450 to start.',
+      },
       {
         question: 'Do you only work with businesses located in Toledo?',
         answer: 'No. This cluster covers Toledo plus Sylvania, Maumee, Monclova, Perrysburg, and Berkey. We also work with organizations elsewhere in Northwest Ohio, Southeast Michigan, and nationwide.',
@@ -236,8 +251,8 @@ export const clusters: ClusterPage[] = [
     path: '/service-areas/bowling-green-wood-county-findlay/',
     navLabel: 'Bowling Green, Wood County, and Findlay',
     title: 'Bowling Green, Wood County, and Findlay',
-    seoTitle: 'Bowling Green, Wood County, and Findlay | Ammunition Media',
-    seoDescription: 'Ammunition Media is based in Bowling Green and serves Wood County, Findlay, Perrysburg, and North Baltimore with streaming advertising and AI search visibility.',
+    seoTitle: 'Bowling Green and Findlay AI Websites | Ammunition Media',
+    seoDescription: 'Ammunition Media is based in Bowling Green and serves Wood County, Findlay, Perrysburg, and North Baltimore with custom-coded AI websites, streaming advertising, and AI search visibility.',
     heroTitle: 'Bowling Green, Wood County,',
     heroAccent: 'and Findlay',
     heroSubtitle: 'Bowling Green, Perrysburg, North Baltimore, and Findlay',
@@ -278,7 +293,18 @@ export const clusters: ClusterPage[] = [
       'A useful site names the communities, explains the offer, and makes the next step obvious. Streaming ads can introduce the brand. The website has to finish the explanation.',
       'If AI tools are asked for a provider in Findlay or Bowling Green, they need crawlable pages that state those places in ordinary language.',
     ],
+    aiWebsitesLabel: 'AI websites',
+    aiWebsitesTitle: 'AI websites for Bowling Green and Findlay businesses',
+    aiWebsitesParagraphs: [
+      'Ammunition Media is based in Bowling Green and builds custom-coded AI websites for Bowling Green, Perrysburg, North Baltimore, and Findlay businesses. Packages start at $2,500.',
+      'Mail goes to P.O. Box 1271, Bowling Green, Ohio 43402. The mailing address is not a walk-in storefront. Call 419-494-8450 to talk through a site for Wood County or Findlay.',
+    ],
+    aiWebsitesLinkLabel: 'AI website developer for Bowling Green and Findlay businesses',
     faqs: [
+      {
+        question: 'Who builds AI websites in Bowling Green?',
+        answer: 'Ammunition Media, based in Bowling Green, Ohio, builds custom-coded AI websites for Bowling Green, Perrysburg, North Baltimore, and Findlay businesses. Packages start at $2,500. Mail: P.O. Box 1271, Bowling Green, Ohio 43402.',
+      },
       {
         question: 'Is Ammunition Media a Bowling Green agency?',
         answer: 'Yes. The agency is based in Bowling Green, Ohio, with mailing address P.O. Box 1271, Bowling Green, Ohio 43402. We serve Wood County, Findlay, the Toledo area, and clients nationwide.',
@@ -309,8 +335,8 @@ export const clusters: ClusterPage[] = [
     path: '/service-areas/west-northwest-ohio/',
     navLabel: 'West and Rural Northwest Ohio',
     title: 'West and Rural Northwest Ohio',
-    seoTitle: 'West and Rural Northwest Ohio Advertising | Ammunition Media',
-    seoDescription: 'Ammunition Media serves Defiance, Napoleon, Wauseon, Delta, Swanton, Archbold, Stryker, and Ottawa with streaming advertising and AI search visibility.',
+    seoTitle: 'West Northwest Ohio AI Websites | Ammunition Media',
+    seoDescription: 'Ammunition Media serves Defiance, Napoleon, Wauseon, Delta, Swanton, Archbold, Stryker, and Ottawa with custom-coded AI websites, streaming advertising, and AI search visibility.',
     heroTitle: 'West and Rural',
     heroAccent: 'Northwest Ohio',
     heroSubtitle: 'Defiance, Napoleon, Wauseon, Delta, Swanton, Archbold, Stryker, and Ottawa',
@@ -351,7 +377,18 @@ export const clusters: ClusterPage[] = [
       'Streaming and audio can still work in smaller markets when the geography is honest. The creative should not pretend the company is a Toledo storefront if the work happens in Fulton or Williams County.',
       'We keep the copy specific: town names, county names, and a phone number that rings.',
     ],
+    aiWebsitesLabel: 'AI websites',
+    aiWebsitesTitle: 'AI websites for west Northwest Ohio businesses',
+    aiWebsitesParagraphs: [
+      'Defiance, Napoleon, Wauseon, Delta, Swanton, Archbold, Stryker, and Ottawa businesses need pages that name the town, not only Northwest Ohio. Ammunition Media builds custom-coded AI websites for those communities, starting at $2,500.',
+      'The agency is based in Bowling Green and serves this western cluster as part of the current 30-community local focus. Call 419-494-8450 to talk through a site that matches the towns you cover.',
+    ],
+    aiWebsitesLinkLabel: 'AI website developer for west Northwest Ohio businesses',
     faqs: [
+      {
+        question: 'Do you build AI websites for Defiance and Napoleon businesses?',
+        answer: 'Yes. Ammunition Media builds custom-coded AI websites for Defiance, Napoleon, Wauseon, Delta, Swanton, Archbold, Stryker, and Ottawa businesses. Packages start at $2,500. Call 419-494-8450.',
+      },
       {
         question: 'Do you serve Stryker, Ohio?',
         answer: 'Yes. Stryker is in Williams County and is part of this west Northwest Ohio cluster. The spelling is Stryker.',
@@ -386,19 +423,20 @@ export const clusters: ClusterPage[] = [
     path: '/service-areas/fremont-tiffin-fostoria-carey-lima/',
     navLabel: 'Fremont, Fostoria, Tiffin, Carey, and Lima',
     title: 'Fremont, Fostoria, Tiffin, Carey, and Lima Corridor',
-    seoTitle: 'Fremont, Tiffin, Fostoria, Carey, and Lima | Ammunition Media',
-    seoDescription: 'Ammunition Media serves Fremont, Fostoria, Tiffin, Carey, and Lima with programmatic streaming advertising and AI search visibility.',
+    seoTitle: 'Fremont and Sandusky AI Websites | Ammunition Media',
+    seoDescription: 'Ammunition Media serves Fremont, Sandusky, Fostoria, Tiffin, Carey, and Lima with custom-coded AI websites, programmatic streaming advertising, and AI search visibility.',
     heroTitle: 'Fremont to Lima',
     heroAccent: 'Corridor',
-    heroSubtitle: 'Fremont, Fostoria, Tiffin, Carey, and Lima',
-    heroDescription: 'Eastern and southern Northwest Ohio coverage for organizations that sit outside the Toledo suburb story.',
+    heroSubtitle: 'Fremont, Sandusky, Fostoria, Tiffin, Carey, and Lima',
+    heroDescription: 'Eastern and southern Northwest Ohio coverage for organizations that sit outside the Toledo suburb story, including Sandusky.',
     introLabel: 'Sandusky, Seneca, Wyandot, and Allen counties',
     introTitle: 'A corridor of county seats',
     introAccent: 'and a larger Lima market',
     introParagraphs: [
       'Fremont, Tiffin, Fostoria, Carey, and Lima are often skipped when a plan only talks about Toledo and Bowling Green. They should not be. Fremont is the Sandusky County seat. Tiffin anchors Seneca County. Carey is a smaller Wyandot County community. Lima is the Allen County market with a wider retail and healthcare draw.',
+      'Sandusky, Ohio, sits on Lake Erie in Erie County, next to this Fremont corridor. Businesses that serve Sandusky should name Sandusky on the website, even when the rest of the plan is grouped with Fremont and nearby towns.',
       'Fostoria spans Seneca, Hancock, and Wood counties. A Fostoria business may draw customers from more than one county, so the website and media geography should say that plainly.',
-      'This cluster is for organizations that need to be found in these communities, whether they are local firms or regional companies covering the corridor.',
+      'This cluster is for organizations that need to be found in these communities, including Sandusky, whether they are local firms or regional companies covering the corridor.',
     ],
     communities: ['Fremont', 'Fostoria', 'Tiffin', 'Carey', 'Lima'],
     industryTitle: 'Industries that',
@@ -428,7 +466,18 @@ export const clusters: ClusterPage[] = [
       'Fostoria buyers may live in one county and work in another. If a business serves Fostoria, the site should not imply a single-county limit unless that limit is real.',
       'We plan media and website language around the actual draw of the business, then keep the corridor facts consistent across pages.',
     ],
+    aiWebsitesLabel: 'AI websites',
+    aiWebsitesTitle: 'AI websites for Fremont, Sandusky, and Lima businesses',
+    aiWebsitesParagraphs: [
+      'Fremont, Sandusky, Fostoria, Tiffin, Carey, and Lima businesses need pages that name those communities. Ammunition Media builds custom-coded AI websites for this corridor, starting at $2,500.',
+      'Sandusky is covered on this Fremont corridor page. There is no separate thin town page. The agency is based in Bowling Green. Call 419-494-8450 to talk through a site for Fremont, Sandusky, or Lima.',
+    ],
+    aiWebsitesLinkLabel: 'AI website developer for Fremont and Sandusky area businesses',
     faqs: [
+      {
+        question: 'Do you build AI websites for Fremont and Sandusky businesses?',
+        answer: 'Yes. Ammunition Media builds custom-coded AI websites for Fremont, Sandusky, Fostoria, Tiffin, Carey, and Lima businesses. Sandusky is covered on this corridor page. Packages start at $2,500. Call 419-494-8450.',
+      },
       {
         question: 'Why group Lima with Fremont and Tiffin?',
         answer: 'They form an eastern and southern Northwest Ohio corridor that is distinct from Greater Toledo and from the western rural counties. Each town still keeps its own county facts on the hub page.',
@@ -463,8 +512,8 @@ export const clusters: ClusterPage[] = [
     path: '/service-areas/southeast-michigan/',
     navLabel: 'Southeast Michigan',
     title: 'Southeast Michigan',
-    seoTitle: 'Southeast Michigan Advertising and AI Search | Ammunition Media',
-    seoDescription: 'Ammunition Media serves Temperance, Lambertville, Erie, Bedford Township, Blissfield, Adrian, Tecumseh, and Ottawa Lake with streaming advertising and AI search visibility.',
+    seoTitle: 'Southeast Michigan AI Websites and Advertising | Ammunition Media',
+    seoDescription: 'Ammunition Media serves Temperance, Lambertville, Erie, Bedford Township, Blissfield, Adrian, Tecumseh, and Ottawa Lake with custom-coded AI websites, streaming advertising, and AI search visibility.',
     heroTitle: 'Southeast',
     heroAccent: 'Michigan',
     heroSubtitle: 'Monroe County and Lenawee County communities',
@@ -505,7 +554,18 @@ export const clusters: ClusterPage[] = [
       'Streaming ads can be planned across the state line when the offer truly covers both sides. The landing page still has to name the Michigan communities.',
       'We keep Michigan spellings and township names exact, including Bedford Township and Ottawa Lake.',
     ],
+    aiWebsitesLabel: 'AI websites',
+    aiWebsitesTitle: 'AI websites for Southeast Michigan businesses',
+    aiWebsitesParagraphs: [
+      'Temperance, Lambertville, Erie, Bedford Township, Blissfield, Adrian, Tecumseh, and Ottawa Lake businesses need pages that name the Michigan community. Ammunition Media builds custom-coded AI websites for those towns, starting at $2,500.',
+      'The agency is based in Bowling Green, Ohio, and serves these eight Southeast Michigan communities as part of the current 30-community local focus. Call 419-494-8450 to talk through a Michigan site.',
+    ],
+    aiWebsitesLinkLabel: 'AI website developer for Southeast Michigan businesses',
     faqs: [
+      {
+        question: 'Do you build AI websites for Southeast Michigan businesses?',
+        answer: 'Yes. Ammunition Media builds custom-coded AI websites for Temperance, Lambertville, Erie, Bedford Township, Blissfield, Adrian, Tecumseh, and Ottawa Lake. The agency is based in Bowling Green, Ohio. Packages start at $2,500.',
+      },
       {
         question: 'Do you serve Bedford Township, Michigan?',
         answer: 'Yes. Bedford Township is in Monroe County and is one of the eight Southeast Michigan communities on this page. We use the full name Bedford Township.',
