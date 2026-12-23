@@ -1,0 +1,363 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+const title = 'AI Is Not New: How Algorithms, APIs, and AI Agents Have Powered Everyday Tools Since 1997';
+const description = 'AI agents, algorithms, APIs, and machine learning have powered everyday tools since 1997. What changed recently is that conversational AI moved to the front door of search, comparison, and buying.';
+const pageUrl = 'https://ammunitionmedia.ai/insights/ai-agents-algorithms-apis-timeline/';
+const datePublished = '2026-12-23';
+
+const faqs = [
+  {
+    question: 'Is AI new, or has it been in everyday tools for decades?',
+    answer: 'AI is not new. Consumer speech-to-text software was in wide use by 1997. Google Search used PageRank in 1998, and Amazon used collaborative filtering recommendations in 1998. Conversational AI became widely visible later, especially after ChatGPT launched on November 30, 2022.',
+  },
+  {
+    question: 'What is the difference between algorithms, APIs, and AI agents in everyday tools?',
+    answer: 'Algorithms rank, filter, and recommend. APIs let software request those capabilities from another system. AI agents take a spoken or typed request and help complete a task, such as finding a local business, sending a message, or drafting a document. Many products use all three.',
+  },
+  {
+    question: 'What changed when ChatGPT, Microsoft 365 Copilot, and Gemini launched?',
+    answer: 'The underlying work of ranking, recommending, and routing was already common. What changed is the interface. ChatGPT made large language models available through a simple chat. Microsoft 365 Copilot put generative AI inside Word, Excel, and other work apps. Gemini brought a large multimodal model into Google products, starting with Bard.',
+  },
+  {
+    question: 'What should a business do now that customers ask AI tools to compare providers?',
+    answer: 'Publish a website that states the business name, offer, service area, and contact path in plain language that people and AI systems can quote. Keep those facts consistent. Ammunition Media covers that website foundation on the AI Websites page and the related AI Optimization work on the Modern Media page.',
+  },
+];
+
+const sources = [
+  {
+    name: 'National Science Foundation, "On the Origins of Google"',
+    url: 'https://www.nsf.gov/impacts/google',
+  },
+  {
+    name: 'Amazon Science, "The history of Amazon\'s recommendation algorithm"',
+    url: 'https://www.amazon.science/the-history-of-amazons-recommendation-algorithm',
+  },
+  {
+    name: 'IEEE Internet Computing, Linden, Smith, and York (2003), "Amazon.com recommendations: item-to-item collaborative filtering"',
+    url: 'https://ieeexplore.ieee.org/document/1167344',
+  },
+  {
+    name: 'Netflix Research, "Recommendations"',
+    url: 'https://research.netflix.com/research-area/recommendations/',
+  },
+  {
+    name: 'Spotify Newsroom, "Adding That Extra \'You\' to Your Discovery"',
+    url: 'https://newsroom.spotify.com/2021-10-13/adding-that-extra-you-to-your-discovery-oskar-stal-spotify-vice-president-of-personalization-explains-how-it-works/',
+  },
+  {
+    name: 'Apple Newsroom, "Apple Launches iPhone 4S, iOS 5 & iCloud" (October 4, 2011)',
+    url: 'https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/',
+  },
+  {
+    name: 'Apple Newsroom, "The future is here: iPhone X" (September 12, 2017)',
+    url: 'https://www.apple.com/newsroom/2017/09/the-future-is-here-iphone-x/',
+  },
+  {
+    name: 'OpenAI, "Introducing ChatGPT" (November 30, 2022)',
+    url: 'https://openai.com/index/chatgpt/',
+  },
+  {
+    name: 'Official Microsoft Blog, "Introducing Microsoft 365 Copilot" (March 16, 2023)',
+    url: 'https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/',
+  },
+  {
+    name: 'Google Blog, "Introducing Gemini: our largest and most capable AI model" (December 6, 2023)',
+    url: 'https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/',
+  },
+];
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  '@id': 'https://ammunitionmedia.ai/insights/ai-agents-algorithms-apis-timeline/#article',
+  headline: title,
+  description,
+  datePublished,
+  dateModified: datePublished,
+  inLanguage: 'en-US',
+  mainEntityOfPage: pageUrl,
+  author: {
+    '@type': 'Person',
+    '@id': 'https://ammunitionmedia.ai/#founder',
+    name: 'John Mark Rankins',
+    jobTitle: 'Founder & Lead, Intelligence | Growth',
+  },
+  publisher: {
+    '@type': 'Organization',
+    '@id': 'https://ammunitionmedia.ai/#organization',
+    name: 'Ammunition Media',
+    url: 'https://ammunitionmedia.ai',
+  },
+  citation: sources.map((source) => source.url),
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+  })),
+};
+---
+
+<BaseLayout
+  title={`${title} - Ammunition Media`}
+  description={description}
+  type="article"
+  author="John Mark Rankins"
+  datePublished={datePublished}
+  omitWebPageSchema={true}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </Fragment>
+  <Header slot="header" currentPath="/insights/" />
+
+  <article class="guide">
+    <header class="guide__header reveal">
+      <a href="/insights/" class="guide__back">Back to Insights</a>
+      <p class="guide__meta">
+        <time datetime={datePublished}>December 23, 2026</time>
+        <span>
+          <a href="https://ammunitionmedia.ai/#founder">John Mark Rankins, Founder & Lead, Intelligence | Growth</a>
+        </span>
+      </p>
+      <h1>{title}</h1>
+      <p class="guide__dek">
+        AI agents, algorithms, APIs, and machine learning have been common in everyday tools for nearly three decades. What changed recently is not that AI suddenly appeared. Conversational AI and AI agents moved from behind-the-scenes ranking and routing into the front door of how customers search, compare, and pick businesses.
+      </p>
+    </header>
+
+    <div class="guide__content">
+      <h2>Direct answer: AI has powered everyday tools since 1997</h2>
+      <p>
+        AI is not a 2022 invention. By 1997, consumer speech-to-text software was already in wide use on personal computers. In 1998, Google Search began ranking pages with PageRank, and Amazon began recommending products with collaborative filtering. Over the next two decades, machine learning filtered spam, predicted movie ratings, translated languages, ranked social feeds, recognized faces, and estimated arrival times.
+      </p>
+      <p>
+        Those systems usually worked in the background. A person typed a query, opened an inbox, or pressed play, and an algorithm decided what to show next. APIs later let other software call those same ranking, speech, vision, and recommendation capabilities. AI agents, including voice assistants and later chat tools, made the request conversational. The recent shift is visibility. Customers now ask ChatGPT, Copilot, Gemini, and similar tools to compare options and name a business before they click a traditional search result.
+      </p>
+
+      <h2>How algorithms, APIs, and AI agents fit together</h2>
+      <p>
+        An algorithm is a set of rules or a trained model that ranks, filters, classifies, or predicts. PageRank ranked webpages. Collaborative filtering recommended products. Spam filters classified mail. Recommendation models predicted what a listener or viewer might choose next.
+      </p>
+      <p>
+        An API is a doorway that lets one piece of software request a capability from another. Search, maps, translation, speech, and later large language models became more useful as other products could call them. A website, an app, or a workplace tool can use an API without rebuilding the underlying model.
+      </p>
+      <p>
+        An AI agent is a system that takes a spoken or typed request and helps complete a task. Siri, Alexa, and Google Assistant brought that pattern to phones and speakers. ChatGPT, Microsoft 365 Copilot, and Gemini brought it to chat and productivity software. The agent still depends on algorithms and, often, on APIs. What changed is that the customer now talks to the system directly.
+      </p>
+
+      <h2>1990s to 2000s: Early automation and discovery</h2>
+      <p>
+        In this first era, AI showed up as ranking, filtering, dictation, translation, and recommendations. People used the products. The models stayed mostly out of sight. That is why many buyers still think AI arrived with chatbots. The earlier tools already used machine learning to decide what a person would see next.
+      </p>
+      <ol class="guide__timeline">
+        <li>
+          <strong>Dragon NaturallySpeaking (1997).</strong> The first widely used consumer speech-to-text dictation software for personal computers.
+        </li>
+        <li>
+          <strong>Email spam filters (late 1990s).</strong> Services such as Yahoo! Mail and Gmail adopted machine learning, including Bayesian filtering, to detect and block junk mail.
+        </li>
+        <li>
+          <strong>Google Search (1998).</strong> Google began using algorithmic ranking with PageRank. The National Science Foundation describes how Larry Page and Sergey Brin developed PageRank so a page ranked highly when many other highly ranked pages linked to it. Google later added natural language processing to interpret search intent and correct typos. Source: <a href="https://www.nsf.gov/impacts/google">NSF, On the Origins of Google</a>.
+        </li>
+        <li>
+          <strong>Amazon recommendations (1998).</strong> Amazon introduced collaborative filtering to suggest products from browsing and purchase history. Amazon Science explains collaborative filtering as predicting one customer's preferences from other customers' behavior, and later describes the shift to item-to-item collaborative filtering. Source: <a href="https://www.amazon.science/the-history-of-amazons-recommendation-algorithm">Amazon Science, The history of Amazon's recommendation algorithm</a>. The 2003 IEEE paper by Greg Linden, Brent Smith, and Jeremy York documents that item-to-item method. Source: <a href="https://ieeexplore.ieee.org/document/1167344">IEEE Internet Computing, 2003</a>.
+        </li>
+        <li>
+          <strong>Netflix recommendations (2000).</strong> Netflix launched its Cinematch algorithm to predict which movies and shows a member would rate highly. Netflix Research still describes recommendation and search algorithms as central to personalized suggestions. Source: <a href="https://research.netflix.com/research-area/recommendations/">Netflix Research, Recommendations</a>.
+        </li>
+        <li>
+          <strong>Google Translate (2006).</strong> Google Translate launched with statistical machine translation and later moved to neural networks to translate text and speech across many languages.
+        </li>
+        <li>
+          <strong>Spotify (2008).</strong> Spotify built music discovery around machine learning that analyzes listening habits and audio tracks. Spotify later described Discover Weekly as a Monday playlist based on past listening history, and described personalization as machine learning that turns listening signals into song recommendations. Source: <a href="https://newsroom.spotify.com/2021-10-13/adding-that-extra-you-to-your-discovery-oskar-stal-spotify-vice-president-of-personalization-explains-how-it-works/">Spotify Newsroom, Adding That Extra You to Your Discovery</a>.
+        </li>
+      </ol>
+
+      <h2>2010s: Smart assistants, feeds, and vision</h2>
+      <p>
+        In the 2010s, the same ranking and recognition work moved closer to the person using the product. Voice assistants accepted spoken commands. Social feeds ranked posts. Photo apps grouped faces and objects. Phone cameras and depth sensors used neural networks on the device. APIs and on-device models made those features feel ordinary. Customers still rarely called the experience "talking to an AI agent," even when they asked Siri for directions or let Face ID unlock a phone.
+      </p>
+      <ol class="guide__timeline" start="8">
+        <li>
+          <strong>Siri (2011).</strong> Apple introduced Siri with iPhone 4S on October 4, 2011. Apple described Siri as an intelligent assistant that helps people get things done by asking, including calls, messages, reminders, local business search, and directions. Source: <a href="https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/">Apple Newsroom, Apple Launches iPhone 4S, iOS 5 and iCloud</a>.
+        </li>
+        <li>
+          <strong>Google Maps and Waze traffic routing (2013).</strong> These tools combined real-time crowd data with predictive models to estimate arrival times and reroute around traffic.
+        </li>
+        <li>
+          <strong>Grammarly (2013 and 2015).</strong> Grammarly evolved from basic grammar checking into an AI writing assistant that detects tone, clarity, and style.
+        </li>
+        <li>
+          <strong>Amazon Alexa (2014).</strong> Amazon popularized smart home voice assistants with the launch of the Amazon Echo.
+        </li>
+        <li>
+          <strong>Facebook and Instagram algorithmic feeds (2014 to 2016).</strong> Chronological timelines gave way to ranking systems designed to predict which posts would keep people engaged.
+        </li>
+        <li>
+          <strong>Google Photos (2015).</strong> Google Photos introduced consumer computer vision that groups faces, pets, objects, and locations without manual tags.
+        </li>
+        <li>
+          <strong>Google Assistant (2016).</strong> Google launched a more conversational, context-aware voice assistant across Android phones and Google Home speakers.
+        </li>
+        <li>
+          <strong>TikTok For You page (2016 and 2017).</strong> TikTok set a new standard for recommendation AI by rapidly learning preferences from watch time and micro-interactions.
+        </li>
+        <li>
+          <strong>Apple Face ID (2017).</strong> On September 12, 2017, Apple announced Face ID for iPhone X. Apple said the TrueDepth camera system maps a face and pushes the infrared image and dot pattern through neural networks, with processing done on the device. Source: <a href="https://www.apple.com/newsroom/2017/09/the-future-is-here-iphone-x/">Apple Newsroom, The future is here: iPhone X</a>.
+        </li>
+      </ol>
+
+      <h2>2020s: Generative AI and modern copilots</h2>
+      <p>
+        In the 2020s, generative models moved from research demos into coding tools, image tools, chat windows, and office software. The important business change is the interface. A customer can now ask a system to explain a category, compare providers, and suggest who to call. That request used to start as a keyword search or a click through a ranked list. It now often starts as a conversation.
+      </p>
+      <ol class="guide__timeline" start="17">
+        <li>
+          <strong>GitHub Copilot (2021).</strong> GitHub Copilot became the first mainstream generative AI coding assistant, suggesting lines and functions of code in real time. Microsoft later cited GitHub Copilot when it introduced Microsoft 365 Copilot. Source: <a href="https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/">Official Microsoft Blog, Introducing Microsoft 365 Copilot</a>.
+        </li>
+        <li>
+          <strong>Midjourney and DALL-E 2 (2022).</strong> These tools popularized text-to-image generation, so a person could create artwork and graphics from a short prompt.
+        </li>
+        <li>
+          <strong>ChatGPT (November 30, 2022).</strong> OpenAI introduced ChatGPT as a model that interacts in a conversational way, making large language models accessible through a simple chat interface. Source: <a href="https://openai.com/index/chatgpt/">OpenAI, Introducing ChatGPT</a>.
+        </li>
+        <li>
+          <strong>Google Gemini and Microsoft Copilot (2023).</strong> On March 16, 2023, Microsoft introduced Microsoft 365 Copilot, combining large language models with Microsoft Graph data inside Word, Excel, PowerPoint, Outlook, Teams, and related apps. Source: <a href="https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/">Official Microsoft Blog, Introducing Microsoft 365 Copilot</a>. On December 6, 2023, Google introduced Gemini as its largest and most capable AI model, rolling Gemini Pro into Bard and describing later availability in products such as Search. Source: <a href="https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/">Google Blog, Introducing Gemini</a>.
+        </li>
+      </ol>
+
+      <h2>What changed: from background ranking to the front door</h2>
+      <p>
+        Across these three eras, the technical job stayed familiar. Rank the useful result. Filter the junk. Recommend the next product, song, or show. Route the driver. Recognize the face. Translate the sentence. The customer still had to start the task in a search box, an inbox, a feed, or a store.
+      </p>
+      <p>
+        Conversational AI changed the starting point. A buyer can now ask an assistant which company serves a town, what a service includes, and how to make contact. If the assistant cannot read a clear public record, it may omit the business or guess. That is why website copy, headings, schema, and consistent facts matter more now than they did when AI only sorted results behind the scenes.
+      </p>
+
+      <h2>What This Means for Businesses Today</h2>
+      <p>
+        Treat AI as infrastructure that customers already use, not as a novelty that arrived with chatbots. Search ranking, recommendations, spam filtering, maps, voice assistants, photo grouping, and phone unlocking all trained people to accept machine judgment in daily life. The new step is that those judgments now arrive as spoken or written answers about local providers.
+      </p>
+      <p>
+        A business website has to state the offer, the geography, and the contact path in language a person and a model can quote. Ammunition Media builds <a href="/ai-websites/">custom-coded AI websites for Northwest Ohio businesses</a> so those facts are readable. The same public record supports AI Optimization work described on the <a href="/modern-media/">Modern Media</a> page, where website structure, schema, and authority signals help ChatGPT, Perplexity, and Google AI Overviews understand a business.
+      </p>
+      <p>
+        Practical next steps are straightforward. Name the business the same way everywhere. Write service pages that answer real buyer questions. Keep phone, email, and location facts consistent. Publish only claims that can be sourced. Then review whether an AI tool can extract those facts without guessing.
+      </p>
+
+      <h2>Questions and answers</h2>
+      {faqs.map((faq) => (
+        <section class="guide__qa">
+          <h3>{faq.question}</h3>
+          <p>{faq.answer}</p>
+        </section>
+      ))}
+
+      <h2>Sources</h2>
+      <ol class="guide__sources">
+        {sources.map((source) => (
+          <li>
+            <a href={source.url}>{source.name}</a>
+          </li>
+        ))}
+      </ol>
+
+      <h2>Where to go next</h2>
+      <p>
+        Review the <a href="/ai-websites/">AI Websites</a> package if the site needs a clearer foundation for AI search. Review <a href="/modern-media/">Modern Media</a> for AI Optimization alongside other media capabilities. To talk through a site, call <a href="tel:+14194948450">419-494-8450</a> or use the <a href="/contact/">contact form</a>.
+      </p>
+    </div>
+  </article>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<style>
+  .guide {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: var(--space-xl) clamp(1.25rem, 4vw, 3rem) var(--space-3xl);
+  }
+
+  .guide__back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-accent-solid);
+    font-weight: 600;
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__meta a {
+    color: var(--color-text-muted);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .guide h1 {
+    font-size: clamp(2rem, 5vw, 3.1rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__dek,
+  .guide__content p,
+  .guide__content li {
+    color: var(--color-text-secondary);
+    font-size: 1.05rem;
+  }
+
+  .guide__content h2 {
+    font-size: clamp(1.45rem, 3vw, 1.9rem);
+    margin: var(--space-xl) 0 var(--space-md);
+    color: var(--color-navy);
+  }
+
+  .guide__content h3 {
+    font-size: 1.15rem;
+    margin: var(--space-md) 0 0.5rem;
+  }
+
+  .guide__content ol {
+    list-style: decimal;
+    padding-left: 1.4rem;
+    margin: var(--space-md) 0;
+  }
+
+  .guide__content li {
+    margin-bottom: 0.75rem;
+    line-height: 1.7;
+  }
+
+  .guide__content a {
+    color: var(--color-accent-solid);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .guide__qa {
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__sources li {
+    margin-bottom: 0.55rem;
+  }
+</style>
