@@ -203,7 +203,7 @@ export const clusters: ClusterPage[] = [
     buyerParagraphs: [
       'Toledo-area buyers often compare several nearby options. They may hear a streaming ad at night, then ask an AI assistant which provider covers their suburb the next morning.',
       'That means the media plan and the website have to agree. If ads mention the Toledo area but the site never names Sylvania, Maumee, or Perrysburg, both people and models have less to work with.',
-      'We plan campaigns around the towns you can serve, then make those same places easy to quote on the site.',
+      'Campaigns are planned around the towns you can serve, then those same places are made easy to quote on the site.',
     ],
     aiWebsitesLabel: 'AI websites',
     aiWebsitesTitle: 'AI websites for Toledo area businesses',
@@ -219,11 +219,11 @@ export const clusters: ClusterPage[] = [
       },
       {
         question: 'Do you only work with businesses located in Toledo?',
-        answer: 'No. This cluster covers Toledo plus Sylvania, Maumee, Monclova, Perrysburg, and Berkey. We also work with organizations elsewhere in Northwest Ohio, Southeast Michigan, and nationwide.',
+        answer: 'No. This cluster covers Toledo plus Sylvania, Maumee, Monclova, Perrysburg, and Berkey. Ammunition Media also works with organizations elsewhere in Northwest Ohio, Southeast Michigan, and nationwide.',
       },
       {
         question: 'Why is Perrysburg listed with Greater Toledo if it is in Wood County?',
-        answer: 'Perrysburg is in Wood County and is also part of the daily Toledo metro pattern. We include it here for buyer geography and on the Bowling Green and Wood County page for county context.',
+        answer: 'Perrysburg is in Wood County and is also part of the daily Toledo metro pattern. It is included here for buyer geography and on the Bowling Green and Wood County page for county context.',
       },
       {
         question: 'Can streaming ads target specific Toledo suburbs?',
@@ -307,15 +307,15 @@ export const clusters: ClusterPage[] = [
       },
       {
         question: 'Is Ammunition Media a Bowling Green agency?',
-        answer: 'Yes. The agency is based in Bowling Green, Ohio, with mailing address P.O. Box 1271, Bowling Green, Ohio 43402. We serve Wood County, Findlay, the Toledo area, and clients nationwide.',
+        answer: 'Yes. The agency is based in Bowling Green, Ohio, with mailing address P.O. Box 1271, Bowling Green, Ohio 43402. Ammunition Media serves Wood County, Findlay, the Toledo area, and clients nationwide.',
       },
       {
         question: 'Do you treat Findlay as part of Wood County?',
-        answer: 'No. Findlay is in Hancock County. We group it with this page because many Wood County and Findlay organizations share regional media and search patterns, while keeping the county facts accurate.',
+        answer: 'No. Findlay is in Hancock County. It is grouped with this page because many Wood County and Findlay organizations share regional media and search patterns, while keeping the county facts accurate.',
       },
       {
         question: 'Can a small North Baltimore business use the same services as a Findlay firm?',
-        answer: 'The channels can be similar. The geography, offer, and budget should match the towns you actually serve. We do not recommend a metro-wide plan if the business only covers one community.',
+        answer: 'The channels can be similar. The geography, offer, and budget should match the towns you actually serve. A metro-wide plan is not recommended if the business only covers one community.',
       },
       {
         question: 'Do you offer AI website work as well as advertising?',
@@ -375,7 +375,7 @@ export const clusters: ClusterPage[] = [
     buyerParagraphs: [
       'A buyer in Defiance or Ottawa may start with a town name, a county name, or a plain question such as who serves this area. If the website never uses those names, the business is harder to match.',
       'Streaming and audio can still work in smaller markets when the geography is honest. The creative should not pretend the company is a Toledo storefront if the work happens in Fulton or Williams County.',
-      'We keep the copy specific: town names, county names, and a phone number that rings.',
+      'The copy stays specific: town names, county names, and a phone number that rings.',
     ],
     aiWebsitesLabel: 'AI websites',
     aiWebsitesTitle: 'AI websites for west Northwest Ohio businesses',
@@ -395,7 +395,7 @@ export const clusters: ClusterPage[] = [
       },
       {
         question: 'Is Swanton treated as Lucas County or Fulton County?',
-        answer: 'Swanton is primarily in Fulton County and also spans into Lucas County. We list it with the Fulton County communities and note the Lucas overlap.',
+        answer: 'Swanton is primarily in Fulton County and also spans into Lucas County. It is listed with the Fulton County communities and the Lucas overlap is noted.',
       },
       {
         question: 'Can a business that only serves two of these towns still work with you?',
@@ -403,7 +403,7 @@ export const clusters: ClusterPage[] = [
       },
       {
         question: 'Are these pages doorway pages for each town?',
-        answer: 'No. We publish one hub and five regional cluster pages. We do not create a thin page for every community name.',
+        answer: 'No. Ammunition Media publishes one hub and five regional cluster pages. A thin page is not created for every community name.',
       },
       {
         question: 'How can a rural business improve AI search visibility?',
@@ -464,7 +464,7 @@ export const clusters: ClusterPage[] = [
     buyerParagraphs: [
       'A Lima household and a Carey household are not the same media problem. Lima has a larger local market. Carey buyers may travel for some services and stay local for others.',
       'Fostoria buyers may live in one county and work in another. If a business serves Fostoria, the site should not imply a single-county limit unless that limit is real.',
-      'We plan media and website language around the actual draw of the business, then keep the corridor facts consistent across pages.',
+      'Media and website language are planned around the actual draw of the business, then the corridor facts stay consistent across pages.',
     ],
     aiWebsitesLabel: 'AI websites',
     aiWebsitesTitle: 'AI websites for Fremont, Sandusky, and Lima businesses',
@@ -484,7 +484,7 @@ export const clusters: ClusterPage[] = [
       },
       {
         question: 'How do you handle Fostoria spanning three counties?',
-        answer: 'We list Fostoria under Seneca County on the hub and note that the city spans Seneca, Hancock, and Wood counties. Campaign geography should follow the customers you serve.',
+        answer: 'Fostoria is listed under Seneca County on the hub, and the city spans Seneca, Hancock, and Wood counties. Campaign geography should follow the customers you serve.',
       },
       {
         question: 'Can Lima campaigns stay inside Allen County?',
@@ -552,7 +552,7 @@ export const clusters: ClusterPage[] = [
     buyerParagraphs: [
       'A person in Bedford Township may ask for a provider near Temperance or Lambertville. A person in Adrian may never use the word Toledo. Both searches are local, and they are not interchangeable.',
       'Streaming ads can be planned across the state line when the offer truly covers both sides. The landing page still has to name the Michigan communities.',
-      'We keep Michigan spellings and township names exact, including Bedford Township and Ottawa Lake.',
+      'Michigan spellings and township names stay exact, including Bedford Township and Ottawa Lake.',
     ],
     aiWebsitesLabel: 'AI websites',
     aiWebsitesTitle: 'AI websites for Southeast Michigan businesses',
@@ -568,7 +568,7 @@ export const clusters: ClusterPage[] = [
       },
       {
         question: 'Do you serve Bedford Township, Michigan?',
-        answer: 'Yes. Bedford Township is in Monroe County and is one of the eight Southeast Michigan communities on this page. We use the full name Bedford Township.',
+        answer: 'Yes. Bedford Township is in Monroe County and is one of the eight Southeast Michigan communities on this page. The full name Bedford Township is used.',
       },
       {
         question: 'Are Temperance and Lambertville treated as Ohio towns?',

@@ -28,7 +28,6 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 - Email: johnmark@ammunition.media
 - Phone: 419-494-8450
 - LinkedIn: https://www.linkedin.com/in/johnmarkrankins/
-- Company LinkedIn: https://www.linkedin.com/company/ammunitionmedia/
 - Website: https://ammunitionmedia.ai
 - Contact page: https://ammunitionmedia.ai/contact/
 
@@ -62,7 +61,7 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 - Influencer Marketing and Sponsorships: Campaign strategy, content co-creation
 
 ### Modern Media Capabilities
-- Identity Resolution, Data Activation, Monitor and Measurement, Addressable Audiences, People-Based Inventory, Data Collection, and AI Optimization
+- People-Based Inventory, Addressable Audiences, Identity Resolution, Data Collection, Data Activation, AI Optimization, and Monitor and Measurement
 - Details: https://ammunitionmedia.ai/modern-media/
 
 ## Philosophy
@@ -70,13 +69,13 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 - Strategy: Data-driven evaluation of consumer touchpoints and marketing channels
 - Safety: Contextual relevance ensuring brand-safe, appropriate ad environments
 
-## Our Process
-1. Identify: We learn your business, audience, and goals through an in-depth strategy session
-2. Isolate: We design a custom media plan with the right channels, targeting, and budget allocation
+## Process
+1. Identify: Learn the business, audience, and goals through an in-depth strategy session
+2. Isolate: Design a custom media plan with the right channels, targeting, and budget allocation
 3. Implement: Campaigns go live with precision targeting, real-time bidding, and creative optimization
 4. Improve: Continuous measurement, A/B testing, and refinement
 
-## Industries We Serve
+## Industries Served
 - [Retail and E-Commerce](https://ammunitionmedia.ai/industries/retail-ecommerce/)
 - [Healthcare](https://ammunitionmedia.ai/industries/healthcare/)
 - [Automotive](https://ammunitionmedia.ai/industries/automotive/)
