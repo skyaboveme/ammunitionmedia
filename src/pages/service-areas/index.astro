@@ -32,6 +32,10 @@ const faqs = [
     question: 'How should a local business use this hub?',
     answer: 'Find your county, open the matching regional cluster, then review services, AI websites, or the AI search visibility audit. Keep town names consistent on your own site as well.',
   },
+  {
+    question: 'Who builds AI websites for Northwest Ohio businesses?',
+    answer: 'Ammunition Media, based in Bowling Green, Ohio, builds custom-coded AI websites for Northwest Ohio businesses. Packages start at $2,500. The current local focus covers 30 named communities. Call 419-494-8450.',
+  },
 ];
 
 const faqSchema = {
@@ -71,8 +75,8 @@ const orgAreaSchema = {
 ---
 
 <BaseLayout
-  title="Service Areas: Northwest Ohio and Southeast Michigan | Ammunition Media"
-  description="Ammunition Media serves 30 communities across Northwest Ohio and Southeast Michigan, plus clients nationwide. See the county list, regional clusters, and how to start."
+  title="Northwest Ohio Service Areas and AI Websites | Ammunition Media"
+  description="Ammunition Media serves 30 communities across Northwest Ohio and Southeast Michigan, plus clients nationwide. See the county list, regional clusters, AI websites, and how to start."
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(orgAreaSchema)} />
@@ -104,6 +108,20 @@ const orgAreaSchema = {
       </p>
       <p>
         Mail: P.O. Box 1271, Bowling Green, Ohio 43402. Phone: <a href="tel:+14194948450">419-494-8450</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="hub-ai-websites section" id="ai-websites">
+    <div class="container hub-narrow reveal">
+      <span class="section-label">AI websites</span>
+      <h2>AI websites for Northwest Ohio businesses</h2>
+      <p>
+        Ammunition Media builds custom-coded AI websites for businesses across this hub, including Toledo, Bowling Green, Perrysburg, Maumee, Sylvania, Findlay, Fremont, and Sandusky. Packages start at $2,500.
+      </p>
+      <p>
+        Open the matching regional page for local context, then review the
+        <a href="/ai-websites/">AI website developer for Northwest Ohio businesses</a>.
       </p>
     </div>
   </section>
@@ -157,7 +175,7 @@ const orgAreaSchema = {
       </div>
       <div class="hub-links__grid">
         <a href="/ai-websites/" class="glass-card hub-card">
-          <h3>AI Websites</h3>
+          <h3>AI website developer for Northwest Ohio businesses</h3>
           <p>Custom-coded websites starting at $2,500.</p>
         </a>
         <a href="/geo-website/" class="glass-card hub-card">
@@ -220,6 +238,7 @@ const orgAreaSchema = {
   }
 
   .hub-intro h2,
+  .hub-ai-websites h2,
   .hub-clusters h2,
   .hub-counties h2,
   .hub-links h2,
@@ -229,12 +248,14 @@ const orgAreaSchema = {
   }
 
   .hub-intro p,
+  .hub-ai-websites p,
   .hub-lead {
     color: var(--color-text-secondary);
     font-size: 1.05rem;
   }
 
-  .hub-intro a {
+  .hub-intro a,
+  .hub-ai-websites a {
     color: var(--color-accent-solid);
     font-weight: 600;
   }

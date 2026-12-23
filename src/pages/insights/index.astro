@@ -20,6 +20,10 @@ const sortedPosts = allPosts.sort((a, b) => b.data.date.getTime() - a.data.date.
       <div class="insights-page__header reveal">
         <h1>Industry <span class="gradient-text">Insights</span></h1>
         <p class="insights-page__subtitle">Expert analysis on advertising trends, technology, and strategy.</p>
+        <p class="insights-page__local">
+          Northwest Ohio businesses that need a site AI tools can cite can review the
+          <a href="/ai-websites/">AI website developer for Northwest Ohio businesses</a>.
+        </p>
       </div>
 
       <div class="insights-guides">
@@ -76,6 +80,18 @@ const sortedPosts = allPosts.sort((a, b) => b.data.date.getTime() - a.data.date.
     font-size: 1.05rem;
     color: var(--color-text-secondary);
     max-width: 500px;
+  }
+
+  .insights-page__local {
+    margin-top: var(--space-md);
+    font-size: 1.05rem;
+    color: var(--color-text-secondary);
+    max-width: 640px;
+  }
+
+  .insights-page__local a {
+    color: var(--color-accent-solid);
+    font-weight: 600;
   }
 
   .insights-guides {

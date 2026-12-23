@@ -105,6 +105,18 @@ const faqs = [
     question: 'Do you use AI website builders or templates?',
     answer: 'No. These are custom-coded websites built by a developer. Templates and generic AI builders rarely produce the clean markup, schema, and entity structure that AI search systems need in order to cite a business accurately.',
   },
+  {
+    question: 'Do you build AI websites for Toledo and Bowling Green businesses?',
+    answer: 'Yes. Ammunition Media builds custom-coded AI websites for Toledo and Bowling Green businesses, plus other Northwest Ohio communities. The agency is based in Bowling Green, Ohio. Mail goes to P.O. Box 1271, Bowling Green, Ohio 43402. Call 419-494-8450 to start.',
+  },
+  {
+    question: 'Who builds AI websites in Northwest Ohio?',
+    answer: 'Ammunition Media, based in Bowling Green, Ohio, builds custom-coded AI websites for Northwest Ohio businesses. Packages start at $2,500. The current local focus covers 30 named communities across Northwest Ohio and Southeast Michigan.',
+  },
+  {
+    question: 'How much does an AI website cost for a Northwest Ohio business?',
+    answer: 'Custom-coded AI websites start at $2,500. That package covers up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery. Call 419-494-8450 or use the contact form for a larger site.',
+  },
 ];
 
 const faqSchema = {
@@ -117,18 +129,47 @@ const faqSchema = {
   })),
 };
 
+const ohioCitiesServed = [
+  'Toledo',
+  'Sylvania',
+  'Maumee',
+  'Monclova',
+  'Perrysburg',
+  'Bowling Green',
+  'Findlay',
+  'Fremont',
+  'Defiance',
+  'Napoleon',
+  'Wauseon',
+  'Delta',
+  'Swanton',
+  'North Baltimore',
+  'Fostoria',
+  'Tiffin',
+  'Carey',
+  'Berkey',
+  'Archbold',
+  'Stryker',
+  'Ottawa',
+  'Lima',
+];
+
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'AI Websites',
-  alternateName: ['AI-Enabled GEO Websites', 'GEO Website'],
-  description: 'Custom-coded, AI-ready websites engineered for Generative Engine Optimization. Built so ChatGPT, Perplexity, and Google AI Overviews can understand and cite the business. Not a generic AI template builder.',
-  provider: {
-    '@type': 'Organization',
-    name: 'Ammunition Media',
-    url: 'https://ammunitionmedia.ai',
-  },
-  areaServed: { '@type': 'Country', name: 'United States' },
+  alternateName: ['AI-Enabled GEO Websites', 'GEO Website', 'AI Website Developer', 'AI Website Design'],
+  description: 'Custom-coded, AI-ready websites engineered for Generative Engine Optimization. Built for Northwest Ohio businesses so ChatGPT, Perplexity, and Google AI Overviews can understand and cite the business. Not a generic AI template builder.',
+  provider: { '@id': 'https://ammunitionmedia.ai/#organization' },
+  areaServed: [
+    { '@type': 'AdministrativeArea', name: 'Northwest Ohio', addressRegion: 'OH', addressCountry: 'US' },
+    ...ohioCitiesServed.map((name) => ({
+      '@type': 'City',
+      name,
+      addressRegion: 'OH',
+      addressCountry: 'US',
+    })),
+  ],
   offers: {
     '@type': 'Offer',
     price: '2500',
@@ -136,15 +177,15 @@ const serviceSchema = {
     priceValidUntil: '2027-12-31',
     availability: 'https://schema.org/InStock',
   },
-  serviceType: 'AI Website Development and Generative Engine Optimization',
+  serviceType: ['AI Website Developer', 'AI Website Design', 'AI Website Development', 'Generative Engine Optimization'],
   category: 'Web Design and AI Search Optimization',
   url: 'https://ammunitionmedia.ai/ai-websites/',
 };
 ---
 
 <BaseLayout
-  title="AI Websites - Custom-Coded Sites for AI Search | Ammunition Media"
-  description="Hire a website developer for custom-coded AI websites engineered for GEO and AI search visibility. Built for ChatGPT, Perplexity, and Google AI Overviews, starting at $2,500."
+  title="AI Website Developer in Northwest Ohio | Ammunition Media"
+  description="Custom-coded AI websites for Bowling Green and Toledo businesses in Northwest Ohio. Developer-built sites for AI search, starting at $2,500."
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
@@ -155,8 +196,8 @@ const serviceSchema = {
   <Hero
     title="AI"
     titleAccent="Websites"
-    subtitle="Custom-Coded for AI Search Visibility"
-    description="We build custom-coded, AI-ready websites engineered for Generative Engine Optimization, so AI engines can read, trust, and cite your business."
+    subtitle="Northwest Ohio, including Toledo and Bowling Green"
+    description="Ammunition Media is a Bowling Green AI website developer building custom-coded sites for Northwest Ohio businesses, so AI engines can read, trust, and cite the company."
     backgroundImage="/images/hero-geo-website.webp"
     ctaText="Ask about an AI website"
     ctaHref="/contact/"
@@ -170,6 +211,26 @@ const serviceSchema = {
         <p>People now ask ChatGPT, Perplexity, Google AI Overviews, and other AI engines who to hire, where to go, and which business to trust. Those systems recommend brands they can parse.</p>
         <p>Ammunition Media builds <strong>custom-coded AI websites</strong> for that job. Each site uses clean semantic HTML, structured JSON-LD schema, and clear entity signals. These are developer-built sites engineered for GEO and AI search visibility, not generic AI template builders.</p>
         <p>Traditional SEO helps a page rank. GEO helps an AI engine cite the business as a source. The site is designed for both.</p>
+        <p>Ammunition Media builds these sites from Bowling Green for businesses in Northwest Ohio, including Toledo and Bowling Green. See the <a href="/service-areas/">Northwest Ohio service areas</a> for the communities in the current local focus.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="geo-local section" id="northwest-ohio">
+    <div class="container">
+      <div class="geo-local__content reveal">
+        <span class="section-label">Local coverage</span>
+        <h2>AI websites for Northwest Ohio businesses</h2>
+        <p>Local businesses in Northwest Ohio need a website that names the towns they serve and states the offer in plain language. Ammunition Media builds custom-coded AI websites for that job, starting at $2,500.</p>
+        <p>Coverage includes Toledo, Bowling Green, Perrysburg, Maumee, Sylvania, Findlay, Fremont, and Sandusky. Open the matching regional page for local context, or start at the <a href="/service-areas/">service areas hub</a>.</p>
+        <ul class="geo-local__links">
+          <li><a href="/service-areas/greater-toledo/">AI websites for Toledo, Sylvania, Maumee, and Perrysburg businesses</a></li>
+          <li><a href="/service-areas/bowling-green-wood-county-findlay/">AI websites for Bowling Green and Findlay businesses</a></li>
+          <li><a href="/service-areas/fremont-tiffin-fostoria-carey-lima/">AI websites for Fremont and Sandusky area businesses</a></li>
+          <li><a href="/service-areas/west-northwest-ohio/">AI websites for west Northwest Ohio businesses</a></li>
+          <li><a href="/service-areas/">All Northwest Ohio and Southeast Michigan service areas</a></li>
+        </ul>
+        <p>The agency is based in Bowling Green. Mail: P.O. Box 1271, Bowling Green, Ohio 43402. Phone: <a href="tel:+14194948450">419-494-8450</a>.</p>
       </div>
     </div>
   </section>
@@ -355,6 +416,41 @@ const serviceSchema = {
 
   .geo-intro__content p:last-child {
     margin-bottom: 0;
+  }
+
+  .geo-intro__content a,
+  .geo-local a {
+    color: var(--color-accent-solid);
+    font-weight: 600;
+  }
+
+  .geo-local__content {
+    max-width: 820px;
+  }
+
+  .geo-local h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .geo-local p {
+    font-size: 1.05rem;
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+    margin-bottom: var(--space-md);
+  }
+
+  .geo-local__links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    margin: 0 0 var(--space-md);
+  }
+
+  .geo-local__links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
   }
 
   .compare-table__header {
