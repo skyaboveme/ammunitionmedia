@@ -145,6 +145,7 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 - [Contact](https://ammunitionmedia.ai/contact/)
 
 ## Insights
+- [Conversion Lift Measurement for Programmatic and Streaming Ads](https://ammunitionmedia.ai/insights/conversion-lift-measurement-programmatic-streaming/): How conversion lift and incrementality measurement show what programmatic, CTV, and streaming ads add for Northwest Ohio and national campaigns.
 - [AI Is Not New: How Algorithms, APIs, and AI Agents Have Powered Everyday Tools Since 1997](https://ammunitionmedia.ai/insights/ai-agents-algorithms-apis-timeline/): AI agents, algorithms, APIs, and machine learning have powered everyday tools since 1997. Conversational AI later moved to the front door of search, comparison, and buying.
 - [How to Audit Whether Your Business Website Is Ready for AI Search](https://ammunitionmedia.ai/insights/ai-search-website-audit-guide/)
 - [How PESO Public Relations Feeds Search and AI Visibility](https://ammunitionmedia.ai/insights/peso-pr-search-ai-visibility/): How Paid, Earned, Shared, and Owned media work as one system so search engines and AI assistants can find consistent, verifiable facts.

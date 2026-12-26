@@ -1,0 +1,358 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+const title = 'Conversion Lift Measurement for Programmatic and Streaming Ads';
+const description = 'Learn how conversion lift and incrementality measurement show what programmatic, CTV, and streaming ads add for Northwest Ohio and national campaigns.';
+const pageUrl = 'https://ammunitionmedia.ai/insights/conversion-lift-measurement-programmatic-streaming/';
+const datePublished = '2026-12-26';
+
+const faqs = [
+  {
+    question: 'What is conversion lift in digital advertising?',
+    answer: 'Conversion lift is the increase in conversions caused by advertising, beyond what would have happened without it. It is measured by comparing an exposed group that could see the ads with a matched, unexposed holdout group that could not.',
+  },
+  {
+    question: 'How is conversion lift different from attribution?',
+    answer: 'Attribution assigns credit for conversions to the ads or touchpoints a person encountered. Lift measurement estimates cause by comparing people or markets that were exposed with those that were not. Attribution is useful for ongoing optimization, while lift helps judge whether the spend created new results.',
+  },
+  {
+    question: 'How large should the holdout group be?',
+    answer: 'It depends on the study design, audience size, and conversion volume. The Trade Desk says holdout groups can range from 5% to 50% and typically recommends around 20% to balance measurement needs with campaign delivery.',
+  },
+  {
+    question: 'Can a local business in Toledo or Bowling Green run a lift study?',
+    answer: 'It depends on audience size, conversion volume, budget, and flight length. A feasibility check before launch can show whether a study is likely to detect lift. Smaller advertisers may need a longer flight, a more frequent conversion event, or a combined set of markets to get a readable result.',
+  },
+  {
+    question: 'What does an inconclusive lift result mean?',
+    answer: 'An inconclusive result does not prove the ads had no effect. IAB Australia advises that an inconclusive result is not proof of zero impact, and that the size and uncertainty of the effect should be judged against the business\'s economic threshold.',
+  },
+];
+
+const sources = [
+  {
+    name: 'The Trade Desk, "Conversion Lift Guide: What it is, how it works, and how to learn from your results," November 17, 2026',
+    url: 'https://www.thetradedesk.com/resources/best-practices-for-better-conversion-lift',
+  },
+  {
+    name: 'Measured, "How to Measure TV and CTV Incrementality: Methodologies Compared," Terence Einhorn, published December 22, 2026',
+    url: 'https://www.measured.com/faq/how-to-measure-tv-ctv-incrementality/',
+  },
+  {
+    name: 'IAB Australia Advertising Effectiveness Council, "Measuring True Advertising Impact: A Guide to Incrementality Experiments," November 26, 2026',
+    url: 'https://www.iabaustralia.com.au/resource/a-guide-to-incrementality-experiments/',
+  },
+  {
+    name: 'IAB Australia, "Measuring True Advertising Impact: A Guide to Incrementality Experiments" (PDF)',
+    url: 'https://www.iabaustralia.com.au/wp-content/uploads/2026/11/IAB-Australia-Measuring-True-Advertising-Impact-2026.pdf',
+  },
+  {
+    name: 'illumin, "Why incrementality in programmatic advertising will define the future," Lindsey Lu, May 6, 2026',
+    url: 'https://illumin.com/insights/incrementality-in-programmatic-advertising/',
+  },
+  {
+    name: 'illumin, "When performance reporting isn\'t proof: why marketing measurement must change," Lindsey Lu, March 2, 2026',
+    url: 'https://illumin.com/insights/blog/marketing-measurement/',
+  },
+  {
+    name: 'DoorDash, "DoorDash Ads Launches Sales Lift Measurement, Driving Up to 30% Incrementality Lift in Campaigns on Average for Brands," March 24, 2026',
+    url: 'https://about.doordash.com/en-us/news/doordash-ads-launches-sales-lift-measurement',
+  },
+];
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  '@id': 'https://ammunitionmedia.ai/insights/conversion-lift-measurement-programmatic-streaming/#article',
+  headline: title,
+  description,
+  datePublished,
+  dateModified: datePublished,
+  inLanguage: 'en-US',
+  mainEntityOfPage: pageUrl,
+  author: {
+    '@type': 'Person',
+    '@id': 'https://ammunitionmedia.ai/#founder',
+    name: 'John Mark Rankins',
+    jobTitle: 'Founder & Lead, Intelligence | Growth',
+  },
+  publisher: {
+    '@type': 'Organization',
+    '@id': 'https://ammunitionmedia.ai/#organization',
+    name: 'Ammunition Media',
+    url: 'https://ammunitionmedia.ai',
+  },
+  citation: sources.map((source) => source.url),
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+  })),
+};
+---
+
+<BaseLayout
+  title={`${title} - Ammunition Media`}
+  description={description}
+  type="article"
+  author="John Mark Rankins"
+  datePublished={datePublished}
+  omitWebPageSchema={true}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </Fragment>
+  <Header slot="header" currentPath="/insights/" />
+
+  <article class="guide">
+    <header class="guide__header reveal">
+      <a href="/insights/" class="guide__back">Back to Insights</a>
+      <p class="guide__meta">
+        <time datetime={datePublished}>December 26, 2026</time>
+        <span>
+          <a href="https://ammunitionmedia.ai/#founder">John Mark Rankins, Founder & Lead, Intelligence | Growth</a>
+        </span>
+      </p>
+      <h1>{title}</h1>
+      <p class="guide__dek">
+        Conversion lift measures the conversions that happened because people saw your ads, beyond the conversions that would have happened anyway. It compares an exposed group that was eligible to see the campaign with a matched, unexposed holdout group that was not. The difference in conversion rates between the two groups is the lift. For streaming TV, streaming audio, and programmatic display, where most people never click an ad, that comparison answers a question clicks and last-touch attribution cannot: did the advertising cause new business, or did it simply reach people who were already on their way to buy?
+      </p>
+    </header>
+
+    <div class="guide__content">
+      <h2>Why clicks and last-touch attribution miss the real impact</h2>
+      <p>
+        Digital attribution was built around a click. Someone sees an ad, clicks it, and converts, often on the same device. Streaming TV and audio break that chain. A viewer sees a spot on the living room television and later searches the brand on a phone or visits a store. There is no click to follow.
+      </p>
+      <p>
+        In a December 22, 2026 guide, measurement firm <a href="https://www.measured.com/faq/how-to-measure-tv-ctv-incrementality/">Measured explains</a> that when a platform cannot observe a click path, it falls back on view-through attribution: if a device in the household saw the ad and any device in the household converted within the attribution window, the platform takes credit. Measured notes that view-through windows of 7 to 30 days mean CTV platforms routinely claim conversions that were going to happen anyway, and that summing the conversions reported by separate walled gardens routinely produces a number larger than the advertiser's actual business.
+      </p>
+      <p>
+        Last-touch attribution has a related blind spot. It gives the credit to the final step, often a branded search or a direct visit, and can make the streaming, audio, and display activity that created the demand look unnecessary.
+      </p>
+      <p>
+        <a href="https://www.thetradedesk.com/resources/best-practices-for-better-conversion-lift">The Trade Desk's Conversion Lift guide</a>, published November 17, 2026, draws the line clearly: "on its own, attribution only represents a correlation between exposure to an ad and a conversion; it doesn't measure causation or incremental lift." The guide frames the question most marketers want answered: "Did my ads cause new customer behavior, or would the people who saw my ads have converted anyway?"
+      </p>
+      <p>
+        Attribution still has a job. The Trade Desk describes it as a helpful place to begin, because it shows where an audience spends its media time and how people interact with a brand while a campaign is still running. The practical approach is to use attribution for day-to-day optimization and lift measurement to judge whether the spend caused results.
+      </p>
+
+      <h2>How lift measurement works: exposed group vs. unexposed holdout group</h2>
+      <p>
+        Think of a lift study like a taste test with two matched groups of households. Both groups come from the same target audience and look alike before the campaign starts. One group is served the ads. The other group, the holdout, is not. After the campaign, you compare what each group did: registrations, purchases, store visits, calls, or quote requests. If the exposed group converts at a meaningfully higher rate, the difference is the lift the advertising produced. If both groups convert at about the same rate, the ads did not create measurable lift.
+      </p>
+      <p>
+        <a href="https://illumin.com/insights/blog/marketing-measurement/">illumin describes the same logic</a> in its March 2, 2026 post on marketing measurement: a small portion of the audience does not see the ads (the holdout group), the rest does (the exposed group), and marketers compare what both groups do. If the exposed group performs better, the ads make a difference. If both groups perform the same, the ads did not create lift.
+      </p>
+      <p>
+        The Trade Desk guide explains how this works inside a programmatic platform. The platform creates randomized exposed and unexposed groups from the target audience and uses its cross-device graph so the devices of one person or household land in the same group. It bids only on the exposed group. The holdout is made up of similar users the platform would have bid on but did not. Conversions are then tracked in both groups and compared.
+      </p>
+      <p>
+        There is also a market-level version. Instead of holding out individual households, a geo holdout pauses the campaign in a selected set of markets while other markets keep running as usual. Measured describes a design in which a model built from historical transaction data predicts what conversions in the paused markets would have been, and the gap between predicted and observed conversions is the incremental impact. Measured notes that geo tests read results from transaction data, so they do not depend on user-level tracking, cookies, or cooperation from the ad platform.
+      </p>
+
+      <h2>Best practices for a conversion lift study you can trust</h2>
+      <p>
+        The sources reviewed for this article agree on a few habits that separate a useful readout from a noisy one.
+      </p>
+      <p>
+        <strong>Start with one business question and one conversion event.</strong> The Trade Desk guide says the first step of every study is to define the business question and the conversion event to be measured. IAB Australia's Advertising Effectiveness Council makes the same point in <a href="https://www.iabaustralia.com.au/resource/a-guide-to-incrementality-experiments/">Measuring True Advertising Impact: A Guide to Incrementality Experiments</a>, released November 26, 2026: start with the decision, then design the test. Define the hypothesis, the outcome, and the decision the result will inform.
+      </p>
+      <p>
+        <strong>Collect baseline data before launch.</strong> The Trade Desk recommends setting up tracking tags at least two weeks, and ideally a full month, before the experiment begins. That baseline helps confirm the exposed and holdout groups had similar conversion behavior before any ad exposure.
+      </p>
+      <p>
+        <strong>Check feasibility first.</strong> The Trade Desk describes a feasibility check as an important, though not required, way to assess whether a campaign is a good fit and whether the study is likely to detect lift. IAB Australia recommends calculating the minimum detectable effect and required statistical power before launch.
+      </p>
+      <p>
+        <strong>Size the holdout deliberately.</strong> According to The Trade Desk, holdout groups can range from 5% to 50%, and it typically recommends around 20% to balance measurement needs with campaign delivery. A larger holdout can make a result easier to read, but it also means more of the audience does not see the ads.
+      </p>
+      <p>
+        <strong>Keep households together across devices.</strong> The Trade Desk advises enabling the appropriate cross-device settings across all audiences in the experiment, so devices tied to the same person or household are assigned to the same group. illumin makes a similar point: clean audience separation and accurate tracking matter, and fragmented identity makes results noisy.
+      </p>
+      <p>
+        <strong>Keep the holdout clean.</strong> The Trade Desk cautions that a mass-reach campaign outside its platform, such as linear TV, could expose the holdout group to the advertiser's other media, which makes results harder to interpret. It also notes that Conversion Lift requires media where ads can be withheld from individual users, so programmatic guaranteed campaigns and digital out-of-home are not supported, while display, video, CTV, audio, and native are.
+      </p>
+      <p>
+        <strong>Give the study enough time.</strong> Measured reports that geo holdout tests typically run four to eight weeks, long enough to cover the lag between exposure and conversion, which it says is longer for TV than for search or social. IAB Australia advises measuring over a period that reflects the consideration window, decided upfront, including whether a post-campaign period is needed.
+      </p>
+      <p>
+        <strong>Read the result in business terms.</strong> IAB Australia warns that a significant result is not necessarily commercially valuable, and an inconclusive one is not proof of zero impact. Judge the size and uncertainty of the effect against the business's economic threshold, and remember that results apply to the conditions tested.
+      </p>
+      <p>
+        <strong>Build a learning agenda.</strong> The Trade Desk recommends planning the hypotheses you want to test over time. An overall study can establish the total impact of an advertiser's media. Later side-by-side studies can compare creative variations, audience strategies, channel combinations, frequency caps, or retargeting recency windows. The Trade Desk recommends comparing a maximum of four variations in one side-by-side study to get statistically significant results without hurting scale.
+      </p>
+      <p>
+        <strong>Use lift as the anchor, not the only measure.</strong> IAB Australia describes experiments as the causal anchor of a broader measurement approach: marketing mix modeling supports strategic allocation, attribution supports optimization, and experiments validate and calibrate both. Measured recommends a similar combination, using periodic geo experiments as causal ground truth and a calibrated media mix model to extend that read across weeks when no test is running.
+      </p>
+
+      <h2>What 2026 lift data shows about streaming and programmatic</h2>
+      <p>
+        Lift data published in 2026 shows both why this measurement matters and why platform numbers deserve a second look.
+      </p>
+      <ul>
+        <li>
+          <strong>CTV results vary widely by advertiser.</strong> Measured's December 22, 2026 guide cites its Q1 2026 analysis of 148 video advertisers: CTV delivered the highest median incremental ROAS among video channels at $1.38, ahead of YouTube at $1.26 and linear TV at $0.75, but the middle 50% of advertisers ranged from $0.50 to $3.07. Measured attributes that spread to the difference between brands that measure and structure CTV deliberately and brands that take platform reporting at face value.
+        </li>
+        <li>
+          <strong>Platform-reported conversions can overstate lift.</strong> In one four-week streaming TV geo holdout described by Measured, the test adjustment factor was approximately 52%, meaning only about half of the conversions the streaming platform reported were actually incremental. Measured notes that streaming TV was still genuinely working in that example, with a $2.46 incremental ROAS at 90% statistical significance. This is one advertiser's test, not a benchmark for every campaign.
+        </li>
+        <li>
+          <strong>Incrementality is now widely used, but rarely combined with other methods.</strong> IAB Australia's guide cites the IAB US State of Data Report 2026: 76% of US buy-side decision makers use incrementality experiments, 73% use attribution analysis, and 67% use market mix models, yet only 39% use all three together.
+        </li>
+        <li>
+          <strong>Programmatic is shifting from efficiency to proof.</strong> In a May 6, 2026 post, <a href="https://illumin.com/insights/incrementality-in-programmatic-advertising/">illumin argues</a> that familiar metrics such as VCR, CTR, CPA, and ROAS leave one question unanswered: did the advertising actually cause the outcome? illumin notes that channels like connected TV, video, and audio have historically been harder to justify without direct conversion signals, and that measuring lift against a control group helps show whether awareness-driving tactics influence behavior.
+        </li>
+        <li>
+          <strong>Lift measurement is expanding across ad platforms.</strong> On March 24, 2026, <a href="https://about.doordash.com/en-us/news/doordash-ads-launches-sales-lift-measurement">DoorDash announced</a> a Sales Lift Measurement solution that compares a brand's sales among ad-exposed customers with a non-ad-exposed holdout group, describing the goal as moving beyond traditional attribution metrics.
+        </li>
+      </ul>
+
+      <h2>Planning lift measurement for regional and national campaigns</h2>
+      <p>
+        Digital media buyers in Northwest Ohio, including Toledo and Bowling Green, and in Southeast Michigan often work with smaller audiences and budgets than national brands. The same principles apply, but the planning choices matter more when the audience is finite.
+      </p>
+      <p>
+        <strong>Budget and audience size.</strong> A lift study needs enough conversions in both groups to tell a real difference from chance. Before committing budget to a study, ask the measurement provider for a feasibility estimate based on the audience size, expected conversion volume, and planned spend. If a single local market cannot support a readable study, consider measuring a larger conversion event, combining markets, or running the campaign longer rather than reading too much into a thin result.
+      </p>
+      <p>
+        <strong>Flight length.</strong> Plan the flight around the buying cycle of the product or service, not just the media calendar. A considered purchase, such as a vehicle, a home service, or a B2B contract, may need a longer window and possibly a post-campaign period, as IAB Australia advises.
+      </p>
+      <p>
+        <strong>Frequency.</strong> Frequency affects both results and cost. Side-by-side lift studies can compare frequency caps, which The Trade Desk lists as one of the variables such studies can test. Set household frequency guardrails before launch so the exposed group is not over-served. Our guide to <a href="/insights/multicultural-streaming-reach-frequency-measurement/">multi-language and multicultural streaming reach, frequency, and measurement</a> covers how to set those guardrails across screens.
+      </p>
+      <p>
+        <strong>Conversion events.</strong> Choose an event the business actually values and can track reliably: a completed contact form, a qualified phone call, an appointment request, a purchase, or a store visit where supported offline data is available. The Trade Desk lists online conversions, in-app events, and supported offline conversions, including foot traffic and first-party events such as in-store sales supplied through partner data feeds, as eligible events for its studies. Install and test tracking well before the study starts.
+      </p>
+      <p>
+        <strong>Geography.</strong> For a geo holdout, the campaign must be able to exclude specific markets. Measured notes that most streaming platforms support geographic targeting exclusions, which makes a market-level holdout easier to run on streaming than it was on linear TV. For multi-market and national campaigns, a geo design can also avoid the problem of a holdout being reached by the same brand's other media.
+      </p>
+      <p>
+        <strong>Channels.</strong> A regional plan may combine <a href="/services/ctv-ott/">CTV and OTT</a>, <a href="/services/streaming-audio/">streaming audio</a>, and <a href="/services/addressable-display/">addressable display</a> under one <a href="/services/programmatic-streaming/">programmatic streaming</a> plan. Decide in advance whether the study measures the whole program or one channel, because that choice determines what the holdout is allowed to see.
+      </p>
+      <p>
+        Local and regional coverage is listed on the <a href="/service-areas/">service areas</a> page.
+      </p>
+
+      <h2>Questions and answers</h2>
+      {faqs.map((faq) => (
+        <section class="guide__qa">
+          <h3>{faq.question}</h3>
+          <p>{faq.answer}</p>
+        </section>
+      ))}
+
+      <h2>Sources</h2>
+      <ol class="guide__sources">
+        {sources.map((source) => (
+          <li>
+            <a href={source.url}>{source.name}</a>
+          </li>
+        ))}
+      </ol>
+
+      <h2>Where to go next</h2>
+      <p>
+        If you are planning programmatic, streaming TV, or audio campaigns and want to know what they actually add, review <a href="/services/programmatic-streaming/">programmatic streaming</a>, <a href="/services/ctv-ott/">CTV and OTT</a>, and <a href="/services/addressable-display/">addressable display</a>, and confirm markets on the <a href="/service-areas/">service areas</a> page. To talk through conversion tracking and lift measurement for a regional or national campaign, call <a href="tel:+14194948450">419-494-8450</a> or use the <a href="/contact/">contact form</a>.
+      </p>
+    </div>
+  </article>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<style>
+  .guide {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: var(--space-xl) clamp(1.25rem, 4vw, 3rem) var(--space-3xl);
+  }
+
+  .guide__back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-accent-solid);
+    font-weight: 600;
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__meta a {
+    color: var(--color-text-muted);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .guide h1 {
+    font-size: clamp(2rem, 5vw, 3.1rem);
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__dek,
+  .guide__content p,
+  .guide__content li {
+    color: var(--color-text-secondary);
+    font-size: 1.05rem;
+  }
+
+  .guide__content h2 {
+    font-size: clamp(1.45rem, 3vw, 1.9rem);
+    margin: var(--space-xl) 0 var(--space-md);
+    color: var(--color-navy);
+  }
+
+  .guide__content h3 {
+    font-size: 1.15rem;
+    margin: var(--space-md) 0 0.5rem;
+  }
+
+  .guide__content ul,
+  .guide__content ol {
+    padding-left: 1.4rem;
+    margin: var(--space-md) 0;
+  }
+
+  .guide__content ul {
+    list-style-type: disc;
+  }
+
+  .guide__content ol {
+    list-style: decimal;
+  }
+
+  .guide__content li {
+    margin-bottom: 0.75rem;
+    line-height: 1.7;
+  }
+
+  .guide__content a {
+    color: var(--color-accent-solid);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .guide__qa {
+    margin-bottom: var(--space-md);
+  }
+
+  .guide__sources li {
+    margin-bottom: 0.55rem;
+  }
+</style>

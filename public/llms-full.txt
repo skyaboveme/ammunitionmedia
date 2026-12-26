@@ -225,6 +225,8 @@ What to expect after you reach out:
 - Contact: https://ammunitionmedia.ai/contact/
 
 ## Insights
+- https://ammunitionmedia.ai/insights/conversion-lift-measurement-programmatic-streaming/
+  How conversion lift and incrementality measurement show what programmatic, CTV, and streaming ads add for Northwest Ohio and national campaigns.
 - https://ammunitionmedia.ai/insights/ai-agents-algorithms-apis-timeline/
   AI agents, algorithms, APIs, and machine learning have powered everyday tools since 1997. Conversational AI later moved to the front door of search, comparison, and buying.
 - https://ammunitionmedia.ai/insights/ai-search-website-audit-guide/
