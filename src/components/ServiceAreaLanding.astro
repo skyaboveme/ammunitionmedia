@@ -142,6 +142,13 @@ const otherClusters = clusters.filter((item) => item.slug !== cluster.slug);
         <p>
           <a href="/ai-websites/">{cluster.aiWebsitesLinkLabel}</a>
         </p>
+        {cluster.aiWebsiteCityLinks && cluster.aiWebsiteCityLinks.length > 0 && (
+          <ul class="area-city-links">
+            {cluster.aiWebsiteCityLinks.map((item) => (
+              <li><a href={item.href}>{item.label}</a></li>
+            ))}
+          </ul>
+        )}
       </div>
     </div>
   </section>
@@ -273,6 +280,19 @@ const otherClusters = clusters.filter((item) => item.slug !== cluster.slug);
   .area-other a {
     color: var(--color-accent-solid);
     font-weight: 600;
+  }
+
+  .area-city-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    margin: 0 0 var(--space-md);
+  }
+
+  .area-city-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
   }
 
   .area-communities__list,
