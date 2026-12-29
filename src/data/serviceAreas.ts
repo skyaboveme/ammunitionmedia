@@ -46,6 +46,7 @@ export interface ClusterPage {
   serviceName: string;
   serviceDescription: string;
   relatedServices: { href: string; label: string; description: string }[];
+  aiWebsiteCityLinks?: { href: string; label: string }[];
 }
 
 export const communities: Community[] = [
@@ -212,6 +213,10 @@ export const clusters: ClusterPage[] = [
       'The agency is based in nearby Bowling Green. A Toledo-area site should still name the suburbs the business actually serves, so people and AI tools can match the company to the right market.',
     ],
     aiWebsitesLinkLabel: 'AI website developer for Toledo area businesses',
+    aiWebsiteCityLinks: [
+      { href: '/ai-websites/toledo/', label: 'AI websites for Toledo businesses' },
+      { href: '/ai-websites/perrysburg/', label: 'AI websites for Perrysburg businesses' },
+    ],
     faqs: [
       {
         question: 'Do you build AI websites for Toledo area businesses?',
@@ -244,6 +249,8 @@ export const clusters: ClusterPage[] = [
       { href: '/services/ctv-ott/', label: 'CTV and OTT', description: 'Streaming TV plans for metro households across the Toledo area.' },
       { href: '/services/programmatic-streaming/', label: 'Programmatic Streaming', description: 'The hub for CTV, audio, and supporting display.' },
       { href: '/industries/healthcare/', label: 'Healthcare', description: 'Advertising context for providers and healthcare organizations.' },
+      { href: '/ai-websites/toledo/', label: 'AI Websites in Toledo', description: 'City page for custom-coded AI websites for Toledo businesses.' },
+      { href: '/ai-websites/perrysburg/', label: 'AI Websites in Perrysburg', description: 'City page for custom-coded AI websites for Perrysburg businesses.' },
     ],
   },
   {
@@ -300,6 +307,10 @@ export const clusters: ClusterPage[] = [
       'Mail goes to P.O. Box 1271, Bowling Green, Ohio 43402. The mailing address is not a walk-in storefront. Call 419-494-8450 to talk through a site for Wood County or Findlay.',
     ],
     aiWebsitesLinkLabel: 'AI website developer for Bowling Green and Findlay businesses',
+    aiWebsiteCityLinks: [
+      { href: '/ai-websites/bowling-green/', label: 'AI websites for Bowling Green businesses' },
+      { href: '/ai-websites/perrysburg/', label: 'AI websites for Perrysburg businesses' },
+    ],
     faqs: [
       {
         question: 'Who builds AI websites in Bowling Green?',
@@ -328,6 +339,8 @@ export const clusters: ClusterPage[] = [
       { href: '/ai-websites/', label: 'AI Websites', description: 'Custom-coded sites that state services and locations clearly.' },
       { href: '/geo-website/', label: 'AI Search Visibility', description: 'Audit an existing site before a rewrite or rebuild.' },
       { href: '/industries/automotive/', label: 'Automotive', description: 'Reach for auto intenders and related local businesses.' },
+      { href: '/ai-websites/bowling-green/', label: 'AI Websites in Bowling Green', description: 'City page for custom-coded AI websites for Bowling Green businesses.' },
+      { href: '/ai-websites/perrysburg/', label: 'AI Websites in Perrysburg', description: 'City page for custom-coded AI websites for Perrysburg businesses.' },
     ],
   },
   {

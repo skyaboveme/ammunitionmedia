@@ -32,6 +32,9 @@ const ogImageUrl = ogImage.startsWith('http') ? ogImage : new URL(ogImage, siteU
 const pathSegments = Astro.url.pathname.split('/').filter(Boolean);
 const breadcrumbNames: Record<string, string> = {
   'ai-websites': 'AI Websites',
+  'toledo': 'Toledo',
+  'bowling-green': 'Bowling Green',
+  'perrysburg': 'Perrysburg',
   'geo-website': 'AI Search Visibility',
   'white-label': 'White-Label Access',
   'programmatic-streaming': 'Programmatic Streaming',

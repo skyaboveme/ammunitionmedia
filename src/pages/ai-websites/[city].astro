@@ -1,0 +1,20 @@
+---
+import AiWebsiteCityLanding from '../../components/AiWebsiteCityLanding.astro';
+import { aiWebsiteCities } from '../../data/aiWebsiteCities';
+import type { AiWebsiteCity } from '../../data/aiWebsiteCities';
+
+export function getStaticPaths() {
+  return aiWebsiteCities.map((city) => ({
+    params: { city: city.slug },
+    props: { city },
+  }));
+}
+
+interface Props {
+  city: AiWebsiteCity;
+}
+
+const { city } = Astro.props;
+---
+
+<AiWebsiteCityLanding city={city} />

@@ -4,7 +4,14 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import Hero from '../../components/Hero.astro';
 
+const pesoDefinition =
+  'The PESO model is a planning framework for four media types: Paid, Earned, Shared, and Owned. Paid media is advertising the business buys. Earned media is independent coverage and mentions. Shared media is distribution on LinkedIn and other relevant channels. Owned media is content on the business website and other properties the business controls.';
+
 const faqs = [
+  {
+    question: 'What is the PESO model?',
+    answer: pesoDefinition,
+  },
   {
     question: 'What does PESO stand for?',
     answer: 'PESO stands for Paid, Earned, Shared, and Owned media. Paid is advertising the business buys. Earned is third-party coverage and mentions. Shared is distribution on LinkedIn and other relevant channels. Owned is content published on the business website and other properties the business controls.',
@@ -133,7 +140,7 @@ const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'PESO Model Public Relations',
-  description: 'PESO public relations that connects Paid, Earned, Shared, and Owned media with programmatic streaming advertising and AI search visibility for businesses in Northwest Ohio, Southeast Michigan, and clients nationwide.',
+  description: 'The PESO model is Paid, Earned, Shared, and Owned media. Ammunition Media uses that model for public relations, programmatic streaming advertising, and AI search visibility for businesses in Northwest Ohio, Southeast Michigan, and clients nationwide.',
   provider: {
     '@type': 'Organization',
     '@id': 'https://ammunitionmedia.ai/#organization',
@@ -153,8 +160,8 @@ const serviceSchema = {
 ---
 
 <BaseLayout
-  title="PESO Public Relations for Search, Streaming, and AI Visibility | Ammunition Media"
-  description="Ammunition Media runs PESO public relations that connects Paid, Earned, Shared, and Owned media with programmatic streaming and AI search visibility from Bowling Green, Ohio."
+  title="What Is the PESO Model? Paid, Earned, Shared, Owned Media | Ammunition Media"
+  description="The PESO model is Paid, Earned, Shared, and Owned media. See how those four types work together, and how Ammunition Media uses the PESO model for PR and AI search visibility."
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
@@ -163,10 +170,10 @@ const serviceSchema = {
   <Header slot="header" currentPath="/services/peso-pr/" />
 
   <Hero
-    title="PESO Public Relations"
-    titleAccent="for Search, Streaming, and AI Visibility"
+    title="What Is the"
+    titleAccent="PESO Model?"
     subtitle="Paid, Earned, Shared, and Owned media in one program"
-    description="Paid, Earned, Shared, and Owned media reinforce one another instead of operating in silos. Grounded in Bowling Green, Toledo, Northwest Ohio, and Southeast Michigan, with remote support nationwide."
+    description="The PESO model organizes communications into Paid, Earned, Shared, and Owned media. Those four types reinforce one another instead of operating in silos."
     backgroundImage="/images/hero-services.webp"
     ctaText="Talk through a PESO program"
     ctaHref="/contact/"
@@ -176,11 +183,12 @@ const serviceSchema = {
     minHeight="70vh"
   />
 
-  <section class="service-intro section">
+  <section class="service-intro section" id="what-is-peso">
     <div class="container">
       <div class="service-intro__content reveal">
         <span class="section-label">PESO model</span>
-        <h2>Four media types that <span class="gradient-text">work together</span></h2>
+        <h2>What is the <span class="gradient-text">PESO model?</span></h2>
+        <p>{pesoDefinition}</p>
         <p>
           PESO is a planning model, not a slogan. Paid media buys attention. Earned media borrows credibility from independent outlets. Shared media puts the idea in front of people who already follow the business, its leaders, or the topic. Owned media is the durable record on the business website.
         </p>
