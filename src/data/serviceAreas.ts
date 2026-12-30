@@ -209,7 +209,7 @@ export const clusters: ClusterPage[] = [
     aiWebsitesLabel: 'AI websites',
     aiWebsitesTitle: 'AI websites for Toledo area businesses',
     aiWebsitesParagraphs: [
-      'Toledo, Sylvania, Maumee, Monclova, Perrysburg, and Berkey businesses often need a site that names those towns and states the offer in plain language. Ammunition Media builds custom-coded AI websites for that job. Call 419-494-8450 for a custom quote.',
+      'Toledo, Sylvania, Maumee, Monclova, Perrysburg, and Berkey businesses often need a site that names those towns and states the offer in plain language. Ammunition Media builds custom-coded AI websites for that job. Request a free quote on the form. Or call 419-494-8450.',
       'The agency is based in nearby Bowling Green. A Toledo-area site should still name the suburbs the business actually serves, so people and AI tools can match the company to the right market.',
     ],
     aiWebsitesLinkLabel: 'AI website design for U.S. businesses',
@@ -220,7 +220,7 @@ export const clusters: ClusterPage[] = [
     faqs: [
       {
         question: 'Do you build AI websites for Toledo area businesses?',
-        answer: 'Yes. Ammunition Media builds custom-coded AI websites for businesses in Toledo, Sylvania, Maumee, Monclova, Perrysburg, and Berkey. Call 419-494-8450 for a custom quote.',
+        answer: 'Yes. Ammunition Media builds custom-coded AI websites for businesses in Toledo, Sylvania, Maumee, Monclova, Perrysburg, and Berkey. Request a free quote on the form. Or call 419-494-8450.',
       },
       {
         question: 'Do you only work with businesses located in Toledo?',
@@ -303,7 +303,7 @@ export const clusters: ClusterPage[] = [
     aiWebsitesLabel: 'AI websites',
     aiWebsitesTitle: 'AI websites for Bowling Green and Findlay businesses',
     aiWebsitesParagraphs: [
-      'Ammunition Media is based in Bowling Green and builds custom-coded AI websites for Bowling Green, Perrysburg, North Baltimore, and Findlay businesses. Call 419-494-8450 for a custom quote.',
+      'Ammunition Media is based in Bowling Green and builds custom-coded AI websites for Bowling Green, Perrysburg, North Baltimore, and Findlay businesses. Request a free quote on the form. Or call 419-494-8450.',
       'Mail goes to P.O. Box 1271, Bowling Green, Ohio 43402. The mailing address is not a walk-in storefront. Call 419-494-8450 to talk through a site for Wood County or Findlay.',
     ],
     aiWebsitesLinkLabel: 'AI-optimized websites for U.S. businesses',
@@ -314,7 +314,7 @@ export const clusters: ClusterPage[] = [
     faqs: [
       {
         question: 'Who builds AI websites in Bowling Green?',
-        answer: 'Ammunition Media, based in Bowling Green, Ohio, builds custom-coded AI websites for Bowling Green, Perrysburg, North Baltimore, and Findlay businesses. Call 419-494-8450 for a custom quote. Mail: P.O. Box 1271, Bowling Green, Ohio 43402.',
+        answer: 'Ammunition Media, based in Bowling Green, Ohio, builds custom-coded AI websites for Bowling Green, Perrysburg, North Baltimore, and Findlay businesses. Request a free quote on the form. Or call 419-494-8450. Mail: P.O. Box 1271, Bowling Green, Ohio 43402.',
       },
       {
         question: 'Is Ammunition Media a Bowling Green agency?',
@@ -393,14 +393,14 @@ export const clusters: ClusterPage[] = [
     aiWebsitesLabel: 'AI websites',
     aiWebsitesTitle: 'AI websites for west Northwest Ohio businesses',
     aiWebsitesParagraphs: [
-      'Defiance, Napoleon, Wauseon, Delta, Swanton, Archbold, Stryker, and Ottawa businesses need pages that name the town, not only Northwest Ohio. Ammunition Media builds custom-coded AI websites for those communities. Call 419-494-8450 for a custom quote.',
+      'Defiance, Napoleon, Wauseon, Delta, Swanton, Archbold, Stryker, and Ottawa businesses need pages that name the town, not only Northwest Ohio. Ammunition Media builds custom-coded AI websites for those communities. Request a free quote on the form. Or call 419-494-8450.',
       'The agency is based in Bowling Green and serves this western cluster as part of the current 30-community local focus. Call 419-494-8450 to talk through a site that matches the towns you cover.',
     ],
     aiWebsitesLinkLabel: 'AI website design for U.S. businesses',
     faqs: [
       {
         question: 'Do you build AI websites for Defiance and Napoleon businesses?',
-        answer: 'Yes. Ammunition Media builds custom-coded AI websites for Defiance, Napoleon, Wauseon, Delta, Swanton, Archbold, Stryker, and Ottawa businesses. Call 419-494-8450 for a custom quote.',
+        answer: 'Yes. Ammunition Media builds custom-coded AI websites for Defiance, Napoleon, Wauseon, Delta, Swanton, Archbold, Stryker, and Ottawa businesses. Request a free quote on the form. Or call 419-494-8450.',
       },
       {
         question: 'Do you serve Stryker, Ohio?',
@@ -482,14 +482,14 @@ export const clusters: ClusterPage[] = [
     aiWebsitesLabel: 'AI websites',
     aiWebsitesTitle: 'AI websites for Fremont, Sandusky, and Lima businesses',
     aiWebsitesParagraphs: [
-      'Fremont, Sandusky, Fostoria, Tiffin, Carey, and Lima businesses need pages that name those communities. Ammunition Media builds custom-coded AI websites for this corridor. Call 419-494-8450 for a custom quote.',
+      'Fremont, Sandusky, Fostoria, Tiffin, Carey, and Lima businesses need pages that name those communities. Ammunition Media builds custom-coded AI websites for this corridor. Request a free quote on the form. Or call 419-494-8450.',
       'Sandusky is covered on this Fremont corridor page. There is no separate thin town page. The agency is based in Bowling Green. Call 419-494-8450 to talk through a site for Fremont, Sandusky, or Lima.',
     ],
     aiWebsitesLinkLabel: 'AI search optimized websites for U.S. businesses',
     faqs: [
       {
         question: 'Do you build AI websites for Fremont and Sandusky businesses?',
-        answer: 'Yes. Ammunition Media builds custom-coded AI websites for Fremont, Sandusky, Fostoria, Tiffin, Carey, and Lima businesses. Sandusky is covered on this corridor page. Call 419-494-8450 for a custom quote.',
+        answer: 'Yes. Ammunition Media builds custom-coded AI websites for Fremont, Sandusky, Fostoria, Tiffin, Carey, and Lima businesses. Sandusky is covered on this corridor page. Request a free quote on the form. Or call 419-494-8450.',
       },
       {
         question: 'Why group Lima with Fremont and Tiffin?',
@@ -570,14 +570,14 @@ export const clusters: ClusterPage[] = [
     aiWebsitesLabel: 'AI websites',
     aiWebsitesTitle: 'AI websites for Southeast Michigan businesses',
     aiWebsitesParagraphs: [
-      'Temperance, Lambertville, Erie, Bedford Township, Blissfield, Adrian, Tecumseh, and Ottawa Lake businesses need pages that name the Michigan community. Ammunition Media builds custom-coded AI websites for those towns. Call 419-494-8450 for a custom quote.',
+      'Temperance, Lambertville, Erie, Bedford Township, Blissfield, Adrian, Tecumseh, and Ottawa Lake businesses need pages that name the Michigan community. Ammunition Media builds custom-coded AI websites for those towns. Request a free quote on the form. Or call 419-494-8450.',
       'The agency is based in Bowling Green, Ohio, and serves these eight Southeast Michigan communities as part of the current 30-community local focus. Call 419-494-8450 to talk through a Michigan site.',
     ],
     aiWebsitesLinkLabel: 'AI website agency for U.S. businesses',
     faqs: [
       {
         question: 'Do you build AI websites for Southeast Michigan businesses?',
-        answer: 'Yes. Ammunition Media builds custom-coded AI websites for Temperance, Lambertville, Erie, Bedford Township, Blissfield, Adrian, Tecumseh, and Ottawa Lake. The agency is based in Bowling Green, Ohio. Call 419-494-8450 for a custom quote.',
+        answer: 'Yes. Ammunition Media builds custom-coded AI websites for Temperance, Lambertville, Erie, Bedford Township, Blissfield, Adrian, Tecumseh, and Ottawa Lake. The agency is based in Bowling Green, Ohio. Request a free quote on the form. Or call 419-494-8450.',
       },
       {
         question: 'Do you serve Bedford Township, Michigan?',

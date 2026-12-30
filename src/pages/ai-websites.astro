@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Hero from '../components/Hero.astro';
+import LeadForm from '../components/LeadForm.astro';
 
 const comparisons = [
   {
@@ -177,7 +178,7 @@ const faqs = [
   },
   {
     question: 'How much does an AI-optimized website cost?',
-    answer: 'Call 419-494-8450 for a custom quote, or use the contact form. The package covers up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery.',
+    answer: 'Use the quote form on this page or the contact form. The package covers up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery. Or call 419-494-8450.',
   },
 ];
 
@@ -204,7 +205,7 @@ const serviceSchema = {
     'AI Website Developer',
     'AI Website Agency USA',
   ],
-  description: 'Custom-coded, AI-optimized websites engineered for Generative Engine Optimization. Built for U.S. businesses so ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot can understand and cite the business. Not a generic AI template builder. Call 419-494-8450 for a custom quote.',
+  description: 'Custom-coded, AI-optimized websites engineered for Generative Engine Optimization. Built for U.S. businesses so ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot can understand and cite the business. Not a generic AI template builder. Request a free quote on the form.',
   provider: { '@id': 'https://ammunitionmedia.ai/#organization' },
   areaServed: { '@type': 'Country', name: 'United States' },
   serviceType: ['AI Website Design', 'AI Website Development', 'AI-Optimized Website', 'Generative Engine Optimization'],
@@ -215,7 +216,7 @@ const serviceSchema = {
 
 <BaseLayout
   title="AI Website Design for U.S. Businesses | Ammunition Media"
-  description="AI website design and AI-optimized websites for U.S. businesses. Custom-coded sites built for ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot. Call 419-494-8450 for a custom quote."
+  description="AI website design and AI-optimized websites for U.S. businesses. Custom-coded sites built for ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot. Request a free quote on the form."
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
@@ -227,11 +228,11 @@ const serviceSchema = {
     title="AI Website Design"
     titleAccent="for U.S. Businesses"
     subtitle="AI-optimized websites for ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot"
-    description="Ammunition Media is an AI website agency for U.S. businesses. Custom-coded sites are built so AI search tools can read, trust, and cite the company. Delivery is remote and nationwide. Call 419-494-8450 for a custom quote."
+    description="Ammunition Media is an AI website agency for U.S. businesses. Custom-coded sites are built so AI search tools can read, trust, and cite the company. Delivery is remote and nationwide."
     backgroundImage="/images/hero-geo-website.webp"
-    ctaText="Ask about an AI website"
-    ctaHref="/contact/"
-    secondaryCtaText="Call 419-494-8450 for a custom quote"
+    ctaText="Get a Free AI Website Quote"
+    ctaHref="#quote"
+    secondaryCtaText="Or call 419-494-8450"
     secondaryCtaHref="tel:+14194948450"
     compactTitle={true}
   />
@@ -389,28 +390,14 @@ const serviceSchema = {
           </ul>
         </div>
 
-        <div class="deliverables__pricing">
-          <div class="pricing-card glass-card">
-            <span class="pricing-card__label">AI Website Package</span>
-            <p class="pricing-card__quote">
-              <a href="tel:+14194948450">Call 419-494-8450 for a custom quote</a>
-            </p>
-            <div class="pricing-card__divider"></div>
-            <ul class="pricing-card__highlights">
-              <li>Up to 10 pages</li>
-              <li>Custom-coded architecture</li>
-              <li>SEO and GEO optimization</li>
-              <li>30-day post-launch support</li>
-              <li>4 to 6 week delivery</li>
-            </ul>
-            <a href="/contact/" class="cta-button pricing-card__cta">
-              <span>Ask about an AI website</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
-                <path d="M5 12h14M12 5l7 7-7 7" />
-              </svg>
-            </a>
-            <p class="pricing-card__note">Share the pages, markets, and current site on the contact form.</p>
-          </div>
+        <div class="deliverables__pricing" id="quote">
+          <LeadForm
+            formId="quote-form"
+            heading="Get a Free AI Website Quote"
+            submitLabel="Get a Free AI Website Quote"
+            subject="New AI Website Quote - Ammunition Media"
+            variant="quote"
+          />
         </div>
       </div>
     </div>
@@ -441,9 +428,9 @@ const serviceSchema = {
     </div>
     <div class="container final-cta__inner">
       <h2 class="final-cta__title">Need a website built for <span class="gradient-text">AI search?</span></h2>
-      <p class="final-cta__body">Talk with Ammunition Media about a custom-coded AI website engineered for GEO and citation in AI answers. Call <a href="tel:+14194948450">419-494-8450</a> for a custom quote, or use the contact form.</p>
-      <a href="/contact/" class="cta-button final-cta__button">
-        <span>Ask about an AI website</span>
+      <p class="final-cta__body">Talk with Ammunition Media about a custom-coded AI website engineered for GEO and citation in AI answers. Use the quote form above. Or call <a href="tel:+14194948450">419-494-8450</a>.</p>
+      <a href="#quote" class="cta-button final-cta__button">
+        <span>Get a Free AI Website Quote</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
           <path d="M5 12h14M12 5l7 7-7 7" />
         </svg>

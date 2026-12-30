@@ -134,7 +134,7 @@ const orgSchema = {
     '@type': 'OfferCatalog',
     name: 'Ammunition Media Services',
     itemListElement: [
-      { '@type': 'Service', name: 'AI Websites', description: 'Custom-coded, AI-optimized websites for U.S. businesses, engineered for Generative Engine Optimization and AI search visibility. Call 419-494-8450 for a custom quote.' },
+      { '@type': 'Service', name: 'AI Websites', description: 'Custom-coded, AI-optimized websites for U.S. businesses, engineered for Generative Engine Optimization and AI search visibility. Request a free quote on the form.' },
       { '@type': 'Service', name: 'Connected Television (CTV)', description: 'Streaming TV ads with household-level precision and cross-screen attribution' },
       { '@type': 'Service', name: 'Digital Audio', description: 'Podcast and streaming music advertising with dynamic insertion' },
       { '@type': 'Service', name: 'Programmatic Display, Native & Video', description: 'Real-time bidding, contextual targeting, and cross-device reach' },
@@ -294,6 +294,8 @@ const webSiteSchema = {
       <slot />
     </main>
     <slot name="footer" />
+    <!-- Reserved mount point for a future chat widget. Do not add a chat script until requested. -->
+    <div id="chat-widget-root" hidden></div>
 
     <!-- Cloudflare Web Analytics beacon. auto_install: true is currently set in Cloudflare.
          John: please confirm in PR review whether we should toggle auto_install to false in the Cloudflare Dashboard
@@ -414,22 +416,25 @@ const webSiteSchema = {
           var pending = storageGet('am_contact_form_submit') === '1';
           var ref = referrerInfo();
           var fromContact = /\/contact\/?$/.test(ref.path);
+          var fromQuotePage = /\/ai-websites\/?$/.test(ref.path);
           var fromFormSubmit = hostMatches(ref.host.replace(/^www\./, ''), 'formsubmit.co');
-          if (!pending && !fromContact && !fromFormSubmit) return;
+          if (!pending && !fromContact && !fromQuotePage && !fromFormSubmit) return;
           sendEvent('generate_lead', { method: 'contact_form' });
           storageSet('am_generate_lead_sent', '1');
           storageRemove('am_contact_form_submit');
         }
 
         function bindContactForm() {
-          if (!isContact()) return;
-          var form = document.getElementById('contact-form');
-          if (!form || form.getAttribute('data-am-tracked') === '1') return;
-          form.setAttribute('data-am-tracked', '1');
-          form.addEventListener('submit', function () {
-            storageSet('am_contact_form_submit', '1');
-            sendEvent('contact_form_submit', { page_path: pathName() });
-          });
+          var forms = document.querySelectorAll('form[data-lead-form], #contact-form');
+          for (var i = 0; i < forms.length; i++) {
+            var form = forms[i];
+            if (!form || form.getAttribute('data-am-tracked') === '1') continue;
+            form.setAttribute('data-am-tracked', '1');
+            form.addEventListener('submit', function () {
+              storageSet('am_contact_form_submit', '1');
+              sendEvent('contact_form_submit', { page_path: pathName() });
+            });
+          }
         }
 
         function bindPhoneClicks() {
