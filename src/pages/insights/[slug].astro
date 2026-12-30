@@ -70,6 +70,17 @@ function formatDateLong(date: Date): string {
       <Content />
     </div>
 
+    {post.id !== 'conversion-lift-measurement-programmatic-streaming' && (
+      <div class="post__ai-cta reveal">
+        <p>
+          Need a site AI tools can cite?
+          <a href="/ai-websites/">Review AI website design for U.S. businesses</a>.
+          Call <a href="tel:+14194948450">419-494-8450</a> for a custom quote, or use the
+          <a href="/contact/">contact form</a>.
+        </p>
+      </div>
+    )}
+
     {relatedPosts.length > 0 && (
       <div class="post__related reveal">
         <h3>Continue Reading</h3>
@@ -147,6 +158,24 @@ function formatDateLong(date: Date): string {
   }
 
   /* Content */
+  .post__ai-cta {
+    margin: var(--space-xl) 0;
+    padding: var(--space-md);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background: var(--color-bg-alt);
+  }
+
+  .post__ai-cta p {
+    margin: 0;
+    color: var(--color-text-secondary);
+  }
+
+  .post__ai-cta a {
+    color: var(--color-accent-solid);
+    font-weight: 600;
+  }
+
   .post__content {
     font-size: 1.05rem;
     line-height: 1.85;

@@ -28,4 +28,4 @@ As AI continues to evolve, expect to see even more sophisticated applications in
 
 The key is working with partners who understand how to implement AI responsibly - with transparency, brand safety, and privacy at the forefront. At Ammunition Media, we leverage AI-powered tools across our tech stack while maintaining the human oversight that ensures your brand values are protected.
 
-Campaign optimization is one side of AI work. The website still has to state the business clearly. Ammunition Media builds [custom-coded AI websites for Northwest Ohio businesses](/ai-websites/) so ChatGPT, Perplexity, and Google AI Overviews can read the offer, the towns served, and the contact path.
+Campaign optimization is one side of AI work. The website still has to state the business clearly. Ammunition Media builds [AI-optimized websites for U.S. businesses](/ai-websites/) so ChatGPT, Perplexity, and Google AI Overviews can read the offer, the markets served, and the contact path. Call 419-494-8450 for a custom quote.

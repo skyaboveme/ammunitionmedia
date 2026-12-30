@@ -58,7 +58,7 @@ When your business name, location, service area, hours, phone number, services, 
 
 ## Find Out What Machines See on Your Site
 
-At AmmunitionMedia.AI, we help organizations across Bowling Green, the Toledo DMA, and Northwest Ohio close the gap between what people see and what AI reads.
+At AmmunitionMedia.AI, we help U.S. organizations, including companies in Bowling Green, the Toledo DMA, and Northwest Ohio, close the gap between what people see and what AI reads. Review [AI-optimized websites for U.S. businesses](/ai-websites/).
 
 Request a **free AI-readiness check** of your current website. We will inspect how machines read your pages and send back a plain-English report showing what is visible, what is missing, and where to start.
 

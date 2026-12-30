@@ -80,8 +80,8 @@ const steps = [
 
 const audiences = [
   {
-    title: 'Local and regional businesses',
-    description: 'Companies in Bowling Green, Toledo, Northwest Ohio, and Southeast Michigan that need a consistent public story in the markets they serve.',
+    title: 'U.S. businesses, including regional companies',
+    description: 'Companies across the United States, including Bowling Green, Toledo, Northwest Ohio, and Southeast Michigan, that need a consistent public story in the markets they serve.',
     href: '/service-areas/',
     linkLabel: 'View service areas',
   },
@@ -106,6 +106,11 @@ const related = [
     href: '/services/programmatic-streaming/',
     label: 'Programmatic streaming',
     description: 'See how CTV, audio, and addressable display sit in one media plan.',
+  },
+  {
+    href: '/ai-websites/',
+    label: 'AI website design for U.S. businesses',
+    description: 'Custom-coded AI-optimized websites that give PESO work a clear owned foundation.',
   },
   {
     href: '/geo-website/',
@@ -140,20 +145,14 @@ const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'PESO Model Public Relations',
-  description: 'The PESO model is Paid, Earned, Shared, and Owned media. Ammunition Media uses that model for public relations, programmatic streaming advertising, and AI search visibility for businesses in Northwest Ohio, Southeast Michigan, and clients nationwide.',
+  description: 'The PESO model is Paid, Earned, Shared, and Owned media. Ammunition Media uses that model for public relations, programmatic streaming advertising, and AI search visibility for businesses across the United States.',
   provider: {
     '@type': 'Organization',
     '@id': 'https://ammunitionmedia.ai/#organization',
     name: 'Ammunition Media',
     url: 'https://ammunitionmedia.ai',
   },
-  areaServed: [
-    { '@type': 'Country', name: 'United States' },
-    { '@type': 'City', name: 'Bowling Green', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Toledo', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'AdministrativeArea', name: 'Northwest Ohio' },
-    { '@type': 'AdministrativeArea', name: 'Southeast Michigan' },
-  ],
+  areaServed: { '@type': 'Country', name: 'United States' },
   serviceType: 'PESO Public Relations',
   url: pageUrl,
 };

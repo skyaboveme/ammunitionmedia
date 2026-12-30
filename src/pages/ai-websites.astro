@@ -80,14 +80,76 @@ const deliverables = [
   '30-day post-launch support',
 ];
 
+const audiences = [
+  {
+    title: 'Small and mid-size U.S. businesses',
+    description: 'Companies that need a website AI tools can read, without a large in-house web team.',
+  },
+  {
+    title: 'Professional services',
+    description: 'Firms whose buyers ask who to hire, what the firm does, and how to make contact.',
+  },
+  {
+    title: 'Healthcare',
+    description: 'Practices and healthcare organizations that need services, locations, and contact facts stated clearly.',
+  },
+  {
+    title: 'Home services',
+    description: 'Trades and local service companies that sell across one market or several U.S. markets.',
+  },
+  {
+    title: 'Auto',
+    description: 'Dealers and auto businesses that need inventory, service, and location facts a buyer can quote.',
+  },
+  {
+    title: 'Real estate',
+    description: 'Brokerages and agents that need markets, services, and contact paths stated in plain language.',
+  },
+  {
+    title: 'B2B companies',
+    description: 'Organizations whose buyers research vendors before a sales call and ask AI tools for a short list.',
+  },
+  {
+    title: 'Agencies needing white-label',
+    description: 'Agencies that want a custom-coded AI website delivered behind their client relationship. Ask about white-label website work on the contact form.',
+  },
+];
+
+const processSteps = [
+  {
+    number: '01',
+    title: 'Discovery',
+    description: 'Share the business, the offer, the markets served, and whether the current site should be rebuilt or reviewed first.',
+  },
+  {
+    number: '02',
+    title: 'Structure and copy',
+    description: 'Plan the pages, headings, entity facts, FAQs, and schema so people and AI tools can quote the same information.',
+  },
+  {
+    number: '03',
+    title: 'Custom build',
+    description: 'Build the site in clean HTML, add JSON-LD, crawl files, and llms.txt manifests, then review the pages before launch.',
+  },
+  {
+    number: '04',
+    title: 'Launch and support',
+    description: 'Deploy the site, confirm canonical URLs and the sitemap, and provide 30-day post-launch support. Typical delivery is 4 to 6 weeks.',
+  },
+];
+
 const faqs = [
   {
     question: 'What is an AI website?',
     answer: 'An AI website is a custom-coded site engineered so AI search engines can read, trust, and cite the business. It uses semantic HTML, structured JSON-LD schema, clear entity data, and pages written to answer buyer questions. It is not a generic AI template builder.',
   },
   {
-    question: 'Who should hire a website developer for an AI website?',
-    answer: 'Businesses that want to be recommended in ChatGPT, Perplexity, Google AI Overviews, and similar tools need a developer who can build the technical foundation, not just a visual theme. Ammunition Media builds custom-coded AI websites for companies that want GEO and AI search visibility.',
+    question: 'Who is AI website design for?',
+    answer: 'Small and mid-size U.S. businesses, professional services, healthcare, home services, auto, real estate, B2B companies, and agencies that need white-label delivery. The work is for organizations that want a website built for ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot.',
+  },
+  {
+    question: 'Who should hire an AI website agency in the USA?',
+    answer: 'Businesses that want to be recommended in ChatGPT, Perplexity, Google AI Overviews, Gemini, Copilot, and similar tools need a developer who can build the technical foundation, not just a visual theme. Ammunition Media builds custom-coded AI websites for U.S. companies that want GEO and AI search visibility.',
   },
   {
     question: 'How is this different from a WordPress site?',
@@ -98,6 +160,10 @@ const faqs = [
     answer: 'SEO helps a site rank in traditional search results. GEO, or Generative Engine Optimization, structures the site so AI engines can understand and cite the business in generated answers. The two work together.',
   },
   {
+    question: 'How is this page different from the AI search visibility audit?',
+    answer: 'This page is the custom-coded AI website build. The AI search visibility audit on /geo-website/ reviews an existing site and recommends what to fix. Some organizations start with the audit. Others already know they need a new site.',
+  },
+  {
     question: 'Can schema be added to an existing site?',
     answer: 'Schema helps, but it is one part of the system. Semantic HTML, page structure, entity details, and crawlable content also need to work together. Ammunition Media can retrofit a strong existing site or build a new one.',
   },
@@ -106,16 +172,12 @@ const faqs = [
     answer: 'No. These are custom-coded websites built by a developer. Templates and generic AI builders rarely produce the clean markup, schema, and entity structure that AI search systems need in order to cite a business accurately.',
   },
   {
-    question: 'Do you build AI websites for Toledo and Bowling Green businesses?',
-    answer: 'Yes. Ammunition Media builds custom-coded AI websites for Toledo and Bowling Green businesses, plus other Northwest Ohio communities. The agency is based in Bowling Green, Ohio. Mail goes to P.O. Box 1271, Bowling Green, Ohio 43402. Call 419-494-8450 to start.',
+    question: 'Do you build AI websites for businesses outside Ohio?',
+    answer: 'Yes. Ammunition Media is headquartered in Bowling Green, Ohio, and builds AI websites for businesses across the United States. Delivery is remote by phone, video, and shared files. Mail goes to P.O. Box 1271, Bowling Green, Ohio 43402. Call 419-494-8450 to start.',
   },
   {
-    question: 'Who builds AI websites in Northwest Ohio?',
-    answer: 'Ammunition Media, based in Bowling Green, Ohio, builds custom-coded AI websites for Northwest Ohio businesses. Packages start at $2,500. The current local focus covers 30 named communities across Northwest Ohio and Southeast Michigan.',
-  },
-  {
-    question: 'How much does an AI website cost for a Northwest Ohio business?',
-    answer: 'Custom-coded AI websites start at $2,500. That package covers up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery. Call 419-494-8450 or use the contact form for a larger site.',
+    question: 'How much does an AI-optimized website cost?',
+    answer: 'Call 419-494-8450 for a custom quote, or use the contact form. The package covers up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery.',
   },
 ];
 
@@ -129,63 +191,31 @@ const faqSchema = {
   })),
 };
 
-const ohioCitiesServed = [
-  'Toledo',
-  'Sylvania',
-  'Maumee',
-  'Monclova',
-  'Perrysburg',
-  'Bowling Green',
-  'Findlay',
-  'Fremont',
-  'Defiance',
-  'Napoleon',
-  'Wauseon',
-  'Delta',
-  'Swanton',
-  'North Baltimore',
-  'Fostoria',
-  'Tiffin',
-  'Carey',
-  'Berkey',
-  'Archbold',
-  'Stryker',
-  'Ottawa',
-  'Lima',
-];
-
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'AI Websites',
-  alternateName: ['AI-Enabled GEO Websites', 'GEO Website', 'AI Website Developer', 'AI Website Design'],
-  description: 'Custom-coded, AI-ready websites engineered for Generative Engine Optimization. Built for Northwest Ohio businesses so ChatGPT, Perplexity, and Google AI Overviews can understand and cite the business. Not a generic AI template builder.',
-  provider: { '@id': 'https://ammunitionmedia.ai/#organization' },
-  areaServed: [
-    { '@type': 'AdministrativeArea', name: 'Northwest Ohio', addressRegion: 'OH', addressCountry: 'US' },
-    ...ohioCitiesServed.map((name) => ({
-      '@type': 'City',
-      name,
-      addressRegion: 'OH',
-      addressCountry: 'US',
-    })),
+  alternateName: [
+    'AI Website Design',
+    'AI-Optimized Website',
+    'AI Search Optimized Website',
+    'GEO Website',
+    'AI-Enabled GEO Websites',
+    'AI Website Developer',
+    'AI Website Agency USA',
   ],
-  offers: {
-    '@type': 'Offer',
-    price: '2500',
-    priceCurrency: 'USD',
-    priceValidUntil: '2027-12-31',
-    availability: 'https://schema.org/InStock',
-  },
-  serviceType: ['AI Website Developer', 'AI Website Design', 'AI Website Development', 'Generative Engine Optimization'],
+  description: 'Custom-coded, AI-optimized websites engineered for Generative Engine Optimization. Built for U.S. businesses so ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot can understand and cite the business. Not a generic AI template builder. Call 419-494-8450 for a custom quote.',
+  provider: { '@id': 'https://ammunitionmedia.ai/#organization' },
+  areaServed: { '@type': 'Country', name: 'United States' },
+  serviceType: ['AI Website Design', 'AI Website Development', 'AI-Optimized Website', 'Generative Engine Optimization'],
   category: 'Web Design and AI Search Optimization',
   url: 'https://ammunitionmedia.ai/ai-websites/',
 };
 ---
 
 <BaseLayout
-  title="AI Website Developer in Northwest Ohio | Ammunition Media"
-  description="Custom-coded AI websites for Bowling Green and Toledo businesses in Northwest Ohio. Developer-built sites for AI search, starting at $2,500."
+  title="AI Website Design for U.S. Businesses | Ammunition Media"
+  description="AI website design and AI-optimized websites for U.S. businesses. Custom-coded sites built for ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot. Call 419-494-8450 for a custom quote."
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
@@ -194,46 +224,82 @@ const serviceSchema = {
   <Header slot="header" currentPath="/ai-websites/" />
 
   <Hero
-    title="AI"
-    titleAccent="Websites"
-    subtitle="Northwest Ohio, including Toledo and Bowling Green"
-    description="Ammunition Media is a Bowling Green AI website developer building custom-coded sites for Northwest Ohio businesses, so AI engines can read, trust, and cite the company."
+    title="AI Website Design"
+    titleAccent="for U.S. Businesses"
+    subtitle="AI-optimized websites for ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot"
+    description="Ammunition Media is an AI website agency for U.S. businesses. Custom-coded sites are built so AI search tools can read, trust, and cite the company. Delivery is remote and nationwide. Call 419-494-8450 for a custom quote."
     backgroundImage="/images/hero-geo-website.webp"
     ctaText="Ask about an AI website"
     ctaHref="/contact/"
+    secondaryCtaText="Call 419-494-8450 for a custom quote"
+    secondaryCtaHref="tel:+14194948450"
+    compactTitle={true}
   />
 
   <section class="geo-intro section" id="what-i-build">
     <div class="container">
       <div class="geo-intro__content reveal">
         <span class="section-label">Generative Engine Optimization</span>
-        <h2>A website developer for <span class="gradient-text">AI search</span></h2>
-        <p>People now ask ChatGPT, Perplexity, Google AI Overviews, and other AI engines who to hire, where to go, and which business to trust. Those systems recommend brands they can parse.</p>
+        <h2>An AI-optimized website for <span class="gradient-text">AI search</span></h2>
+        <p>People now ask ChatGPT, Perplexity, Google AI Overviews, Gemini, Copilot, and other AI engines who to hire, where to go, and which business to trust. Those systems recommend brands they can parse.</p>
         <p>Ammunition Media builds <strong>custom-coded AI websites</strong> for that job. Each site uses clean semantic HTML, structured JSON-LD schema, and clear entity signals. These are developer-built sites engineered for GEO and AI search visibility, not generic AI template builders.</p>
-        <p>Traditional SEO helps a page rank. GEO helps an AI engine cite the business as a source. The site is designed for both.</p>
-        <p>Ammunition Media builds these sites from Bowling Green for businesses in Northwest Ohio, including Toledo and Bowling Green. See the <a href="/service-areas/">Northwest Ohio service areas</a> for the communities in the current local focus.</p>
+        <p>Traditional SEO helps a page rank. GEO helps an AI engine cite the business as a source. The site is designed for both. This page is the website build. If you already have a site and want a review first, use the <a href="/geo-website/">AI search visibility audit</a>.</p>
+        <p>Ammunition Media is headquartered in Bowling Green, Ohio, and delivers AI website work to businesses across the United States. Consultations happen by phone or video. Mail: P.O. Box 1271, Bowling Green, Ohio 43402. Phone: <a href="tel:+14194948450">419-494-8450</a>.</p>
       </div>
     </div>
   </section>
 
-  <section class="geo-local section" id="northwest-ohio">
+  <section class="geo-audience section" id="who-it-is-for">
+    <div class="container">
+      <div class="geo-audience__header reveal">
+        <span class="section-label">Who it is for</span>
+        <h2>Built for U.S. businesses that need <span class="gradient-text">to be cited</span></h2>
+        <p class="geo-audience__subtitle">The package is for organizations that want a website for ChatGPT and AI search, not a generic brochure theme.</p>
+      </div>
+      <div class="geo-audience__grid">
+        {audiences.map((item) => (
+          <article class="glass-card geo-audience__card reveal">
+            <h3>{item.title}</h3>
+            <p>{item.description}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="geo-process section" id="process">
+    <div class="container">
+      <div class="geo-process__header reveal">
+        <span class="section-label">Process</span>
+        <h2>How a national AI website <span class="gradient-text">gets built</span></h2>
+        <p class="geo-process__subtitle">Work is delivered remotely for businesses anywhere in the United States.</p>
+      </div>
+      <div class="geo-process__grid">
+        {processSteps.map((step) => (
+          <article class="glass-card geo-process__card reveal">
+            <span class="geo-process__number">{step.number}</span>
+            <h3>{step.title}</h3>
+            <p>{step.description}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="geo-local section" id="nationwide">
     <div class="container">
       <div class="geo-local__content reveal">
-        <span class="section-label">Local coverage</span>
-        <h2>AI websites for Northwest Ohio businesses</h2>
-        <p>Local businesses in Northwest Ohio need a website that names the towns they serve and states the offer in plain language. Ammunition Media builds custom-coded AI websites for that job, starting at $2,500.</p>
-        <p>Coverage includes Toledo, Bowling Green, Perrysburg, Maumee, Sylvania, Findlay, Fremont, and Sandusky. Open a city page for AI website work in Toledo, Bowling Green, or Perrysburg, or start at the <a href="/service-areas/">service areas hub</a>.</p>
+        <span class="section-label">Nationwide delivery</span>
+        <h2>Serving businesses across the United States</h2>
+        <p>AI website design is delivered remotely. A business in any U.S. state can start with a call or the contact form. The agency is headquartered in Northwest Ohio and still publishes regional pages for Northwest Ohio and Southeast Michigan.</p>
+        <p>Future regional emphasis includes Ohio, Michigan, South Carolina, North Carolina, Texas, Florida, and California. Those states are named here in plain text. This site does not publish thin per-state doorway pages.</p>
+        <p>Regional city pages remain available for Toledo, Bowling Green, and Perrysburg. The national package lives on this page.</p>
         <ul class="geo-local__links">
           <li><a href="/ai-websites/toledo/">AI websites for Toledo businesses</a></li>
           <li><a href="/ai-websites/bowling-green/">AI websites for Bowling Green businesses</a></li>
           <li><a href="/ai-websites/perrysburg/">AI websites for Perrysburg businesses</a></li>
-          <li><a href="/service-areas/greater-toledo/">Greater Toledo service area, including Sylvania, Maumee, and Perrysburg</a></li>
-          <li><a href="/service-areas/bowling-green-wood-county-findlay/">Bowling Green, Wood County, and Findlay service area</a></li>
-          <li><a href="/service-areas/fremont-tiffin-fostoria-carey-lima/">Fremont, Sandusky, and Lima corridor</a></li>
-          <li><a href="/service-areas/west-northwest-ohio/">West and rural Northwest Ohio</a></li>
-          <li><a href="/service-areas/">All Northwest Ohio and Southeast Michigan service areas</a></li>
+          <li><a href="/service-areas/">Service areas: headquarters in Northwest Ohio, serving the United States</a></li>
         </ul>
-        <p>The agency is based in Bowling Green. Mail: P.O. Box 1271, Bowling Green, Ohio 43402. Phone: <a href="tel:+14194948450">419-494-8450</a>.</p>
       </div>
     </div>
   </section>
@@ -326,11 +392,9 @@ const serviceSchema = {
         <div class="deliverables__pricing">
           <div class="pricing-card glass-card">
             <span class="pricing-card__label">AI Website Package</span>
-            <div class="pricing-card__price">
-              <span class="pricing-card__currency">$</span>
-              <span class="pricing-card__amount">2,500</span>
-            </div>
-            <span class="pricing-card__starting">Starting at</span>
+            <p class="pricing-card__quote">
+              <a href="tel:+14194948450">Call 419-494-8450 for a custom quote</a>
+            </p>
             <div class="pricing-card__divider"></div>
             <ul class="pricing-card__highlights">
               <li>Up to 10 pages</li>
@@ -345,7 +409,7 @@ const serviceSchema = {
                 <path d="M5 12h14M12 5l7 7-7 7" />
               </svg>
             </a>
-            <p class="pricing-card__note">Custom quotes for larger sites and enterprise needs</p>
+            <p class="pricing-card__note">Share the pages, markets, and current site on the contact form.</p>
           </div>
         </div>
       </div>
@@ -377,7 +441,7 @@ const serviceSchema = {
     </div>
     <div class="container final-cta__inner">
       <h2 class="final-cta__title">Need a website built for <span class="gradient-text">AI search?</span></h2>
-      <p class="final-cta__body">Talk with Ammunition Media about a custom-coded AI website engineered for GEO and citation in AI answers.</p>
+      <p class="final-cta__body">Talk with Ammunition Media about a custom-coded AI website engineered for GEO and citation in AI answers. Call <a href="tel:+14194948450">419-494-8450</a> for a custom quote, or use the contact form.</p>
       <a href="/contact/" class="cta-button final-cta__button">
         <span>Ask about an AI website</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
@@ -454,6 +518,62 @@ const serviceSchema = {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
+  }
+
+  .geo-audience__header,
+  .geo-process__header {
+    text-align: center;
+    margin-bottom: var(--space-2xl);
+  }
+
+  .geo-audience__header h2,
+  .geo-process__header h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: var(--space-sm);
+  }
+
+  .geo-audience__subtitle,
+  .geo-process__subtitle {
+    font-size: 1.05rem;
+    color: var(--color-text-secondary);
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+
+  .geo-audience__grid,
+  .geo-process__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-md);
+  }
+
+  .geo-audience__card,
+  .geo-process__card {
+    padding: var(--space-lg);
+  }
+
+  .geo-audience__card h3,
+  .geo-process__card h3 {
+    font-size: 1.15rem;
+    margin-bottom: var(--space-sm);
+  }
+
+  .geo-audience__card p,
+  .geo-process__card p {
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+  }
+
+  .geo-process__number {
+    display: inline-block;
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--color-accent-solid);
+    letter-spacing: 0.1em;
+    margin-bottom: var(--space-sm);
   }
 
   .compare-table__header {
@@ -676,37 +796,15 @@ const serviceSchema = {
     margin-bottom: var(--space-md);
   }
 
-  .pricing-card__price {
-    display: flex;
-    align-items: flex-start;
-    justify-content: center;
-    gap: 0.15rem;
+  .pricing-card__quote {
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.5;
     margin-bottom: 0.25rem;
   }
 
-  .pricing-card__currency {
-    font-family: var(--font-heading);
-    font-size: 1.5rem;
-    font-weight: 600;
-    color: var(--color-text);
-    margin-top: 0.5rem;
-  }
-
-  .pricing-card__amount {
-    font-family: var(--font-heading);
-    font-size: 3.5rem;
-    font-weight: 700;
-    color: var(--color-navy);
-    background: none;
-    -webkit-text-fill-color: currentColor;
-    line-height: 1;
-  }
-
-  .pricing-card__starting {
-    font-size: 0.8rem;
-    color: var(--color-text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
+  .pricing-card__quote a {
+    color: var(--color-accent-solid);
   }
 
   .pricing-card__divider {
@@ -833,6 +931,11 @@ const serviceSchema = {
     margin-right: auto;
   }
 
+  .final-cta__body a {
+    color: #ffffff;
+    font-weight: 600;
+  }
+
   .final-cta__button {
     padding: 1.1rem 3rem;
     font-size: 1rem;
@@ -840,7 +943,9 @@ const serviceSchema = {
 
   @media (max-width: 968px) {
     .deliverables__grid,
-    .geo-faq__grid {
+    .geo-faq__grid,
+    .geo-audience__grid,
+    .geo-process__grid {
       grid-template-columns: 1fr;
     }
 

@@ -15,6 +15,8 @@ const navItems = [
 
 const servicesItems = [
   { label: 'All Services', href: '/services/' },
+  { label: 'AI Websites', href: '/ai-websites/' },
+  { label: 'AI Search Visibility', href: '/geo-website/' },
   { label: 'Programmatic Streaming', href: '/services/programmatic-streaming/' },
   { label: 'CTV and OTT', href: '/services/ctv-ott/' },
   { label: 'Streaming Audio', href: '/services/streaming-audio/' },
@@ -30,7 +32,10 @@ const companyItems = [
 ];
 
 const isServicesActive =
-  currentPath === '/services/' || currentPath.startsWith('/services/');
+  currentPath === '/services/' ||
+  currentPath.startsWith('/services/') ||
+  currentPath.startsWith('/ai-websites') ||
+  currentPath.startsWith('/geo-website');
 
 const isCompanyActive = companyItems.some(
   (item) => currentPath === item.href || currentPath.startsWith(item.href)

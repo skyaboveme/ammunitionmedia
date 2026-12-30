@@ -112,23 +112,37 @@ const philosophyBlocks = [
 ---
 
 <BaseLayout
-  title="Ammunition Media | AI Websites and Streaming Advertising in Northwest Ohio"
-  description="Ammunition Media is a Bowling Green, Ohio agency serving the Toledo area, Northwest Ohio, and clients nationwide. The work covers programmatic streaming advertising, AI search visibility, white-label agency access, and PESO public relations."
+  title="AI Website Design for U.S. Businesses | Ammunition Media"
+  description="Ammunition Media builds AI-optimized websites for U.S. businesses so ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot can read and cite the company. Streaming ads and PESO PR are also available nationwide. Call 419-494-8450 for a custom quote."
 >
   <Header slot="header" currentPath="/" />
 
   <Hero3D
-    title="Ammunition Media"
-    titleAccent="Streaming Ads and AI Search"
-    subtitle="Modern AdTech for Ambitious Brands"
-    description="Programmatic streaming advertising, AI search visibility, white-label agency access, and PESO public relations."
-    ctaText="Schedule Consultation"
-    ctaHref="/contact/"
+    title="AI Websites"
+    titleAccent="for U.S. Businesses"
+    subtitle="AI website design, streaming ads, and PESO PR"
+    description="Custom-coded AI websites built so ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot can read the company. Programmatic streaming advertising and PESO public relations are also available for businesses nationwide."
+    ctaText="Ask about an AI website"
+    ctaHref="/ai-websites/"
   />
 
+  <section class="ai-websites-lead section">
+    <div class="container">
+      <div class="ai-websites-lead__content reveal">
+        <h2>AI website design for <span class="gradient-text">U.S. businesses</span></h2>
+        <p>
+          Ammunition Media builds custom-coded AI websites for small and mid-size businesses across the United States. Each site is written and structured so AI search tools can read the company, the offer, and the markets served. Call 419-494-8450 for a custom quote.
+        </p>
+        <p>
+          Review the <a href="/ai-websites/">AI website design for U.S. businesses</a> page for the package, who it is for, the process, and nationwide delivery. If the current site needs a review first, request an <a href="/geo-website/">AI search visibility audit</a>. Call <a href="tel:+14194948450">419-494-8450</a> for a custom quote, or use the <a href="/contact/">contact form</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
   <ServiceGrid
-    title="What I "
-    titleAccent="Deliver"
+    title="Streaming and "
+    titleAccent="media services"
     services={digitalServices}
   />
 
@@ -139,28 +153,15 @@ const philosophyBlocks = [
   <section class="regional-focus section">
     <div class="container">
       <div class="regional-focus__content reveal">
-        <h2>Northwest Ohio, Southeast Michigan, <span class="gradient-text">and nationwide</span></h2>
+        <h2>Headquartered in Northwest Ohio, <span class="gradient-text">serving businesses nationwide</span></h2>
         <p>
-          Ammunition Media is based in Bowling Green and serves 30 named communities across Northwest Ohio and Southeast Michigan, plus clients nationwide.
+          Ammunition Media is headquartered in Bowling Green, Ohio, and serves businesses across the United States. Regional coverage for Northwest Ohio and Southeast Michigan remains available, including 30 named communities. Delivery for AI websites, streaming ads, and PESO PR can happen remotely.
         </p>
         <div class="regional-focus__links">
           <a href="/service-areas/">View service areas</a>
+          <a href="/ai-websites/">AI-optimized websites for U.S. businesses</a>
           <a href="/insights/ai-search-website-audit-guide/">Read the AI search audit guide</a>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="ai-websites-local section">
-    <div class="container">
-      <div class="ai-websites-local__content reveal">
-        <h2>AI Websites for Northwest Ohio Businesses</h2>
-        <p>
-          Ammunition Media builds custom-coded AI websites for businesses in Northwest Ohio, including Toledo and Bowling Green. Packages start at $2,500 and are built so AI search tools can read the company, the offer, and the towns served.
-        </p>
-        <p>
-          Review the <a href="/ai-websites/">AI website developer for Northwest Ohio businesses</a> page for the package, the WordPress comparison, and local coverage.
-        </p>
       </div>
     </div>
   </section>
@@ -198,10 +199,10 @@ const philosophyBlocks = [
       <div class="mesh-orb mesh-orb--pink final-cta__orb-2"></div>
     </div>
     <div class="container final-cta__inner">
-      <h2 class="final-cta__title">Ready to Enhance <span class="gradient-text">Your Reach?</span></h2>
-      <p class="final-cta__body">Let's build a data-driven advertising strategy that connects your brand with the right audience.</p>
+      <h2 class="final-cta__title">Need an AI website for <span class="gradient-text">a U.S. business?</span></h2>
+      <p class="final-cta__body">Share the company, the offer, and the markets you serve. Call <a href="tel:+14194948450">419-494-8450</a> for a custom quote, or use the contact form.</p>
       <a href="/contact/" class="cta-button final-cta__button">
-        <span>Schedule Consultation</span>
+        <span>Ask about an AI website</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
           <path d="M5 12h14M12 5l7 7-7 7" />
         </svg>
@@ -242,22 +243,22 @@ const philosophyBlocks = [
     font-weight: 600;
   }
 
-  .ai-websites-local__content {
+  .ai-websites-lead__content {
     max-width: 760px;
   }
 
-  .ai-websites-local h2 {
+  .ai-websites-lead h2 {
     font-size: clamp(1.8rem, 4vw, 2.6rem);
     margin-bottom: var(--space-md);
   }
 
-  .ai-websites-local p {
+  .ai-websites-lead p {
     color: var(--color-text-secondary);
     font-size: 1.05rem;
     margin-bottom: var(--space-md);
   }
 
-  .ai-websites-local a {
+  .ai-websites-lead a {
     color: var(--color-accent-solid);
     font-weight: 600;
   }
@@ -343,6 +344,11 @@ const philosophyBlocks = [
     max-width: 550px;
     margin-left: auto;
     margin-right: auto;
+  }
+
+  .final-cta__body a {
+    color: #ffffff;
+    font-weight: 600;
   }
 
   .final-cta__button {

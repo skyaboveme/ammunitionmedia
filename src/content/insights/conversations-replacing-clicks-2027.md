@@ -46,7 +46,7 @@ Right now, most local competitors have not built their websites for AI discovery
 
 ## See What AI Can Read on Your Site Today
 
-AI can only recommend what it can read. At AmmunitionMedia.AI, we help businesses across Bowling Green, the Toledo DMA, and Northwest Ohio build AI-ready website foundations designed to get cited, not just ranked.
+AI can only recommend what it can read. At AmmunitionMedia.AI, we help U.S. businesses, including companies in Bowling Green, the Toledo DMA, and Northwest Ohio, build AI-ready website foundations designed to get cited, not just ranked. Review [AI website design for U.S. businesses](/ai-websites/).
 
 Want to see where you stand? Request a **free AI-readiness check** of your current website. We will run your site through our visibility checks and send you a plain-English report showing what AI can read, what it cannot, and what to fix first. No cost, no obligation.
 
