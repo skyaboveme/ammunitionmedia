@@ -1,20 +1,25 @@
 # Ammunition Media
-> Programmatic streaming advertising, AI search visibility, white-label agency access, and PESO public relations
+> AI websites for U.S. businesses, plus programmatic streaming advertising and PESO public relations
 
-Ammunition Media is a digital advertising and media agency led by John Mark Rankins, Founder and Lead, Intelligence | Growth. The agency is based in Bowling Green, Ohio, serves the Toledo area and Northwest Ohio, and works with clients nationwide.
+Ammunition Media is a U.S. agency led by John Mark Rankins, Founder and Lead, Intelligence | Growth. The agency builds custom-coded AI websites for businesses across the United States. Ammunition Media is headquartered in Bowling Green, Ohio, and serves businesses nationwide. Programmatic streaming advertising, white-label agency access, and PESO public relations are also available.
 
-## AI Websites in Northwest Ohio
-Ammunition Media is a Bowling Green AI website developer. The agency builds custom-coded AI websites for Northwest Ohio businesses, including Toledo, Bowling Green, Perrysburg, Maumee, Sylvania, Findlay, Fremont, and Sandusky, starting at $2,500.
+## AI Websites for U.S. businesses
+The lead national offer is AI website design: custom-coded, AI-optimized websites engineered for Generative Engine Optimization and AI search visibility. These are developer-built sites, not generic AI template builders. Each site uses clean semantic HTML, structured JSON-LD schema, and clear entity signals so ChatGPT, Perplexity, Google AI Overviews, Gemini, Copilot, and similar systems can read the business.
+
 - AI Websites: https://ammunitionmedia.ai/ai-websites/
+- AI Search Visibility audit: https://ammunitionmedia.ai/geo-website/
+- Request a free quote on the form at https://ammunitionmedia.ai/ai-websites/#quote
+- Or call 419-494-8450
+- Contact form: https://ammunitionmedia.ai/contact/
+- Who it is for: small and mid-size U.S. businesses, professional services, healthcare, home services, auto, real estate, B2B, and agencies needing white-label delivery
+- Delivery is remote and nationwide
+
+Traditional SEO helps a page rank. GEO, or Generative Engine Optimization, structures the site so AI engines can understand the business in generated answers. The two work together.
+
+Regional city pages remain available:
 - AI Websites in Toledo: https://ammunitionmedia.ai/ai-websites/toledo/
 - AI Websites in Bowling Green: https://ammunitionmedia.ai/ai-websites/bowling-green/
 - AI Websites in Perrysburg: https://ammunitionmedia.ai/ai-websites/perrysburg/
-- Service areas hub: https://ammunitionmedia.ai/service-areas/
-- Greater Toledo and Suburbs: https://ammunitionmedia.ai/service-areas/greater-toledo/
-- Bowling Green, Wood County, and Findlay: https://ammunitionmedia.ai/service-areas/bowling-green-wood-county-findlay/
-- West and Rural Northwest Ohio: https://ammunitionmedia.ai/service-areas/west-northwest-ohio/
-- Fremont, Fostoria, Tiffin, Carey, Lima, and Sandusky: https://ammunitionmedia.ai/service-areas/fremont-tiffin-fostoria-carey-lima/
-- Southeast Michigan: https://ammunitionmedia.ai/service-areas/southeast-michigan/
 
 Website: https://ammunitionmedia.ai
 Email: johnmark@ammunition.media
@@ -27,10 +32,13 @@ Service areas: https://ammunitionmedia.ai/service-areas/
 
 Overview: https://ammunitionmedia.ai/services/
 
+### AI websites
+Details: https://ammunitionmedia.ai/ai-websites/
+
 ### Programmatic streaming
 Hub: https://ammunitionmedia.ai/services/programmatic-streaming/
 
-Ammunition Media plans programmatic streaming advertising across connected television, streaming audio, and supporting display.
+Ammunition Media plans programmatic streaming advertising across connected television, streaming audio, and supporting display for U.S. businesses.
 
 - CTV and OTT: https://ammunitionmedia.ai/services/ctv-ott/
   Streaming television ads on connected devices and OTT apps, planned around markets, audience, creative, and measurement.
@@ -54,7 +62,7 @@ Ammunition Media offers white-label programmatic and DSP access for agencies. Th
 
 ### PR, Events, and Influencer
 - PESO Public Relations: https://ammunitionmedia.ai/services/peso-pr/
-  The PESO model is Paid, Earned, Shared, and Owned media. PESO Model Public Relations covers those four media types, integrated with programmatic streaming advertising and AI search visibility. Grounded in Bowling Green, Toledo, Northwest Ohio, and Southeast Michigan, with remote nationwide reach.
+  The PESO model is Paid, Earned, Shared, and Owned media. PESO Model Public Relations covers those four media types, integrated with programmatic streaming advertising and AI search visibility. Available for businesses across the United States, with headquarters in Bowling Green, Ohio.
 - PESO Public Relations and Promotions: News releases, community relations, event management, editorial writing, on-air interview development, and charity and philanthropy.
 - Entertainment, Events, and Experiential: Celebrity endorsements, sports marketing, entertainment partnerships, experiential activations, live event production, and brand ambassador programs.
 - Influencer Marketing and Sponsorships: Influencer identification and vetting, campaign strategy and execution, sponsorship negotiation, content co-creation, and performance tracking.
@@ -73,19 +81,14 @@ Details: https://ammunitionmedia.ai/modern-media/
 
 Details: https://ammunitionmedia.ai/geo-website/
 
-Ammunition Media offers an AI visibility audit for B2B buyers and other organizations that want AI search tools to understand their services, locations, and entity details. The audit reviews page structure, schema, crawl files, and whether the site states clear business facts. It does not promise a citation timeline.
+Ammunition Media offers an AI visibility audit for U.S. businesses and other organizations that want AI search tools to understand their services, locations, and entity details. The audit reviews page structure, schema, crawl files, and whether the site states clear business facts. It does not promise a citation timeline. A new AI website build is a separate offer on https://ammunitionmedia.ai/ai-websites/.
 
 ## AI Websites
 
 Details: https://ammunitionmedia.ai/ai-websites/
-AI Websites in Toledo: https://ammunitionmedia.ai/ai-websites/toledo/
-AI Websites in Bowling Green: https://ammunitionmedia.ai/ai-websites/bowling-green/
-AI Websites in Perrysburg: https://ammunitionmedia.ai/ai-websites/perrysburg/
-Starting price: $2,500
+Request a free quote on the form. Or call 419-494-8450.
 
-Ammunition Media builds custom-coded, AI-ready websites engineered for Generative Engine Optimization and AI search visibility. These are developer-built sites, not generic AI template builders. Each site uses clean semantic HTML, structured JSON-LD schema, and clear entity signals so ChatGPT, Perplexity, Google AI Overviews, and similar systems can read the business.
-
-Traditional SEO helps a page rank. GEO, or Generative Engine Optimization, structures the site so AI engines can understand the business in generated answers. The two work together.
+Ammunition Media builds custom-coded, AI-ready websites engineered for Generative Engine Optimization and AI search visibility. These are developer-built sites, not generic AI template builders. Each site uses clean semantic HTML, structured JSON-LD schema, and clear entity signals so ChatGPT, Perplexity, Google AI Overviews, Gemini, Copilot, and similar systems can read the business.
 
 ### Package
 - Custom-coded, mobile-first website (up to 10 pages)
@@ -97,7 +100,8 @@ Traditional SEO helps a page rank. GEO, or Generative Engine Optimization, struc
 - Cloudflare deployment with global delivery
 - 30-day post-launch support
 - Typical delivery: 4 to 6 weeks
-- Custom quotes for larger sites and enterprise needs
+- Request a free quote on the form at https://ammunitionmedia.ai/ai-websites/#quote
+- Or call 419-494-8450
 
 ### Framework
 1. Technical architecture: semantic HTML5, JSON-LD schema, AI visibility manifests, sitemap, robots.txt, canonical URLs, mobile-first layout, and fast static delivery.
@@ -106,14 +110,15 @@ Traditional SEO helps a page rank. GEO, or Generative Engine Optimization, struc
 
 ### Frequently asked questions
 - What is an AI website? An AI website is a custom-coded site engineered so AI search engines can read the business. It uses semantic HTML, structured JSON-LD schema, clear entity data, and pages written to answer buyer questions. It is not a generic AI template builder.
-- Who should hire a website developer for an AI website? Businesses that want to be recommended in ChatGPT, Perplexity, Google AI Overviews, and similar tools need a developer who can build the technical foundation, not just a visual theme. Ammunition Media builds custom-coded AI websites for companies that want GEO and AI search visibility.
+- Who is AI website design for? Small and mid-size U.S. businesses, professional services, healthcare, home services, auto, real estate, B2B companies, and agencies that need white-label delivery.
+- Who should hire an AI website agency in the USA? Businesses that want to be recommended in ChatGPT, Perplexity, Google AI Overviews, Gemini, Copilot, and similar tools need a developer who can build the technical foundation, not just a visual theme. Ammunition Media builds custom-coded AI websites for U.S. companies that want GEO and AI search visibility.
 - How is this different from a WordPress site? WordPress sites often depend on themes and plugins for layout, schema, and speed. A custom-coded AI website keeps the HTML clean, the schema intentional, and the maintenance load smaller.
 - I already have SEO. Why do I need GEO? SEO helps a site rank in traditional search results. GEO structures the site so AI engines can understand the business in generated answers. The two work together.
+- How is the AI Websites page different from the AI search visibility audit? The AI Websites page is the custom-coded website build. The audit on https://ammunitionmedia.ai/geo-website/ reviews an existing site and recommends what to fix.
 - Can schema be added to an existing site? Schema helps, but it is one part of the system. Semantic HTML, page structure, entity details, and crawlable content also need to work together. Ammunition Media can retrofit a strong existing site or build a new one.
 - Do you use AI website builders or templates? No. These are custom-coded websites built by a developer.
-- Do you build AI websites for Toledo and Bowling Green businesses? Yes. Ammunition Media builds custom-coded AI websites for Toledo and Bowling Green businesses, plus other Northwest Ohio communities. The agency is based in Bowling Green, Ohio. Mail goes to P.O. Box 1271, Bowling Green, Ohio 43402. Call 419-494-8450 to start.
-- Who builds AI websites in Northwest Ohio? Ammunition Media, based in Bowling Green, Ohio, builds custom-coded AI websites for Northwest Ohio businesses. Packages start at $2,500. The current local focus covers 30 named communities across Northwest Ohio and Southeast Michigan.
-- How much does an AI website cost for a Northwest Ohio business? Custom-coded AI websites start at $2,500. That package covers up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery. Call 419-494-8450 or use the contact form for a larger site.
+- Do you build AI websites for businesses outside Ohio? Yes. Ammunition Media is headquartered in Bowling Green, Ohio, and builds AI websites for businesses across the United States. Delivery is remote by phone, video, and shared files. Mail goes to P.O. Box 1271, Bowling Green, Ohio 43402. Call 419-494-8450 to start.
+- How much does an AI-optimized website cost? Request a free quote on the form. Or call 419-494-8450. The package covers up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery.
 
 ## Process
 
@@ -148,9 +153,9 @@ Overview: https://ammunitionmedia.ai/industries/
 - Attorneys and Legal Services: https://ammunitionmedia.ai/industries/attorneys-legal/
   Brand-safe campaigns that help law firms reach people searching for counsel, using Connected TV, Digital Audio, and Programmatic Display.
 
-## Communities Served
+## Service areas
 
-Ammunition Media is based in Bowling Green, Ohio, and serves businesses across the Toledo area, Northwest Ohio, and Southeast Michigan, as well as clients nationwide.
+Ammunition Media is headquartered in Bowling Green, Ohio, and serves businesses across the United States. Regional coverage remains available for Northwest Ohio and Southeast Michigan. Future regional emphasis, named in plain text only: Ohio, Michigan, South Carolina, North Carolina, Texas, Florida, and California. This site does not publish thin per-state doorway pages.
 
 Service areas hub: https://ammunitionmedia.ai/service-areas/
 Greater Toledo and Suburbs: https://ammunitionmedia.ai/service-areas/greater-toledo/
@@ -209,6 +214,8 @@ What to expect after you reach out:
 
 ## Site Pages
 - Home: https://ammunitionmedia.ai/
+- AI Websites: https://ammunitionmedia.ai/ai-websites/
+- AI Search Visibility: https://ammunitionmedia.ai/geo-website/
 - Services: https://ammunitionmedia.ai/services/
 - Programmatic Streaming: https://ammunitionmedia.ai/services/programmatic-streaming/
 - CTV and OTT: https://ammunitionmedia.ai/services/ctv-ott/
@@ -216,8 +223,6 @@ What to expect after you reach out:
 - Addressable Display: https://ammunitionmedia.ai/services/addressable-display/
 - PESO PR: https://ammunitionmedia.ai/services/peso-pr/
 - White-Label Agency Access: https://ammunitionmedia.ai/white-label/
-- AI Search Visibility: https://ammunitionmedia.ai/geo-website/
-- AI Websites: https://ammunitionmedia.ai/ai-websites/
 - AI Websites in Toledo: https://ammunitionmedia.ai/ai-websites/toledo/
 - AI Websites in Bowling Green: https://ammunitionmedia.ai/ai-websites/bowling-green/
 - AI Websites in Perrysburg: https://ammunitionmedia.ai/ai-websites/perrysburg/

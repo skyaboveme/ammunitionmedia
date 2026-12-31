@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     question: 'Do you only serve these 30 communities?',
-    answer: 'No. The 30 communities are the current local focus. Ammunition Media also serves clients nationwide by remote engagement. Future phased regional pages may cover South Carolina, North Carolina, Texas, Florida, and California. Those state pages are not published yet.',
+    answer: 'No. Ammunition Media is headquartered in Northwest Ohio and serves businesses across the United States. The 30 communities are regional coverage. Future regional emphasis includes Ohio, Michigan, South Carolina, North Carolina, Texas, Florida, and California. Those states are named in plain text. This site does not publish thin per-state doorway pages.',
   },
   {
     question: 'Why are there five regional pages instead of a page for every town?',
@@ -33,8 +33,8 @@ const faqs = [
     answer: 'Find your county, open the matching regional cluster, then review services, AI websites, or the AI search visibility audit. Keep town names consistent on your own site as well.',
   },
   {
-    question: 'Who builds AI websites for Northwest Ohio businesses?',
-    answer: 'Ammunition Media, based in Bowling Green, Ohio, builds custom-coded AI websites for Northwest Ohio businesses. Packages start at $2,500. The current local focus covers 30 named communities. Call 419-494-8450.',
+    question: 'Who builds AI websites for U.S. businesses?',
+    answer: 'Ammunition Media, headquartered in Bowling Green, Ohio, builds custom-coded AI websites for businesses across the United States, including Northwest Ohio. Request a free quote on the form. Or call 419-494-8450.',
   },
 ];
 
@@ -51,16 +51,19 @@ const faqSchema = {
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: 'Northwest Ohio and Southeast Michigan Service Areas',
-  description: 'Programmatic streaming advertising and AI search visibility for 30 communities in Northwest Ohio and Southeast Michigan, plus clients nationwide.',
+  name: 'United States Service Areas',
+  description: 'AI websites, programmatic streaming advertising, and AI search visibility for businesses across the United States. Ammunition Media is headquartered in Northwest Ohio and also lists 30 communities in Northwest Ohio and Southeast Michigan.',
   provider: {
     '@type': 'Organization',
     '@id': 'https://ammunitionmedia.ai/#organization',
     name: 'Ammunition Media',
     url: 'https://ammunitionmedia.ai',
   },
-  areaServed: areaServedSchema(),
-  serviceType: 'Programmatic streaming advertising and AI search visibility',
+  areaServed: [
+    { '@type': 'Country', name: 'United States' },
+    ...areaServedSchema().filter((item) => item['@type'] !== 'Country'),
+  ],
+  serviceType: 'AI websites, programmatic streaming advertising, and AI search visibility',
   url: 'https://ammunitionmedia.ai/service-areas/',
 };
 
@@ -75,8 +78,8 @@ const orgAreaSchema = {
 ---
 
 <BaseLayout
-  title="Northwest Ohio Service Areas and AI Websites | Ammunition Media"
-  description="Ammunition Media serves 30 communities across Northwest Ohio and Southeast Michigan, plus clients nationwide. See the county list, regional clusters, AI websites, and how to start."
+  title="Service Areas: Serving U.S. Businesses Nationwide | Ammunition Media"
+  description="Ammunition Media is headquartered in Northwest Ohio and serves businesses across the United States. See nationwide coverage, regional clusters, and how to start. Request a free quote on the form. Or call 419-494-8450."
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(orgAreaSchema)} />
@@ -86,25 +89,28 @@ const orgAreaSchema = {
   <Header slot="header" currentPath="/service-areas/" />
 
   <Hero
-    title="Service"
-    titleAccent="Areas"
-    subtitle="Northwest Ohio, Southeast Michigan, and clients nationwide"
-    description="A practical hub for the 30 communities in the current local focus, with county grouping and links to five regional cluster pages."
+    title="Serving Businesses"
+    titleAccent="Across the United States"
+    subtitle="Headquartered in Northwest Ohio"
+    description="Ammunition Media serves businesses nationwide with AI websites, streaming ads, and PESO PR. Regional pages for Northwest Ohio and Southeast Michigan remain available."
     backgroundImage="/images/hero-services.webp"
-    ctaText="Schedule Consultation"
-    ctaHref="/contact/"
+    ctaText="Get a Free AI Website Quote"
+    ctaHref="/ai-websites/#quote"
+    secondaryCtaText="Or call 419-494-8450"
+    secondaryCtaHref="tel:+14194948450"
+    compactTitle={true}
     minHeight="70vh"
   />
 
   <section class="hub-intro section">
     <div class="container hub-narrow reveal">
-      <span class="section-label">Local focus</span>
-      <h2>Thirty communities, <span class="gradient-text">grouped by county</span></h2>
+      <span class="section-label">Nationwide coverage</span>
+      <h2>Serving businesses across the <span class="gradient-text">United States</span></h2>
       <p>
-        Ammunition Media is based in Bowling Green, Ohio. The current local service area covers {ohioCount} communities in Northwest Ohio and {michiganCount} communities in Southeast Michigan. That is {ohioCount + michiganCount} named places, listed below with county context.
+        Ammunition Media is headquartered in Bowling Green, Ohio, and serves businesses across the United States. AI website work, streaming advertising, and PESO PR can be delivered remotely by phone and video.
       </p>
       <p>
-        The agency also works with clients nationwide through remote planning, reporting, and website work. Future phased regional focus may include Ohio, Michigan, South Carolina, North Carolina, Texas, Florida, and California. This site does not yet publish dedicated pages for those other states.
+        Future regional emphasis includes Ohio, Michigan, South Carolina, North Carolina, Texas, Florida, and California. Those states are named here in plain text. This site does not publish thin per-state doorway pages.
       </p>
       <p>
         Mail: P.O. Box 1271, Bowling Green, Ohio 43402. Phone: <a href="tel:+14194948450">419-494-8450</a>.
@@ -115,17 +121,27 @@ const orgAreaSchema = {
   <section class="hub-ai-websites section" id="ai-websites">
     <div class="container hub-narrow reveal">
       <span class="section-label">AI websites</span>
-      <h2>AI websites for Northwest Ohio businesses</h2>
+      <h2>AI websites for U.S. businesses, including this region</h2>
       <p>
-        Ammunition Media builds custom-coded AI websites for businesses across this hub, including Toledo, Bowling Green, Perrysburg, Maumee, Sylvania, Findlay, Fremont, and Sandusky. Packages start at $2,500.
+        Ammunition Media builds custom-coded AI websites for businesses across the United States. Regional pages still cover Toledo, Bowling Green, Perrysburg, Maumee, Sylvania, Findlay, Fremont, and Sandusky. Request a free quote on the form. Or call 419-494-8450.
       </p>
       <p>
-        Open the matching regional page for local context, then review the
-        <a href="/ai-websites/">AI website developer for Northwest Ohio businesses</a>.
-        City pages for AI website work:
+        Review
+        <a href="/ai-websites/">AI website design for U.S. businesses</a>.
+        City pages for regional AI website work:
         <a href="/ai-websites/toledo/">Toledo</a>,
         <a href="/ai-websites/bowling-green/">Bowling Green</a>,
         and <a href="/ai-websites/perrysburg/">Perrysburg</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="hub-intro section">
+    <div class="container hub-narrow reveal">
+      <span class="section-label">Regional coverage</span>
+      <h2>Thirty communities, <span class="gradient-text">grouped by county</span></h2>
+      <p>
+        Regional coverage includes {ohioCount} communities in Northwest Ohio and {michiganCount} communities in Southeast Michigan. That is {ohioCount + michiganCount} named places, listed below with county context. These pages stay live for local searches. They are not the primary national offer.
       </p>
     </div>
   </section>
@@ -179,8 +195,8 @@ const orgAreaSchema = {
       </div>
       <div class="hub-links__grid">
         <a href="/ai-websites/" class="glass-card hub-card">
-          <h3>AI website developer for Northwest Ohio businesses</h3>
-          <p>Custom-coded websites starting at $2,500.</p>
+          <h3>AI website design for U.S. businesses</h3>
+          <p>Custom-coded AI-optimized websites. Request a free quote on the form. Or call 419-494-8450.</p>
         </a>
         <a href="/geo-website/" class="glass-card hub-card">
           <h3>AI Search Visibility</h3>

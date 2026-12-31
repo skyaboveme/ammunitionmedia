@@ -1,0 +1,226 @@
+---
+export interface Props {
+  formId?: string;
+  heading?: string;
+  submitLabel?: string;
+  subject?: string;
+  variant?: 'contact' | 'quote';
+}
+
+const {
+  formId = 'contact-form',
+  heading = 'Send a Message',
+  submitLabel = 'Send Message',
+  subject = 'New Contact - Ammunition Media',
+  variant = 'contact',
+} = Astro.props;
+
+const isQuote = variant === 'quote';
+---
+
+<div class="lead-form glass-card">
+  <h2>{heading}</h2>
+  <form
+    id={formId}
+    data-lead-form
+    action="https://formsubmit.co/johnmark@ammunition.media"
+    method="POST"
+    class="lead-form__form"
+  >
+    <input type="hidden" name="_subject" value={subject} />
+    <input type="hidden" name="_captcha" value="false" />
+    <input type="hidden" name="_template" value="box" />
+    <input type="text" name="_honey" style="display:none" />
+    <input type="hidden" name="_next" class="lead-form__next" value="https://ammunitionmedia.ai/thank-you/" />
+
+    <div class="lead-form__row">
+      <div class="lead-form__group">
+        <label for={`${formId}-name`}>Full Name <span class="required">*</span></label>
+        <input type="text" id={`${formId}-name`} name="name" required placeholder="John Smith" />
+      </div>
+      <div class="lead-form__group">
+        <label for={`${formId}-email`}>Email <span class="required">*</span></label>
+        <input type="email" id={`${formId}-email`} name="email" required placeholder="john@company.com" />
+      </div>
+    </div>
+
+    <div class="lead-form__row">
+      <div class="lead-form__group">
+        <label for={`${formId}-company`}>{isQuote ? 'Business' : 'Company'} {isQuote && <span class="required">*</span>}</label>
+        <input
+          type="text"
+          id={`${formId}-company`}
+          name="company"
+          required={isQuote}
+          placeholder="Acme Corp"
+        />
+      </div>
+      <div class="lead-form__group">
+        <label for={`${formId}-phone`}>Phone <span class="lead-form__optional">optional</span></label>
+        <input type="tel" id={`${formId}-phone`} name="phone" placeholder="419-494-8450" />
+      </div>
+    </div>
+
+    {isQuote ? (
+      <div class="lead-form__group">
+        <label for={`${formId}-website`}>Website URL <span class="lead-form__optional">optional</span></label>
+        <input type="url" id={`${formId}-website`} name="website" placeholder="https://example.com" />
+      </div>
+    ) : (
+      <div class="lead-form__row">
+        <div class="lead-form__group">
+          <label for={`${formId}-website`}>Website URL <span class="lead-form__optional">optional</span></label>
+          <input type="url" id={`${formId}-website`} name="website" placeholder="https://example.com" />
+        </div>
+        <div class="lead-form__group">
+          <label for={`${formId}-budget`}>Monthly Budget Range</label>
+          <select id={`${formId}-budget`} name="budget">
+            <option value="" disabled selected>Select a range</option>
+            <option value="Under $5,000">Under $5,000</option>
+            <option value="$5,000 - $15,000">$5,000 - $15,000</option>
+            <option value="$15,000 - $50,000">$15,000 - $50,000</option>
+            <option value="$50,000 - $100,000">$50,000 - $100,000</option>
+            <option value="$100,000+">$100,000+</option>
+          </select>
+        </div>
+      </div>
+    )}
+
+    <div class="lead-form__group">
+      <label for={`${formId}-message`}>
+        {isQuote ? 'Short message' : 'Tell Me About Your Goals'} <span class="required">*</span>
+      </label>
+      <textarea
+        id={`${formId}-message`}
+        name="message"
+        rows={isQuote ? 4 : 5}
+        required
+        placeholder={isQuote
+          ? 'Share the business, the current website, and what you want the new site to do.'
+          : 'What channels are you interested in? What does success look like for your brand?'}
+      ></textarea>
+    </div>
+
+    <button type="submit" class="cta-button lead-form__submit">
+      <span>{submitLabel}</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
+        <path d="M22 2L11 13" /><path d="M22 2l-7 20-4-9-9-4 20-7z" />
+      </svg>
+    </button>
+    <p class="lead-form__phone">
+      Or call <a href="tel:+14194948450">419-494-8450</a>
+    </p>
+  </form>
+</div>
+
+<script>
+  document.querySelectorAll('.lead-form__next').forEach((field) => {
+    if (field instanceof HTMLInputElement) {
+      field.value = `${window.location.origin}/thank-you/`;
+    }
+  });
+</script>
+
+<style>
+  .lead-form {
+    padding: var(--space-xl);
+  }
+
+  .lead-form h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    margin-bottom: var(--space-lg);
+  }
+
+  .lead-form__row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-md);
+  }
+
+  .lead-form__group {
+    margin-bottom: var(--space-md);
+  }
+
+  .lead-form__group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.02em;
+  }
+
+  .required {
+    color: var(--color-accent-end);
+  }
+
+  .lead-form__optional {
+    font-weight: 400;
+    color: var(--color-text-muted);
+  }
+
+  .lead-form__group input,
+  .lead-form__group select,
+  .lead-form__group textarea {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+    outline: none;
+  }
+
+  .lead-form__group input::placeholder,
+  .lead-form__group textarea::placeholder {
+    color: var(--color-text-muted);
+  }
+
+  .lead-form__group input:focus,
+  .lead-form__group select:focus,
+  .lead-form__group textarea:focus {
+    border-color: var(--color-accent-start);
+    box-shadow: 0 0 0 3px rgba(31, 95, 191, 0.18);
+  }
+
+  .lead-form__group select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%234b5a70' viewBox='0 0 16 16'%3E%3Cpath d='M1.5 5.5l6.5 6.5 6.5-6.5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    padding-right: 2.5rem;
+  }
+
+  .lead-form__group textarea {
+    resize: vertical;
+    min-height: 120px;
+  }
+
+  .lead-form__submit {
+    width: 100%;
+    margin-top: var(--space-sm);
+    padding: 1rem;
+    font-size: 1rem;
+  }
+
+  .lead-form__phone {
+    margin: 0.85rem 0 0;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+  }
+
+  .lead-form__phone a {
+    color: var(--color-accent-solid);
+    font-weight: 600;
+  }
+
+  @media (max-width: 600px) {
+    .lead-form__row {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

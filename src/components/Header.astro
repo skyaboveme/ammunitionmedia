@@ -6,6 +6,7 @@ export interface Props {
 }
 
 const { currentPath } = Astro.props;
+const isHome = currentPath === '/';
 
 const navItems = [
   { label: 'AI Websites', href: '/ai-websites/' },
@@ -13,14 +14,25 @@ const navItems = [
   { label: 'Insights', href: '/insights/' },
 ];
 
-const servicesItems = [
-  { label: 'All Services', href: '/services/' },
-  { label: 'Programmatic Streaming', href: '/services/programmatic-streaming/' },
-  { label: 'CTV and OTT', href: '/services/ctv-ott/' },
-  { label: 'Streaming Audio', href: '/services/streaming-audio/' },
-  { label: 'Addressable Display', href: '/services/addressable-display/' },
-  { label: 'PESO PR', href: '/services/peso-pr/' },
-];
+const servicesItems = isHome
+  ? [
+      { label: 'All Services', href: '/services/' },
+      { label: 'Programmatic Streaming', href: '/services/programmatic-streaming/' },
+      { label: 'CTV and OTT', href: '/services/ctv-ott/' },
+      { label: 'Streaming Audio', href: '/services/streaming-audio/' },
+      { label: 'Addressable Display', href: '/services/addressable-display/' },
+      { label: 'PESO PR', href: '/services/peso-pr/' },
+    ]
+  : [
+      { label: 'All Services', href: '/services/' },
+      { label: 'AI Websites', href: '/ai-websites/' },
+      { label: 'AI Search Visibility', href: '/geo-website/' },
+      { label: 'Programmatic Streaming', href: '/services/programmatic-streaming/' },
+      { label: 'CTV and OTT', href: '/services/ctv-ott/' },
+      { label: 'Streaming Audio', href: '/services/streaming-audio/' },
+      { label: 'Addressable Display', href: '/services/addressable-display/' },
+      { label: 'PESO PR', href: '/services/peso-pr/' },
+    ];
 
 const companyItems = [
   { label: 'About', href: '/about/' },
@@ -29,8 +41,12 @@ const companyItems = [
   { label: 'Contact', href: '/contact/' },
 ];
 
-const isServicesActive =
-  currentPath === '/services/' || currentPath.startsWith('/services/');
+const isServicesActive = isHome
+  ? currentPath === '/services/' || currentPath.startsWith('/services/')
+  : currentPath === '/services/' ||
+    currentPath.startsWith('/services/') ||
+    currentPath.startsWith('/ai-websites') ||
+    currentPath.startsWith('/geo-website');
 
 const isCompanyActive = companyItems.some(
   (item) => currentPath === item.href || currentPath.startsWith(item.href)
@@ -150,7 +166,7 @@ const isCompanyActive = companyItems.some(
       </a>
 
       <a href="/contact/" class="header__cta">
-        <span>Get Started</span>
+        <span>{isHome ? 'Get Started' : 'Get a Free Quote'}</span>
       </a>
     </div>
 

@@ -13,7 +13,7 @@ export interface Props {
 
 const {
   title,
-  description = 'Ammunition Media is a Bowling Green, Ohio agency serving the Toledo area, Northwest Ohio, and clients nationwide with programmatic streaming advertising, AI search visibility, white-label agency access, and PESO public relations.',
+  description = 'Ammunition Media builds AI websites for U.S. businesses and also offers programmatic streaming advertising, AI search visibility, white-label agency access, and PESO public relations. Headquartered in Bowling Green, Ohio, serving businesses nationwide.',
   ogImage = '/images/logo.png',
   canonicalUrl,
   type = 'website',
@@ -88,7 +88,7 @@ const orgSchema = {
   url: siteUrl,
   logo: `${siteUrl}/images/logo.png`,
   slogan: 'Modern AdTech for Ambitious Brands',
-  description: 'Ammunition Media is a data-driven digital advertising agency specializing in Connected Television (CTV), Digital Audio, Programmatic Display, Identity Resolution, Digital Out of Home (DOOH), and Retail Media Networks. Ammunition Media delivers AI-ready GEO websites and full-funnel media strategies for ambitious brands.',
+  description: 'Ammunition Media builds custom-coded AI websites for U.S. businesses so ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot can read and cite the company. The agency also plans Connected Television (CTV), Digital Audio, Programmatic Display, Identity Resolution, Digital Out of Home (DOOH), Retail Media Networks, and PESO public relations. Headquartered in Bowling Green, Ohio, serving businesses nationwide.',
   founder: {
     '@type': 'Person',
     '@id': `${siteUrl}/#founder`,
@@ -106,39 +106,7 @@ const orgSchema = {
     contactType: 'sales',
     availableLanguage: 'English',
   },
-  areaServed: [
-    { '@type': 'Country', name: 'United States' },
-    { '@type': 'City', name: 'Toledo', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Sylvania', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Maumee', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Monclova', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Perrysburg', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Bowling Green', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Findlay', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Fremont', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Defiance', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Napoleon', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Wauseon', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Delta', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Swanton', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'North Baltimore', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Fostoria', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Tiffin', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Carey', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Berkey', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Archbold', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Stryker', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Ottawa', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Lima', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'City', name: 'Temperance', addressRegion: 'MI', addressCountry: 'US' },
-    { '@type': 'City', name: 'Lambertville', addressRegion: 'MI', addressCountry: 'US' },
-    { '@type': 'City', name: 'Erie', addressRegion: 'MI', addressCountry: 'US' },
-    { '@type': 'AdministrativeArea', name: 'Bedford Township', addressRegion: 'MI', addressCountry: 'US' },
-    { '@type': 'City', name: 'Blissfield', addressRegion: 'MI', addressCountry: 'US' },
-    { '@type': 'City', name: 'Adrian', addressRegion: 'MI', addressCountry: 'US' },
-    { '@type': 'City', name: 'Tecumseh', addressRegion: 'MI', addressCountry: 'US' },
-    { '@type': 'City', name: 'Ottawa Lake', addressRegion: 'MI', addressCountry: 'US' },
-  ],
+  areaServed: { '@type': 'Country', name: 'United States' },
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'P.O. Box 1271',
@@ -160,13 +128,14 @@ const orgSchema = {
     '@type': 'OfferCatalog',
     name: 'Ammunition Media Services',
     itemListElement: [
+      { '@type': 'Service', name: 'AI Websites', description: 'Custom-coded, AI-optimized websites for U.S. businesses, engineered for Generative Engine Optimization and AI search visibility. Request a free quote on the form.' },
       { '@type': 'Service', name: 'Connected Television (CTV)', description: 'Streaming TV ads with household-level precision and cross-screen attribution' },
       { '@type': 'Service', name: 'Digital Audio', description: 'Podcast and streaming music advertising with dynamic insertion' },
       { '@type': 'Service', name: 'Programmatic Display, Native & Video', description: 'Real-time bidding, contextual targeting, and cross-device reach' },
       { '@type': 'Service', name: 'Identity Resolution', description: 'Cross-device matching, cookie-free solutions, and unified customer view' },
       { '@type': 'Service', name: 'Digital Out of Home (DOOH)', description: 'Programmatic billboard ads, location-based targeting' },
       { '@type': 'Service', name: 'Retail Media Networks', description: 'Shopper marketing, first-party retail data, and closed-loop attribution' },
-      { '@type': 'Service', name: 'AI Websites', description: 'Custom-coded, AI-ready websites engineered for Generative Engine Optimization and AI search visibility, starting at $2,500', offers: { '@type': 'Offer', price: '2500', priceCurrency: 'USD' } },
+      { '@type': 'Service', name: 'PESO Public Relations', description: 'Paid, Earned, Shared, and Owned media planned with streaming advertising and AI search visibility' },
     ],
   },
   sameAs: [
@@ -319,6 +288,8 @@ const webSiteSchema = {
       <slot />
     </main>
     <slot name="footer" />
+    <!-- Reserved mount point for a future chat widget. Do not add a chat script until requested. -->
+    <div id="chat-widget-root" hidden></div>
 
     <!-- Cloudflare Web Analytics beacon. auto_install: true is currently set in Cloudflare.
          John: please confirm in PR review whether we should toggle auto_install to false in the Cloudflare Dashboard
@@ -439,22 +410,25 @@ const webSiteSchema = {
           var pending = storageGet('am_contact_form_submit') === '1';
           var ref = referrerInfo();
           var fromContact = /\/contact\/?$/.test(ref.path);
+          var fromQuotePage = /\/ai-websites\/?$/.test(ref.path);
           var fromFormSubmit = hostMatches(ref.host.replace(/^www\./, ''), 'formsubmit.co');
-          if (!pending && !fromContact && !fromFormSubmit) return;
+          if (!pending && !fromContact && !fromQuotePage && !fromFormSubmit) return;
           sendEvent('generate_lead', { method: 'contact_form' });
           storageSet('am_generate_lead_sent', '1');
           storageRemove('am_contact_form_submit');
         }
 
         function bindContactForm() {
-          if (!isContact()) return;
-          var form = document.getElementById('contact-form');
-          if (!form || form.getAttribute('data-am-tracked') === '1') return;
-          form.setAttribute('data-am-tracked', '1');
-          form.addEventListener('submit', function () {
-            storageSet('am_contact_form_submit', '1');
-            sendEvent('contact_form_submit', { page_path: pathName() });
-          });
+          var forms = document.querySelectorAll('form[data-lead-form], #contact-form');
+          for (var i = 0; i < forms.length; i++) {
+            var form = forms[i];
+            if (!form || form.getAttribute('data-am-tracked') === '1') continue;
+            form.setAttribute('data-am-tracked', '1');
+            form.addEventListener('submit', function () {
+              storageSet('am_contact_form_submit', '1');
+              sendEvent('contact_form_submit', { page_path: pathName() });
+            });
+          }
         }
 
         function bindPhoneClicks() {

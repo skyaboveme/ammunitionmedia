@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Hero from '../components/Hero.astro';
+import LeadForm from '../components/LeadForm.astro';
 ---
 
 <BaseLayout
@@ -15,7 +16,7 @@ import Hero from '../components/Hero.astro';
     title="Get In"
     titleAccent="Touch"
     subtitle="Let's Build Something Great"
-    description="Ready to turn your advertising into a revenue engine? Share your goals and I will follow up."
+    description="Ask about an AI website, streaming ads, or PESO PR. Share your goals on the form and I will follow up. Or call 419-494-8450."
     backgroundImage="/images/hero-contact.webp"
   />
 
@@ -23,64 +24,14 @@ import Hero from '../components/Hero.astro';
   <section class="contact section">
     <div class="container">
       <div class="contact__grid">
-        <!-- Form -->
-        <div class="contact__form-wrap glass-card reveal">
-          <h2>Send a <span class="gradient-text">Message</span></h2>
-
-          <form
-            id="contact-form"
-            action="https://formsubmit.co/johnmark@ammunition.media"
-            method="POST"
-            class="contact__form"
-          >
-            <!-- FormSubmit config -->
-            <input type="hidden" name="_subject" value="New Contact - Ammunition Media">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_template" value="box">
-            <input type="text" name="_honey" style="display:none">
-            <input type="hidden" name="_next" id="form-next" value="https://ammunitionmedia.ai/thank-you/">
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="name">Full Name <span class="required">*</span></label>
-                <input type="text" id="name" name="name" required placeholder="John Smith" />
-              </div>
-              <div class="form-group">
-                <label for="email">Email <span class="required">*</span></label>
-                <input type="email" id="email" name="email" required placeholder="john@company.com" />
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="company">Company</label>
-                <input type="text" id="company" name="company" placeholder="Acme Corp" />
-              </div>
-              <div class="form-group">
-                <label for="budget">Monthly Budget Range</label>
-                <select id="budget" name="budget">
-                  <option value="" disabled selected>Select a range</option>
-                  <option value="Under $5,000">Under $5,000</option>
-                  <option value="$5,000 - $15,000">$5,000 - $15,000</option>
-                  <option value="$15,000 - $50,000">$15,000 - $50,000</option>
-                  <option value="$50,000 - $100,000">$50,000 - $100,000</option>
-                  <option value="$100,000+">$100,000+</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="message">Tell Me About Your Goals <span class="required">*</span></label>
-              <textarea id="message" name="message" rows="5" required placeholder="What channels are you interested in? What does success look like for your brand?"></textarea>
-            </div>
-
-            <button type="submit" class="cta-button contact__submit">
-              <span>Send Message</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
-                <path d="M22 2L11 13" /><path d="M22 2l-7 20-4-9-9-4 20-7z" />
-              </svg>
-            </button>
-          </form>
+        <div class="contact__form-wrap reveal">
+          <LeadForm
+            formId="contact-form"
+            heading="Send a Message"
+            submitLabel="Get a Free Quote"
+            subject="New Contact - Ammunition Media"
+            variant="contact"
+          />
         </div>
 
         <!-- Contact Info -->
@@ -152,13 +103,6 @@ import Hero from '../components/Hero.astro';
   <Footer slot="footer" />
 </BaseLayout>
 
-<script>
-  const nextField = document.getElementById('form-next') as HTMLInputElement | null;
-  if (nextField) {
-    nextField.value = `${window.location.origin}/thank-you/`;
-  }
-</script>
-
 <style>
   /* Grid */
   .contact__grid {
@@ -166,91 +110,6 @@ import Hero from '../components/Hero.astro';
     grid-template-columns: 1.2fr 0.8fr;
     gap: var(--space-xl);
     align-items: start;
-  }
-
-  /* Form Card */
-  .contact__form-wrap {
-    padding: var(--space-xl);
-  }
-
-  .contact__form-wrap h2 {
-    font-size: clamp(1.5rem, 3vw, 2rem);
-    margin-bottom: var(--space-lg);
-  }
-
-  .form-row {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-md);
-  }
-
-  .form-group {
-    margin-bottom: var(--space-md);
-  }
-
-  .form-group label {
-    display: block;
-    font-size: 0.85rem;
-    font-weight: 500;
-    color: var(--color-text-secondary);
-    margin-bottom: 0.4rem;
-    letter-spacing: 0.02em;
-  }
-
-  .required {
-    color: var(--color-accent-end);
-  }
-
-  .form-group input,
-  .form-group select,
-  .form-group textarea {
-    width: 100%;
-    padding: 0.85rem 1rem;
-    background: #ffffff;
-    border: 1px solid var(--color-border);
-    border-radius: 10px;
-    color: var(--color-text);
-    font-family: var(--font-body);
-    font-size: 0.95rem;
-    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
-    outline: none;
-  }
-
-  .form-group input::placeholder,
-  .form-group textarea::placeholder {
-    color: var(--color-text-muted);
-  }
-
-  .form-group input:focus,
-  .form-group select:focus,
-  .form-group textarea:focus {
-    border-color: var(--color-accent-start);
-    box-shadow: 0 0 0 3px rgba(31, 95, 191, 0.18);
-  }
-
-  .form-group select {
-    appearance: none;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%234b5a70' viewBox='0 0 16 16'%3E%3Cpath d='M1.5 5.5l6.5 6.5 6.5-6.5'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: right 1rem center;
-    padding-right: 2.5rem;
-  }
-
-  .form-group select option {
-    background: var(--color-surface);
-    color: var(--color-text);
-  }
-
-  .form-group textarea {
-    resize: vertical;
-    min-height: 120px;
-  }
-
-  .contact__submit {
-    width: 100%;
-    margin-top: var(--space-sm);
-    padding: 1rem;
-    font-size: 1rem;
   }
 
   /* Info Cards */
@@ -329,12 +188,6 @@ import Hero from '../components/Hero.astro';
   /* Responsive */
   @media (max-width: 968px) {
     .contact__grid {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  @media (max-width: 600px) {
-    .form-row {
       grid-template-columns: 1fr;
     }
   }

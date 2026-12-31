@@ -69,7 +69,10 @@ const {
           </a>
         )}
         {secondaryCtaText && secondaryCtaHref && (
-          <a href={secondaryCtaHref} class="hero__cta-secondary">
+          <a
+            href={secondaryCtaHref}
+            class:list={['hero__cta-secondary', { 'hero__cta-phone': secondaryCtaHref.startsWith('tel:') }]}
+          >
             {secondaryCtaText}
           </a>
         )}
@@ -244,6 +247,22 @@ const {
     color: #ffffff;
     border-color: rgba(255, 255, 255, 0.7);
     background: rgba(255, 255, 255, 0.12);
+  }
+
+  .hero__cta-phone {
+    min-height: auto;
+    padding: 0.25rem 0;
+    border: none;
+    background: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-on-dark-secondary);
+  }
+
+  .hero__cta-phone:hover {
+    color: #ffffff;
+    border: none;
+    background: none;
   }
 
   /* Scroll indicator */

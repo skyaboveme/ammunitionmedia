@@ -102,9 +102,9 @@ const { industry } = Astro.props;
     </div>
     <div class="container final-cta__inner">
       <h2 class="final-cta__title">Ready to Grow Your <span class="gradient-text">{industry.title}</span> Brand?</h2>
-      <p class="final-cta__body">Let's build a custom media strategy tailored to your industry's unique challenges and opportunities.</p>
+      <p class="final-cta__body">Need an AI website or a media plan for this industry? Review <a href="/ai-websites/">AI website design for U.S. businesses</a>, then share your goals.</p>
       <a href="/contact/" class="cta-button final-cta__button">
-        <span>Schedule Consultation</span>
+        <span>Get a Free AI Website Quote</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
           <path d="M5 12h14M12 5l7 7-7 7" />
         </svg>
@@ -262,6 +262,7 @@ const { industry } = Astro.props;
   .final-cta__inner { position: relative; z-index: 1; max-width: 700px; }
   .final-cta__title { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: var(--space-md); }
   .final-cta__body { font-size: 1.05rem; color: var(--color-on-dark-secondary); margin-bottom: var(--space-xl); max-width: 550px; margin-left: auto; margin-right: auto; }
+  .final-cta__body a { color: #ffffff; font-weight: 600; }
   .final-cta__button { padding: 1.1rem 3rem; font-size: 1rem; }
 
   @media (max-width: 768px) {

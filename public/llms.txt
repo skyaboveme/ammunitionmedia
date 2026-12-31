@@ -1,31 +1,37 @@
 # Ammunition Media
-> Programmatic streaming advertising, AI search visibility, white-label agency access, and PESO public relations
+> AI websites for U.S. businesses, plus programmatic streaming advertising and PESO public relations
 
-## AI Websites in Northwest Ohio
-Ammunition Media is a Bowling Green AI website developer. The agency builds custom-coded AI websites for Northwest Ohio businesses, including Toledo and Bowling Green, starting at $2,500.
+## Entity summary
+Ammunition Media is a U.S. agency led by John Mark Rankins, Founder and Lead, Intelligence | Growth. The agency builds custom-coded AI websites for businesses across the United States so ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot can read and cite the company. Ammunition Media is headquartered in Bowling Green, Ohio, and serves businesses nationwide. Programmatic streaming advertising, white-label agency access, and PESO public relations are also available.
+
+## AI Websites for U.S. businesses
+The lead national offer is AI website design: custom-coded, AI-optimized websites for ChatGPT and AI search. These are developer-built sites, not generic AI template builders.
 - AI Websites: https://ammunitionmedia.ai/ai-websites/
-- AI Websites in Toledo: https://ammunitionmedia.ai/ai-websites/toledo/
-- AI Websites in Bowling Green: https://ammunitionmedia.ai/ai-websites/bowling-green/
-- AI Websites in Perrysburg: https://ammunitionmedia.ai/ai-websites/perrysburg/
-- Service areas hub: https://ammunitionmedia.ai/service-areas/
-- Greater Toledo and Suburbs: https://ammunitionmedia.ai/service-areas/greater-toledo/
-- Bowling Green, Wood County, and Findlay: https://ammunitionmedia.ai/service-areas/bowling-green-wood-county-findlay/
-- West and Rural Northwest Ohio: https://ammunitionmedia.ai/service-areas/west-northwest-ohio/
-- Fremont, Fostoria, Tiffin, Carey, Lima, and Sandusky: https://ammunitionmedia.ai/service-areas/fremont-tiffin-fostoria-carey-lima/
-- Southeast Michigan: https://ammunitionmedia.ai/service-areas/southeast-michigan/
+- AI Search Visibility audit for existing sites: https://ammunitionmedia.ai/geo-website/
+- Request a free quote on the form at https://ammunitionmedia.ai/ai-websites/#quote
+- Or call 419-494-8450
+- Contact form: https://ammunitionmedia.ai/contact/
+- Package includes up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery
+- Who it is for: small and mid-size U.S. businesses, professional services, healthcare, home services, auto, real estate, B2B, and agencies needing white-label delivery
+- Delivery is remote and nationwide
 
 ## About
-Ammunition Media is a digital advertising and media agency led by John Mark Rankins, Founder and Lead, Intelligence | Growth. The agency plans programmatic streaming advertising, AI search visibility work, white-label programmatic access for agencies, and PESO public relations.
+Ammunition Media plans AI websites, programmatic streaming advertising, AI search visibility work, white-label programmatic access for agencies, and PESO public relations.
 
 ## Locations
-- P.O. Box 1271, Bowling Green, Ohio 43402
-- Serving the Toledo area, Northwest Ohio, and Southeast Michigan, plus clients nationwide
+- Headquarters and mailing address: P.O. Box 1271, Bowling Green, Ohio 43402
+- Serving businesses across the United States
+- Regional coverage remains available for Northwest Ohio and Southeast Michigan
+- Future regional emphasis, named in plain text only: Ohio, Michigan, South Carolina, North Carolina, Texas, Florida, and California
 - Service areas hub: https://ammunitionmedia.ai/service-areas/
 - Greater Toledo and Suburbs: https://ammunitionmedia.ai/service-areas/greater-toledo/
 - Bowling Green, Wood County, and Findlay: https://ammunitionmedia.ai/service-areas/bowling-green-wood-county-findlay/
 - West and Rural Northwest Ohio: https://ammunitionmedia.ai/service-areas/west-northwest-ohio/
 - Fremont, Fostoria, Tiffin, Carey, and Lima: https://ammunitionmedia.ai/service-areas/fremont-tiffin-fostoria-carey-lima/
 - Southeast Michigan: https://ammunitionmedia.ai/service-areas/southeast-michigan/
+- AI Websites in Toledo: https://ammunitionmedia.ai/ai-websites/toledo/
+- AI Websites in Bowling Green: https://ammunitionmedia.ai/ai-websites/bowling-green/
+- AI Websites in Perrysburg: https://ammunitionmedia.ai/ai-websites/perrysburg/
 
 ## Contact
 - Email: johnmark@ammunition.media
@@ -35,6 +41,10 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 - Contact page: https://ammunitionmedia.ai/contact/
 
 ## Services
+
+### AI websites and AI search
+- Custom-coded AI websites: https://ammunitionmedia.ai/ai-websites/
+- AI visibility audit: https://ammunitionmedia.ai/geo-website/
 
 ### Programmatic streaming
 - Hub: https://ammunitionmedia.ai/services/programmatic-streaming/
@@ -50,14 +60,6 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 - Identity Resolution: Cross-device matching and a unified customer view
 - Digital Out of Home (DOOH): Programmatic billboard ads and location-based targeting
 - Retail Media Networks: Shopper marketing and first-party retail data
-
-### AI search visibility
-- AI visibility audit: https://ammunitionmedia.ai/geo-website/
-- Custom-coded AI websites starting at $2,500: https://ammunitionmedia.ai/ai-websites/
-- AI Websites in Toledo: https://ammunitionmedia.ai/ai-websites/toledo/
-- AI Websites in Bowling Green: https://ammunitionmedia.ai/ai-websites/bowling-green/
-- AI Websites in Perrysburg: https://ammunitionmedia.ai/ai-websites/perrysburg/
-- Package includes up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery
 
 ### PR and Promotions
 - PESO Public Relations: https://ammunitionmedia.ai/services/peso-pr/
@@ -91,7 +93,7 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 - [Travel and Tourism](https://ammunitionmedia.ai/industries/travel-tourism/)
 - [Attorneys and Legal Services](https://ammunitionmedia.ai/industries/attorneys-legal/)
 
-## Communities Served
+## Regional communities
 
 ### Northwest Ohio
 - Toledo, OH
@@ -129,6 +131,8 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 
 ## Pages
 - [Home](https://ammunitionmedia.ai/)
+- [AI Websites](https://ammunitionmedia.ai/ai-websites/)
+- [AI Search Visibility](https://ammunitionmedia.ai/geo-website/)
 - [Services](https://ammunitionmedia.ai/services/)
 - [Programmatic Streaming](https://ammunitionmedia.ai/services/programmatic-streaming/)
 - [CTV and OTT](https://ammunitionmedia.ai/services/ctv-ott/)
@@ -136,8 +140,6 @@ Ammunition Media is a digital advertising and media agency led by John Mark Rank
 - [Addressable Display](https://ammunitionmedia.ai/services/addressable-display/)
 - [PESO PR](https://ammunitionmedia.ai/services/peso-pr/)
 - [White-Label Agency Access](https://ammunitionmedia.ai/white-label/)
-- [AI Search Visibility](https://ammunitionmedia.ai/geo-website/)
-- [AI Websites](https://ammunitionmedia.ai/ai-websites/)
 - [AI Websites in Toledo](https://ammunitionmedia.ai/ai-websites/toledo/)
 - [AI Websites in Bowling Green](https://ammunitionmedia.ai/ai-websites/bowling-green/)
 - [AI Websites in Perrysburg](https://ammunitionmedia.ai/ai-websites/perrysburg/)

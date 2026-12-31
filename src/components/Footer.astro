@@ -1,5 +1,7 @@
 ---
 import Logo from './Logo.astro';
+
+const isHome = Astro.url.pathname === '/' || Astro.url.pathname === '';
 ---
 
 <footer class="site-footer">
@@ -11,7 +13,8 @@ import Logo from './Logo.astro';
         <div class="footer__logo">
           <Logo variant="on-dark" />
         </div>
-        <p class="footer__tagline">Modern AdTech for Ambitious Brands</p>
+        <p class="footer__tagline">{isHome ? 'Modern AdTech for Ambitious Brands' : 'AI websites for U.S. businesses, plus streaming ads and PESO PR'}</p>
+        {!isHome && <p class="footer__address">Headquartered in Bowling Green, Ohio. Serving businesses nationwide.</p>}
         <p class="footer__address">P.O. Box 1271, Bowling Green, Ohio 43402</p>
         <p class="footer__phone">
           <a href="tel:+14194948450">419-494-8450</a>
@@ -37,8 +40,18 @@ import Logo from './Logo.astro';
           <h4 class="footer__nav-title">Navigate</h4>
           <ul>
             <li><a href="/">Home</a></li>
-            <li><a href="/services/">Services</a></li>
-            <li><a href="/ai-websites/">AI Websites</a></li>
+            {isHome ? (
+              <>
+                <li><a href="/services/">Services</a></li>
+                <li><a href="/ai-websites/">AI Websites</a></li>
+              </>
+            ) : (
+              <>
+                <li><a href="/ai-websites/">AI Websites</a></li>
+                <li><a href="/geo-website/">AI Search Visibility</a></li>
+                <li><a href="/services/">Services</a></li>
+              </>
+            )}
             <li><a href="/modern-media/">Modern Media</a></li>
             <li><a href="/insights/">Insights</a></li>
           </ul>
@@ -78,10 +91,11 @@ import Logo from './Logo.astro';
       </div>
 
       <div class="footer__cta-area">
-        <p class="footer__cta-text">Ready to enhance your reach?</p>
-        <a href="/contact/" class="cta-button footer__cta">
-          <span>Schedule Consultation</span>
+        <p class="footer__cta-text">{isHome ? 'Ready to enhance your reach?' : 'Need an AI website for a U.S. business?'}</p>
+        <a href={isHome ? '/contact/' : '/ai-websites/#quote'} class="cta-button footer__cta">
+          <span>{isHome ? 'Schedule Consultation' : 'Get a Free AI Website Quote'}</span>
         </a>
+        {!isHome && <p class="footer__phone-secondary">Or call <a href="tel:+14194948450">419-494-8450</a></p>}
       </div>
     </div>
   </div>
@@ -232,6 +246,17 @@ import Logo from './Logo.astro';
     font-weight: 500;
     color: var(--color-on-dark);
     text-align: right;
+  }
+
+  .footer__phone-secondary {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--color-on-dark-secondary);
+  }
+
+  .footer__phone-secondary a {
+    color: var(--color-on-dark);
+    font-weight: 600;
   }
 
   /* Bottom */

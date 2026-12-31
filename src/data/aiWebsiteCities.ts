@@ -56,7 +56,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
     county: 'Lucas County',
     seoTitle: 'AI Website for Toledo, Ohio Businesses | Ammunition Media',
     seoDescription:
-      'Custom-coded AI websites for Toledo businesses. Pages that name Toledo, state the offer in plain language, and help AI search tools cite the company. Starting at $2,500.',
+      'Custom-coded AI websites for Toledo businesses. Pages that name Toledo, state the offer in plain language, and help AI search tools cite the company. Request a free quote on the form. Or call 419-494-8450.',
     heroTitle: 'AI Websites',
     heroAccent: 'in Toledo',
     heroSubtitle: 'Lucas County sites for companies that need to be found in Toledo searches',
@@ -110,7 +110,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
       title: 'A Toledo site still starts with the',
       accent: 'business facts',
       paragraphs: [
-        'The build is a custom-coded website. Pages use semantic HTML, JSON-LD schema, and copy written so ChatGPT, Perplexity, Google AI Overviews, and similar tools can read the company. The package starts at $2,500 and covers up to 10 pages, with 30-day post-launch support and typical delivery in 4 to 6 weeks.',
+        'The build is a custom-coded website. Pages use semantic HTML, JSON-LD schema, and copy written so ChatGPT, Perplexity, Google AI Overviews, and similar tools can read the company. The package covers up to 10 pages, with 30-day post-launch support and typical delivery in 4 to 6 weeks.',
         'For a Toledo business, the first conversation is about the services, the customers, and whether the company serves Toledo only or also nearby towns. The site then uses those facts. It does not add a Toledo office, a local storefront, or claims the business cannot support.',
         'Read the main AI websites page for the full package, or the Greater Toledo service area page if the need is advertising across the metro rather than a city-focused website.',
       ],
@@ -127,7 +127,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
       {
         question: 'Who builds AI websites for Toledo businesses?',
         answer:
-          'Ammunition Media builds custom-coded AI websites for Toledo businesses. The agency is based in Bowling Green, Ohio. Packages start at $2,500. Call 419-494-8450 to start.',
+          'Ammunition Media builds custom-coded AI websites for Toledo businesses. The agency is based in Bowling Green, Ohio. Request a free quote on the form. Or call 419-494-8450.',
       },
       {
         question: 'Does Ammunition Media have an office in Toledo?',
@@ -147,7 +147,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
       {
         question: 'How much does an AI website cost for a Toledo business?',
         answer:
-          'Custom-coded AI websites start at $2,500. That package covers up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery. Call 419-494-8450 or use the contact form for a larger site.',
+          'Request a free quote on the form. Or call 419-494-8450. The package covers up to 10 pages, custom-coded architecture, SEO and GEO optimization, 30-day post-launch support, and 4 to 6 week delivery. Use the contact form for a larger site.',
       },
       {
         question: 'How can a Toledo business start?',
@@ -159,7 +159,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
       {
         href: '/ai-websites/',
         label: 'AI Websites',
-        description: 'The main AI website package for Northwest Ohio businesses, starting at $2,500.',
+        description: 'AI website design for U.S. businesses. Request a free quote on the form. Or call 419-494-8450.',
       },
       {
         href: '/service-areas/greater-toledo/',
@@ -202,7 +202,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
     county: 'Wood County',
     seoTitle: 'AI Website Developer in Bowling Green, Ohio | Ammunition Media',
     seoDescription:
-      'Custom-coded AI websites from Bowling Green, Ohio. Sites for local businesses that need clear services, Wood County context, and AI search visibility. Starting at $2,500.',
+      'Custom-coded AI websites from Bowling Green, Ohio. Sites for local businesses that need clear services, Wood County context, and AI search visibility. Request a free quote on the form. Or call 419-494-8450.',
     heroTitle: 'AI Websites',
     heroAccent: 'in Bowling Green',
     heroSubtitle: 'Home-market websites for Bowling Green businesses in Wood County',
@@ -256,7 +256,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
       title: 'Home-market work still follows the',
       accent: 'same build standard',
       paragraphs: [
-        'The package is the same custom-coded AI website offered on the main AI websites page: up to 10 pages, structured schema, SEO and GEO copy, 30-day post-launch support, and typical delivery in 4 to 6 weeks, starting at $2,500. Being based in Bowling Green does not change that scope. It does make the local contact path shorter.',
+        'The package is the same custom-coded AI website offered on the main AI websites page: up to 10 pages, structured schema, SEO and GEO copy, 30-day post-launch support, and typical delivery in 4 to 6 weeks. Request a free quote on the form. Or call 419-494-8450. Being based in Bowling Green does not change that scope. It does make the local contact path shorter.',
         'The first conversation covers the services, the customers, and whether the business also serves Perrysburg, Findlay, or other nearby towns. The site then names those places only when they are real. It does not invent reviews, rankings, or a walk-in office.',
         'If the current website already exists and only needs a review, the AI search visibility audit is a separate option. A new build is the path when the site cannot state the business cleanly.',
       ],
@@ -273,7 +273,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
       {
         question: 'Who builds AI websites in Bowling Green?',
         answer:
-          'Ammunition Media, based in Bowling Green, Ohio, builds custom-coded AI websites for Bowling Green businesses. Packages start at $2,500. Mail: P.O. Box 1271, Bowling Green, Ohio 43402. Call 419-494-8450.',
+          'Ammunition Media, based in Bowling Green, Ohio, builds custom-coded AI websites for Bowling Green businesses. Request a free quote on the form. Or call 419-494-8450. Mail: P.O. Box 1271, Bowling Green, Ohio 43402.',
       },
       {
         question: 'Is the Bowling Green mailing address a walk-in office?',
@@ -305,7 +305,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
       {
         href: '/ai-websites/',
         label: 'AI Websites',
-        description: 'The main AI website package for Northwest Ohio businesses, starting at $2,500.',
+        description: 'AI website design for U.S. businesses. Request a free quote on the form. Or call 419-494-8450.',
       },
       {
         href: '/service-areas/bowling-green-wood-county-findlay/',
@@ -348,7 +348,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
     county: 'Wood County',
     seoTitle: 'AI Website for Perrysburg, Ohio Businesses | Ammunition Media',
     seoDescription:
-      'Custom-coded AI websites for Perrysburg businesses in Wood County. Pages that name Perrysburg clearly for local buyers and AI search tools. Starting at $2,500.',
+      'Custom-coded AI websites for Perrysburg businesses in Wood County. Pages that name Perrysburg clearly for local buyers and AI search tools. Request a free quote on the form. Or call 419-494-8450.',
     heroTitle: 'AI Websites',
     heroAccent: 'in Perrysburg',
     heroSubtitle: 'Wood County websites for a city next to the Toledo metro',
@@ -402,7 +402,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
       title: 'A Perrysburg build starts with',
       accent: 'service geography',
       paragraphs: [
-        'The website package is the same custom-coded AI website described on the main AI websites page, starting at $2,500. What changes for Perrysburg is the copy brief: name Perrysburg, name Wood County, and list Toledo or other nearby towns only when the business serves them.',
+        'The website package is the same custom-coded AI website described on the main AI websites page. Request a free quote on the form. Or call 419-494-8450. What changes for Perrysburg is the copy brief: name Perrysburg, name Wood County, and list Toledo or other nearby towns only when the business serves them.',
         'The first conversation covers the services, the customers, and whether the company is a Perrysburg business, a Toledo-area business with Perrysburg customers, or both. The pages then follow that answer. Schema, FAQs, and internal links repeat the same geography.',
         'If the need is streaming advertising across the Toledo metro, start with the Greater Toledo service area page. If the need is a website that can be cited for Perrysburg, stay on this page and the main AI websites page.',
       ],
@@ -419,7 +419,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
       {
         question: 'Who builds AI websites for Perrysburg businesses?',
         answer:
-          'Ammunition Media builds custom-coded AI websites for Perrysburg businesses. The agency is based in Bowling Green, Ohio. Packages start at $2,500. Call 419-494-8450 to start.',
+          'Ammunition Media builds custom-coded AI websites for Perrysburg businesses. The agency is based in Bowling Green, Ohio. Request a free quote on the form. Or call 419-494-8450.',
       },
       {
         question: 'Is Perrysburg treated as part of Toledo on this page?',
@@ -451,7 +451,7 @@ export const aiWebsiteCities: AiWebsiteCity[] = [
       {
         href: '/ai-websites/',
         label: 'AI Websites',
-        description: 'The main AI website package for Northwest Ohio businesses, starting at $2,500.',
+        description: 'AI website design for U.S. businesses. Request a free quote on the form. Or call 419-494-8450.',
       },
       {
         href: '/service-areas/greater-toledo/',

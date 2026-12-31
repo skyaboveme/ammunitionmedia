@@ -121,6 +121,8 @@ const serviceSchema = {
     backgroundImage={heroImage}
     ctaText={ctaText}
     ctaHref="/contact/"
+    secondaryCtaText="Or call 419-494-8450"
+    secondaryCtaHref="tel:+14194948450"
     minHeight="70vh"
   />
 
@@ -221,6 +223,9 @@ const serviceSchema = {
           <path d="M5 12h14M12 5l7 7-7 7" />
         </svg>
       </a>
+      <p class="final-cta__phone">
+        Or call <a href="tel:+14194948450">419-494-8450</a>
+      </p>
     </div>
   </section>
 
@@ -362,6 +367,17 @@ const serviceSchema = {
   .final-cta__button {
     padding: 1.1rem 3rem;
     font-size: 1rem;
+  }
+
+  .final-cta__phone {
+    margin: 0.9rem 0 0;
+    font-size: 0.9rem;
+    color: var(--color-on-dark-secondary);
+  }
+
+  .final-cta__phone a {
+    color: #ffffff;
+    font-weight: 600;
   }
 
   @media (max-width: 968px) {
