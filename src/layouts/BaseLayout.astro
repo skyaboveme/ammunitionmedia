@@ -106,13 +106,7 @@ const orgSchema = {
     contactType: 'sales',
     availableLanguage: 'English',
   },
-  areaServed: [
-    { '@type': 'Country', name: 'United States' },
-    { '@type': 'AdministrativeArea', name: 'Ohio', addressCountry: 'US' },
-    { '@type': 'AdministrativeArea', name: 'Michigan', addressCountry: 'US' },
-    { '@type': 'AdministrativeArea', name: 'Northwest Ohio', addressRegion: 'OH', addressCountry: 'US' },
-    { '@type': 'AdministrativeArea', name: 'Southeast Michigan', addressRegion: 'MI', addressCountry: 'US' },
-  ],
+  areaServed: { '@type': 'Country', name: 'United States' },
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'P.O. Box 1271',

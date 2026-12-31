@@ -6,8 +6,6 @@ export interface Props {
   description?: string;
   ctaText?: string;
   ctaHref?: string;
-  secondaryCtaText?: string;
-  secondaryCtaHref?: string;
 }
 
 const {
@@ -17,8 +15,6 @@ const {
   description = 'Strategic advertising solutions that connect your brand with the right audience, at the right time, on the right platform.',
   ctaText = 'Schedule Consultation',
   ctaHref = '/contact/',
-  secondaryCtaText,
-  secondaryCtaHref,
 } = Astro.props;
 ---
 
@@ -39,17 +35,12 @@ const {
       <span class="gradient-text">{titleAccent}</span>
     </h1>
     <p class="hero3d__description">{description}</p>
-    <div class="hero3d__actions">
-      <a href={ctaHref} class="cta-button hero3d__cta">
-        <span>{ctaText}</span>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
-          <path d="M5 12h14M12 5l7 7-7 7" />
-        </svg>
-      </a>
-      {secondaryCtaText && secondaryCtaHref && (
-        <a href={secondaryCtaHref} class="hero3d__cta-phone">{secondaryCtaText}</a>
-      )}
-    </div>
+    <a href={ctaHref} class="cta-button hero3d__cta">
+      <span>{ctaText}</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="position:relative;z-index:1">
+        <path d="M5 12h14M12 5l7 7-7 7" />
+      </svg>
+    </a>
   </div>
 
   <!-- Scroll indicator -->
@@ -436,28 +427,10 @@ const {
     margin: 0 auto var(--space-xl);
   }
 
-  .hero3d__actions {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.75rem;
-  }
-
   .hero3d__cta {
     padding: 1.1rem 3rem;
     font-size: 1rem;
     min-height: 44px;
-  }
-
-  .hero3d__cta-phone {
-    color: var(--color-on-dark-secondary);
-    font-size: 0.9rem;
-    font-weight: 500;
-    text-decoration: none;
-  }
-
-  .hero3d__cta-phone:hover {
-    color: #ffffff;
   }
 
   /* Scroll indicator */
